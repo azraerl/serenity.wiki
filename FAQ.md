@@ -112,6 +112,11 @@ The formula is ` 4 * sqrt( Health * 0.8 + Stamina * 0.2 - 110 ) `. Also there ar
 - Your horse can be used as a portable chest by using the Examine power on it;
 - LOTD adds Rain’s Shelter, and portable tent with access to the LOTD museum storage.
 
+### What’s the dragon symbol on a lot of items? Is that a LOTD thing?
+Yes, this is LOTD Curator's Companion expansion. See visual tip below -
+
+![LOTD Curator's Companion](https://cdn.discordapp.com/attachments/775724193240842250/883967174136451142/unknown.png)
+
 ### Which weapons are curved enough to activate Redguard racial trait?
 - One handed
 > Windshear
