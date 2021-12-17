@@ -155,9 +155,9 @@ An overview of races base attributes and skills can be found [here](https://docs
 
 >+15 Sneak (fortify), + 10 Lockpicking skill (fortify) and expertise
 
->Resist 1% chance to die from Skooma, and can resist Skooma visuals depending on their base magicka (120 results in no visuals).
+>Resist chance to die from Skooma, and can resist Skooma visuals depending on their base magicka (120 results in no visuals).
 
->Magicka regen when imbiding in Skooma.
+>+0.25 Magicka regen rate when imbiding in Skooma.
 
 >Movement Speed, and Sneak bonuses double while imbibing in Skooma.
 
@@ -245,7 +245,7 @@ An overview of races base attributes and skills can be found [here](https://docs
 
 >Saxheel receive progressive, permanent bonuses from consuming hist sap: 1–10% Magic Resist, +3–15% Melee Weapon speed
 
->+30 Armour Rating, +X piercing and ranged resist
+>+30 Armour Rating, +120 Ranged and Slash resistance, +60 Piercing resistance
 
 >Strong Stomach
 
