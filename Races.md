@@ -1,7 +1,7 @@
 Serenity uses [Immersive Racial Traits](https://www.nexusmods.com/skyrimspecialedition/mods/47231), which overhauls racial abilities.
 An overview of all races base attributes and skills can be found [here](https://docs.google.com/spreadsheets/d/1T3HZl3RZn_8lKIWZbq4hOndCIy2BR9uvNqmTMTxladk/edit?usp=sharing).
 
-## Altmer
+## Altmer (High Elf)
 **Starting Attributes**
 | Health | Magicka | Stamina | Carry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -30,7 +30,7 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >Proficiency: Alchemy, Enchanting - Can brew potions without a perk in Alchemy, can recharge enchanted items without a perk in Enchanting.
 
-## Bosmer
+## Bosmer (Wood Elf)
 **Starting Attributes**
 | Health | Magicka | Stamina | Carry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -79,7 +79,7 @@ An overview of all races base attributes and skills can be found [here](https://
 >10% increased Stamina cost for Power Attack
 
 
-## Dunmer
+## Dunmer (Dark Elf)
 **Starting Attributes**
 | Health | Magicka | Stamina | Carry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -183,7 +183,7 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >Constant +8% Shout recovery, and another +4% while imbibing in alcohol.
 
-## Orismer
+## Orismer (Orc)
 **Starting Attributes**
 | Health | Magicka | Stamina | Carry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
