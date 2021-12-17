@@ -255,6 +255,9 @@ An overview of races base attributes and skills can be found [here](https://docs
 
 >Waterbreathing
 
+>+25 Unarmed Damage
+
+>+10% movement speed, which is doubled while imbibing in Hist Sap, and tripled while swimming.
 
 
 
