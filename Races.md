@@ -2,7 +2,7 @@ Serenity uses [Immersive Racial Traits](https://www.nexusmods.com/skyrimspeciale
 
 ## Altmer
 **Starting Attributes**
-| Health | Magicka | SStamina | StCarry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
+| Health | Magicka | Stamina | Carry Weight | Magicka Regen | Stamina Regen | Unarmed Damage |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 90 | 130 | 80 | 95 | 1.25 | 1.55 | 5 |
 
