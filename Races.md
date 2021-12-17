@@ -35,11 +35,11 @@ Base skills and attributes are unaffected and are detailed in the table below.
 
 
 ## Altmer
-### Highborn ability
+**Highborn ability**
 +50 Magicka and 75% Disease Resist.
 25% weakness to elements. This is alleviated while possessing Auri-El's Bow or Shield.
 
-### Altmer blood
+**Altmer blood**
 Your Altmer blood grants you faster magicka replenishment, immunity to paralysis, and an aversion to Kyne.
 Possessing a Daedric artifact doubles and possessing Auri-El's artifacts triples magicka replenishment.
 (+1/2/3 magicka regen per second respectively)
