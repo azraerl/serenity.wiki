@@ -157,7 +157,7 @@ An overview of races base attributes and skills can be found [here](https://docs
 
 >Resist chance to die from Skooma, and can resist Skooma visuals depending on their base magicka (120 results in no visuals).
 
->+0.25 Magicka regen rate when imbiding in Skooma.
+>+25% Magicka regen when imbiding in Skooma.
 
 >Movement Speed, and Sneak bonuses double while imbibing in Skooma.
 
