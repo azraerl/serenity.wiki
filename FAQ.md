@@ -95,9 +95,9 @@ Nothing. Edit the damage taken and done values in the Requiem tab from the MCM m
 These are Fate Cards added by LOTD. Please check the wiki to see locations of them, and how they can be turned into Decks of Fate to provide stat bonuses and effects for your character. They are useful, though it will take some time collecting them. 
 
 ### I don’t have enough carry weight! How can I increase it?
-Carry weight will naturally increase once your max health/stamina is above 110 HP. The formula is `4*sqrt(Health*0.8+Stamina*0.2-110)`.
+Carry weight will naturally increase once your max health/stamina is above 120 HP.
 
-There are many additional ways to increase carry weight, see __not exhaustive__ list below:
+The formula is ` 4 * sqrt( Health * 0.8 + Stamina * 0.2 - 110 ) `. Also there are many additional ways to increase carry weight, see __not exhaustive__ list below:
 - Campfire and LOTD backpacks;
 - Campfire/SunHhelm survival perks (if you have SunHelm enabled);
 - Sleeping gives CW bonus for a day (if you __do not__ have SunHelm enabled);
