@@ -32,3 +32,14 @@ Base skills and attributes are unaffected and are detailed in the table below.
 |         Magicka Regen |  1.25  |  1.15  |   1.1  |  1.05  |    1    | 1.05 |  1  |     1    |    1.1   |   1.1   |
 |         Stamina Regen |  1.55  |  1.55  |   1.6  |  1.65  |   1.65  | 1.65 | 1.7 |   1.65   |    1.9   |   1.6   |
 |        Unarmed Damage |    5   |    7   |    8   |    5   |    15   |   9  |  10 |     8    |     8    |    10   |
+
+
+## Altmer
+### Highborn ability
++50 Magicka and 75% Disease Resist.
+25% weakness to elements. This is alleviated while possessing Auri-El's Bow or Shield.
+
+### Altmer blood
+Your Altmer blood grants you faster magicka replenishment, immunity to paralysis, and an aversion to Kyne.
+Possessing a Daedric artifact doubles and possessing Auri-El's artifacts triples magicka replenishment.
+(+1/2/3 magicka regen per second respectively)
