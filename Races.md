@@ -1,5 +1,5 @@
 Serenity uses [Immersive Racial Traits](https://www.nexusmods.com/skyrimspecialedition/mods/47231), which overhauls racial abilities.
-An overview of races base attributes and skills can be found [here](https://docs.google.com/spreadsheets/d/1T3HZl3RZn_8lKIWZbq4hOndCIy2BR9uvNqmTMTxladk/edit?usp=sharing).
+An overview of all races base attributes and skills can be found [here](https://docs.google.com/spreadsheets/d/1T3HZl3RZn_8lKIWZbq4hOndCIy2BR9uvNqmTMTxladk/edit?usp=sharing).
 
 ## Altmer
 **Starting Attributes**
