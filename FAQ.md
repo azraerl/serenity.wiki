@@ -83,7 +83,13 @@ Go into the MCM menu in-game and check the ESF: Companions tab to see the requir
 If you have a Woodcutter’s axe, you can go to any log pile in town or near lumber mills and cut wood down. You can also forage for wood via the Harvest Wood power.  
 
 ### Can I open chests without Lockpicking?
-Yes. You can bash chests, use scrolls of knock, use knock spells from the school of alteration, or have your follower try and unlock them (assuming they are appropriated skilled in lockpicking). 
+Yes, please refer to the list below: 
+- Non-metal doors and containers, up to adept level, can be bashed open with a weapon hit, by characters that are sufficiently brawny;
+- Knock spells, which fall under the alteration school;
+- Knock scrolls, which can usually be purchased from court wizards and similar vendors cover a one time use of unlocking up to adept or expert (Scroll of Knock Rank 2) level locks;
+- Some followers have lockpicking capability and if you provide them with lockpicks can be asked to do so.
+
+So there's a few different methods and they span across various character builds. Simply not having a method of opening locks is also completely viable. Aside from the occasional Companions radiant quest that sees an object in a locked metal chest, very little, if any essential content has a hard requirement of opening a lock - and as a rule such locks have a key hidden somewhere.
 
 ### What is the formula for bashing open locked chests?
 Only wooden chests can be bashed open. The formula is `2 * Current Health + Current Stamina >= Difficulty Threshold`. Difficulty thresholds are 350, 450, and 550 for Novice, Apprentice, and Adept locks respectively. Pro Tip: Alcohol is a very easy way to increase your current health above the threshold. 
@@ -106,3 +112,35 @@ The formula is ` 4 * sqrt( Health * 0.8 + Stamina * 0.2 - 110 ) `. Also there ar
 - Your horse can be used as a portable chest by using the Examine power on it;
 - LOTD adds Rain’s Shelter, and portable tent with access to the LOTD museum storage.
 
+### Which weapons are curved enough to activate Redguard racial trait?
+- One handed
+> Windshear
+>
+> Bloodscythe
+>
+> Soulrender
+>
+> Ebony Sword
+>
+> Orcish Sword
+>
+> Daedric Sword
+>
+> Bound Sword
+>
+> Hagram's Light
+>
+> Cyrus' Sabre
+>
+> Winter Storm
+>
+> Scimitar
+
+- Two handed
+> Orcish Greatsword
+>
+> Ebony Greatsword
+>
+> Daedric Greatsword
+>
+> Bound Greatsword
