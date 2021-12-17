@@ -63,13 +63,13 @@ No, you will need a dual-wield parry mod for that - which is not part of modlist
 
 ### What are these NPCs with red auras around them?
 <details> 
-  <summary>See spoiler below</summary>
+  <summary>Click here to see spoiler below</summary>
   They’re vampires or werewolves that have silver items in their inventories. Careful, they may often look weak but can still pack a punch. 
 </details>
 
 ### Is there a way to get a horse without having to pay for one?
 <details> 
-  <summary>See spoiler below</summary>
+  <summary>Click here to see spoiler below</summary>
   Yes, look into the quest - Promises to Keep.
 </details>
 
