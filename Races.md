@@ -98,9 +98,9 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >+2.5% movement speed
 
->Possessing each Daedric artifact from The Reclamations additionally grants +8.3% fire resistance and 2.5% movement speed.
+>Possessing each Daedric artifact from The Reclamations (Azura, Boethiah, Mephala) additionally grants +8.3% fire resistance and 2.5% movement speed. 
 
->Possessing each Daedric artifact from House of Troubles additionally grants another 2.5% movement speed and another 5% chance to ignore incoming damage.
+>Possessing each Daedric artifact from House of Troubles (Mehrunes Dagon, Sheogorath, Malacath, Molag Bal) additionally grants another 2.5% movement speed and another 5% chance to ignore incoming damage.
 
 >Max Fire Resistance is 75%, Max movement bonus is 10%, Max damage ignore chance is ~23%
 
@@ -124,7 +124,7 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >+0.5 Stamina/sec while in combat and +0.1 out of combat
 
->+2 Stamina/sec while in combat and +0.5 out of combat while wearing any Imperial Cult Amulet
+>+2 Stamina/sec while in combat and +0.5 out of combat while wearing any Imperial Cult Amulet (Akatosh, Arkay, Dibella, Julianos, Kynareth, Mara, Stendarr or Zenithar)
 
 >20% less Stamina cost for Power Attack
 
