@@ -70,14 +70,15 @@ Fortify Health:
 * +10 Fortify Health from an Amulet of Arkay.﻿
 * +10  Lesser Blessing /+20 Amulet Blessing.
 * Granted for completing the following quests, or clearing the following Necromancer locations (which can be part of quests):
-  ﻿﻿* Andurs' Arkay Amulet (in Whiterun from Andurs) for +5.
-  * The Wolf Queen Awakened (in Solutide from Falk) for +10.
-  * Pilgrimage (in Riften from Alessandra) for +5.
-  * Investigate the Hall of the Dead (in Markarth from Verulus) for +5.    
-  * Clear Fellglow Keep for +10.
-  * Clear Fort Snowhawk for +5.
-  * Clear Ilinalta's Deep for +5.
-  * Clear Wolfskull Cave for +5.
+
+   - Andurs' Arkay Amulet (in Whiterun, from Andurs) for +5.
+   - The Wolf Queen Awakened (in Solutide from Falk) for +10.
+   - Pilgrimage (in Riften from Alessandra) for +5.
+   - Investigate the Hall of the Dead (in Markarth from Verulus) for +5.    
+   - Clear Fellglow Keep for +10.
+   - Clear Fort Snowhawk for +5.
+   - Clear Ilinalta's Deep for +5.
+   - Clear Wolfskull Cave for +5.
 
 **Consequences**
 Weakens necromancers, the undead, and those who have removed their souls from Arkay's control, when attempting to wear an Amulet of Arkay or activate a Shrine of Arkay.
