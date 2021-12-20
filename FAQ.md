@@ -58,6 +58,9 @@ Select `Skyrim.ini` -> `[Display]` section -> edit `sScreenShotBaseName` propert
 
 # Gameplay FAQ
 
+### How do I increase my skill level? How do I level my character?
+Please see [Readme - Leveling Overhaul section](https://github.com/azraerl/serenity#leveling-overhaul)
+
 ### Can I block with a weapon in my main hand and spell in my offhand?
 No, you will need a dual-wield parry mod for that - which is not part of modlist.
 
