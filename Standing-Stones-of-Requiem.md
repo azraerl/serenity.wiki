@@ -1,4 +1,4 @@
-# Standing Stones of Requiem
+# Standing Stones of Requiem (v 4.0.2)
 ![](https://standardof.net/wp-content/uploads/2020/09/The-Atronach-Stone-Primary-Location-Guide-The-Elder-Scrolls-V-Skyrim-4-1024x640.png)
 
 This page lists information about Standing Stone bonuses in Requiem.
