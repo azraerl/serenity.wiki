@@ -56,6 +56,8 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >15% increased Stamina cost for Power Attack
 
+>Proficiency: Alchemy, Sneak - Effect: Can brew potions without a perk in Alchemy, can sneak without a perk in Sneak.
+
 
 ## Breton
 **Starting Attributes**
@@ -104,6 +106,7 @@ An overview of all races base attributes and skills can be found [here](https://
 
 >Max Fire Resistance is 75%, Max movement bonus is 10%, Max damage ignore chance is ~23%
 
+>Proficiency: Alchemy, Sneak, Enchanting - Effect: Can brew potions without a perk in Alchemy, can sneak without a perk in Sneak, can recharge enchanted items without a perk in Enchanting.
 
 ## Imperial
 **Starting Attributes**
