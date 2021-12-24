@@ -1,0 +1,1 @@
+![Requiem](https://github.com/azraerl/serenity/blob/master/cover/CoverCropped.png?raw=true)
