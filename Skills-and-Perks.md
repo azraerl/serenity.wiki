@@ -107,7 +107,7 @@ If you do not have the first rank of Stealth and do not have a racial proficienc
 **Stealth 2**<br>
 **Prerequisites:** Stealth 1<br>
 **Description:** You are even harder to detect when sneaking while not wearing any heavy armor.<br>
-**Effect:** +20 to your effective sneak skill while not wearing any heavy armor.<br>
+**Effect:** +35 to your effective sneak skill while not wearing any heavy armor. Replaces the bonus from Stealth 1.<br>
 
 **Deft Strike**<br>
 **Prerequisites:** Stealth 1, 25 Sneak<br>
