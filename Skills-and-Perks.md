@@ -98,7 +98,7 @@
 Increasing your Sneak skill makes it harder for enemies to detect you.
 If you do not have the first rank of Stealth and do not have a racial proficiency in Sneak, your ability to remain undetected is reduced to 1/3 of what it otherwise would be.
 
-### Perk Descriptions
+**Perk Descriptions**
 
 **Stealth 1**<br>
 **Prerequisites:** None<br>
@@ -150,7 +150,7 @@ If you do not have the first rank of Stealth and do not have a racial proficienc
 **Description:** There's almost nothing you cannot evade. You are even harder to detect, more silent and all falling damage is decreased.<br>
 **Effect:** +15 to your effective sneak skill while not wearing any heavy armor. You make 10% less noise while moving. You take 25% less fall damage.
 
-### Sneak Attack Multipliers and Sneak Attack Immunity
+**Sneak Attack Multipliers and Sneak Attack Immunity**
 
 The base sneak attack multiplier is 3x for one-handed weapons and 2x for two-handed weapons, bows, and crossbows. This can be increased by the Anatomical Lore perks as described above. Additionally, taking the Dagger Mastery perks in the One-handed tree increases your sneak attack multiplier with daggers. This bonus stacks multiplicatively, so it is possible to achieve a 30x multiplier with daggers.
 
