@@ -452,45 +452,598 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 
 ## Destruction
 
-<details>
-<summary>The School of Destruction involves harnessing of fire, frost, shock and other forces that undo creation.</summary>
-</details>
+**The School of Destruction involves harnessing of fire, frost, shock and other forces that undo creation.**
+
+![](https://i.imgur.com/blFVuUH.jpg)
+
+Increasing your Destruction skill reduces the cost of your Destruction spells and improves their effectiveness depending your perks.
+
+### Perk Descriptions
+
+**Novice Destruction**  
+**Prerequisites:** None  
+**Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Destruction spells.  
+**Effect:**  
+  
+**Apprentice Destruction**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** By pursuing your apprenticeship in Destruction, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
+**Effect:**  
+  
+**Adept Destruction**  
+**Prerequisites:** 50 Destruction, Apprentice Destruction  
+**Description:** By advancing further into the school of Destruction, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
+**Effect:**  
+  
+**Expert Destruction**  
+**Prerequisites:** 75 Destruction, Adept Destruction  
+**Description:** You've unlocked almost every secret in the school of Destruction and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
+**Effect:**  
+  
+**Master Destruction**  
+**Prerequisites:** 100 Destruction, Expert Destruction  
+**Description:** Your knowledge of Destruction has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
+**Effect:**  
+  
+**Arcane Assassin 1**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.15 on sneak attack, destruction spells are silent when out of combat.  
+**Effect:**  
+  
+**Arcane Assassin 2**  
+**Prerequisites:** 50 Destruction, Arcane Assassin 1  
+**Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.3 on sneak attack, destruction spells are silent when out of combat.  
+**Effect:**  
+  
+**Arcane Assassin 3**  
+**Prerequisites:** 75 Destruction, Arcane Assassin 2  
+**Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.5 on sneak attack, destruction spells are silent when out of combat.  
+**Effect:**  
+  
+**Geomancy 1**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You now are able to intensify the strength of your earth spells. Thus, they now deal increased damage.  
+**Effect:**  
+  
+**Geomancy 2**  
+**Prerequisites:** 50 Destruction, Geomancy 1  
+**Description:** You now are able to greatly intensify the strength of your earth spells. Thus, they now deal increased damage.  
+**Effect:**  
+  
+**Knockout**  
+**Prerequisites:** 75 Destruction, Geomancy 1  
+**Description:** Your higher level earth spells are so strong that foes are sometimes knocked out.  
+**Effect:**  
+  
+**Earth Mastery**  
+**Prerequisites:** 100 Destruction, Knockout  
+**Description:** Your fascination for geomancy now grants you a natural resistance to physical damage, while also increasing all your earth spells' power even further.  
+**Effect:**  
+  
+**Pyromancy 1**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You now are able to intensify the heat of your fire spells. Thus, they now deal increased damage.  
+**Effect:**  
+  
+**Pyromancy 2**  
+**Prerequisites:** 50 Destruction, Pyromancy 1  
+**Description:** Your fire spells burn with almost otherworldly heat and consume earth and flesh with terrifying ease.  
+**Effect:**  
+  
+**Cremation**  
+**Prerequisites:** 75 Destruction, Pyromancy 1  
+**Description:** Your higher level fire spells burn so ferociously that foes are set ablaze, often causing them to run away in gruesome agony as their very skin becomes molten.  
+**Effect:**  
+  
+**Fire Mastery**  
+**Prerequisites:** 100 Destruction, Cremation  
+**Description:** Your fascination for fire now grants you a natural resistance to it, while also increasing all your fire spells' power even further.  
+**Effect:**  
+  
+**Cyromancy 1**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You now are able to improve your ice spells and thereby increase their effectiveness.  
+**Effect:**  
+  
+**Cyromancy 2**  
+**Prerequisites:** 50 Destruction, Cyromancy 1  
+**Description:** Your ice spells freeze even air in a trice and make the harsh winters of Skyrim look like a refreshing breeze.  
+**Effect:**  
+  
+**Deep Freeze**  
+**Prerequisites:** 75 Destruction, Cyromancy 1  
+**Description:** Your higher level ice spells are colder than Skyrim's most ferocious blizzards, causing them to freeze foes with low resistance to frost.  
+**Effect:**  
+  
+**Frost Mastery**  
+**Prerequisites:** 100 Destruction, Deep Freeze  
+**Description:** Your understanding of all that is cold grants you a natural resistance to it, while  increasing all your frost spells' power even further.  
+**Effect:**  
+  
+**Electromancy 1**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You can now energize your lightning spells more effectively, causing them to deal more damage.  
+**Effect:**  
+  
+**Electromancy 2**  
+**Prerequisites:** 50 Destruction, Electromancy 1  
+**Description:** Compared to your lightning spells, the worst tempests would look like a mild summer breeze.  
+**Effect:**  
+  
+**Electrostatic Discharge**  
+**Prerequisites:** 75 Destruction, Electromancy 1  
+**Description:** Your lightning strikes pass through body and mind with thundering intensity. Thus, they now vaporize vast amounts of Magicka off your targets.  
+**Effect:**  
+  
+**Lightning Mastery**  
+**Prerequisites:** 100 Destruction, Electrostatic Discharge  
+**Description:** Your aptitude with lightning grants you a natural resistance to it, while also increasing all your shock spells' power even further.  
+**Effect:**  
+  
+**Rune Mastery**  
+**Prerequisites:** 50 Destruction, Apprentice Destruction  
+**Description:** By studying the arcane symbols of all three elements, you have developed more powerful rune spells and have unlocked the secret of maintaining three active runes instead of just one.  
+**Effect:**  
+  
+**Empowered Elements**  
+**Prerequisites:** 25 Destruction, Novice Destruction  
+**Description:** You learned how to empower Destruction spells. Thus, you're able to overcharge their effects.  
+**Effect:**  
+  
+**Impact**  
+**Prerequisites:** 50 Destruction, Empowered Elements  
+**Description:** By intensifying the force of most of your overcharged Destruction spells, you're now capable of staggering your foes.  
+**Effect:**  
 
 ## Enchanting
 
-<details>
-<summary>Enchanting is the arcane art of infusing matter permanently with magic energy.</summary>
-</details>
+**Enchanting is the arcane art of infusing matter permanently with magic energy.**
+
+![](https://i.imgur.com/ygUleC2.jpg)
+
+Increasing your Enchanting skill improves the effectives of your crafted enchanted items.
+
+### Perk Descriptions
+
+**Enchanter's Insight 1**  
+**Prerequisites:** None  
+**Description:** You've acquired fundamental insights into how matter and magic intertwine. Thus, you can now infuse items with arcane energy at an enchanter and use soul gems to recharge enchanted items of all kinds.  
+**Effect:**  
+  
+**Enchanter's Insight 2**  
+**Prerequisites:** 20 Enchanting, Enchanter's Insight 1  
+**Description:** Your advanced knowledge of arcane energy allows you to improve all your enchantments even more.  
+**Effect:**  
+  
+**Soul Gem Mastery**  
+**Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
+**Description:** You've learned how to draw more energy from soul gems and are now able to craft them at a smelter by transmuting and melting certain minerals.  
+**Effect:**  
+  
+**Arcane Experimentation**  
+**Prerequisites:** 50 Enchanting, Soul Gem Mastery  
+**Description:** Your studies have enabled you to research unique enchantments of your own and to craft better staves at the forge.  
+**Effect:**  
+  
+**Artificer's Insight**  
+**Prerequisites:** 75 Enchanting, Arcane Experimentation  
+**Description:** You could fill grimoires with your newfound knowledge that allows you to create even better enchantments and staves.  
+**Effect:**  
+  
+**Elemental Lore**  
+**Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
+**Description:** You've learned how to tame the elements most efficiently.  Thus, all elemental enchantments are stronger.  
+**Effect:**  
+  
+**Corpus Lore**  
+**Prerequisites:** 50 Enchanting, Elemental Lore  
+**Description:** You've become skilled in using enchantments to strengthen mind and body. Thus, all such enchantments are stronger.  
+**Effect:**  
+  
+**Skill Lore**  
+**Prerequisites:** 75 Enchanting, Corpus Lore  
+**Description:** You've become a master of infusing enchantments that transfer knowledge and skill to the user, making all such ones stronger.  
+**Effect:**  
+  
+**Enchantment Mastery**  
+**Prerequisites:** 100 Enchanting, Artificer's Insight, Skill Lore  
+**Description:** You've found a way to bind even more energy into inanimate matter. Thus, you can bend the Law of Firsts to an extent and even create Daedric staves. Additionally, all enchanted items also consume less energy.  
+**Effect:**  
+  
+**Arcane Artificery 1**  
+**Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
+**Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.9, recharge amount x 1.1, scroll magnitude and duration x 1.1.  
+**Effect:**  
+  
+**Arcane Artificery 2**  
+**Prerequisites:** 50 Enchanting, Arcane Artificery 1  
+**Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.8, recharge amount x 1.2, scroll magnitude and duration x 1.2.  
+**Effect:**  
+  
+**Arcane Artificery 3**  
+**Prerequisites:** 75 Enchanting, Arcane Artificery 2  
+**Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.7, recharge amount x 1.3, scroll magnitude and duration x 1.3.  
+**Effect:**  
+  
+**Staff Channeling 1**  
+**Prerequisites:** 25 Enchanting  
+**Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.05, spell cost x 0.9, for spells casted by yourself]  
+**Effect:**  
+  
+**Staff Channeling 2**  
+**Prerequisites:** 50 Enchanting, Staff Channeling 1  
+**Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.1, spell cost x 0.8, for spells casted by yourself]  
+**Effect:**  
+  
+**Staff Channeling 3**  
+**Prerequisites:** 75 Enchanting, Staff Channeling 2  
+**Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.15, spell cost x 0.7, for spells casted by yourself]  
+**Effect:**  
 
 ## Evasion
 
-<details>
-<summary>Evasion is the art to evade enemy blows and allows a character to defend efficiently if he wears only light or even no armor.</summary>
-</details>
+**Evasion is the art to evade enemy blows and allows a character to defend efficiently if he wears only light or even no armor.**
+
+![](https://i.imgur.com/5pHznVP.jpg)
+
+Increasing your Evasion skill has no inherent effect.
+
+### Perk Descriptions
+
+**Agility**  
+**Prerequisites:** None  
+**Description:** After some training you are now much more confident in your evasive movements. Your light armor and clothes will now hinder your movements less and you take less damage from falling.  
+**Effect:**  
+  
+**Athletics 1**  
+**Prerequisites:** 25 Evasion, Agility  
+**Description:** You are more agile and can recover from exhaustion faster. +3% movement speed, +5% movement speed when sprinting or swimming, +15% stamina regeneration.  
+**Effect:**  
+  
+**Athletics 2**  
+**Prerequisites:** 50 Evasion, Athletics 1  
+**Description:** You are more agile and can recover from exhaustion faster. +6% movement speed, +10% movement speed when sprinting or swimming, +30% stamina regeneration.  
+**Effect:**  
+  
+**Athletics 3**  
+**Prerequisites:** 75 Evasion, Athletics 2  
+**Description:** You are more agile and can recover from exhaustion faster. +10% movement speed, +15% movement speed when sprinting or swimming, +50% stamina regeneration.  
+**Effect:**  
+  
+**Unarmored 1**  
+**Prerequisites:** 25 Evasion, Agility  
+**Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +50 armor rating, -2% incoming physical damage, +2% movement speed, damage x 1.05  
+**Effect:**  
+  
+**Unarmored 2**  
+**Prerequisites:** 50 Evasion, Unarmored 1  
+**Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +100 armor rating, -4% incoming physical damage, +4% movement speed, damage x 1.1  
+**Effect:**  
+  
+**Unarmored 3**  
+**Prerequisites:** 50 Evasion, Unarmored 2  
+**Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +150 armor rating, -6% incoming physical damage, +6% movement speed, damage x 1.15  
+**Effect:**  
+  
+**Agile Spellcasting**  
+**Prerequisites:** 25 Evasion, Agility  
+**Description:** You learned how to avoid the limitations light armors bestow upon somatic spell components. Thus, you can cast spells in them unhindered.  
+**Effect:**  
+  
+**Finesse**  
+**Prerequisites:** 25 Evasion, Agility  
+**Description:** You inflict increased damage with all your power attacks, for you're able to hit more precisely.  
+**Effect:**  
+  
+**Dexterity**  
+**Prerequisites:** 50 Evasion, Finesse  
+**Description:** You are able to balance your weapon better. Thus, you can decrease the effort to execute power attacks.  
+**Effect:**  
+  
+**Windrunner**  
+**Prerequisites:** 75 Evasion, Dexterity  
+**Description:** Your light armor and clothes have become your second skin. You can move faster in them and running no longer exhausts you. Furthermore, your light armor hinders you even less than before.  
+**Effect:**  
+  
+**Vexing Flanker**  
+**Prerequisites:** 50 Evasion, Finesse  
+**Description:** You deal more damage with melee weapons while you are running, for you have learned to flank your enemies with ease. Furthermore, your reflexes will never betray you when an enemy attempts a lethal strike.  
+**Effect:**  
+  
+**Combat Reflexes**  
+**Prerequisites:** 75 Evasion, Vexing Flanker  
+**Description:** You've gained the ability to act faster in combat, though doing so will quickly exhaust you.  
+**Effect:**  
+  
+**Meteoric Reflexes**  
+**Prerequisites:** 100 Evasion, Combat Reflexes, Windrunner  
+**Description:** Your reflexes are lightning fast and grant you a chance to decrease the damage of incoming melee attacks while not wearing any Heavy Armor.  
+**Effect:**  
+  
+**Dodge**  
+**Prerequisites:** 20 Evasion, Agility  
+**Description:** Your trained reflexes allow you to dodge incoming blows when wearing no heavy armor. By sprinting a step or two away, you can attempt to dodge hostile attacks.  
+**Effect:**  
 
 ## Heavy Armor
 
-<details>
-<summary>Heavy armor reflects a warrior's talent in wearing heavy armor and fighting in it.</summary>
-</details>
+**Heavy armor reflects a warrior's talent in wearing heavy armor and fighting in it.**
+
+![](https://i.imgur.com/0XusMfQ.jpg)
+
+Increasing your Heavy Armor skill has no inherent effect.
+
+### Perk Descriptions
+
+**Conditioning**  
+**Prerequisites:** None  
+**Description:** You've accustomed yourself to using heavy armor. You no longer get tired just by wearing it and can cast Novice level spells without severe penalties.  
+**Effect:**  
+  
+**Relentless Onslaught**  
+**Prerequisites:** 20 Heavy Armor, Conditioning  
+**Description:** After extensive training you now can sprint in heavy armor without problems. Your familiarity with your armor also allows you to deflect most melee attacks while bull rushing.  
+**Effect:**  
+  
+**Combat Casting**  
+**Prerequisites:** 25 Heavy Armor, Conditioning  
+**Description:** You're able to keep concentrated enough in heavy armor to cast Apprentice level spells without severe penalties.  
+**Effect:**  
+  
+**Combat Trance**  
+**Prerequisites:** 50 Heavy Armor, Combat Casting  
+**Description:** Your heavy armor distracts you even less, allowing you to cast Adept level spells with almost no penalty.  
+**Effect:**  
+  
+**Combat Meditation**  
+**Prerequisites:** 75 Heavy Armor, Combat Trance  
+**Description:** You're accustomed to your heavy armor so much that you can now cast even Expert level spells with relative ease.  
+**Effect:**  
+  
+**Battle Mage**  
+**Prerequisites:** 100 Heavy Armor, Combat Meditation  
+**Description:** You have mastered spellcasting while wearing heavy armor and now can even cast Master level spells with ease. Bolstered by wearing your full heavy armor, you can concentrate even more and cast all spells easier.  
+**Effect:**  
+  
+**Combat Training**  
+**Prerequisites:** 25 Heavy Armor, Conditioning  
+**Description:** You require no extra stamina for power attacks when wearing heavy armor and are less hindered by your armor. Also, your gauntlets improve your unarmed damage.  
+**Effect:**  
+  
+**Fortitude**  
+**Prerequisites:** 50 Heavy Armor, Combat Training  
+**Description:** Your training made you stronger and you are now less burdened by the rigidity of your armor. You also receive some additional stamina and carry weight. Getting hit does not disrupt your focus.  
+**Effect:**  
+  
+**Power of the Combatant**  
+**Prerequisites:** 75 Heavy Armor, Fortitude  
+**Description:** Once a day, you can now push yourself to continue fighting,  allowing you to regenerate stamina very fast. Furthermore, you learned some new tricks to overcome the mobility limitations of your armor.  
+**Effect:**  
+  
+**Juggernaut**  
+**Prerequisites:** 100 Heavy Armor, Power of the Combatant  
+**Description:** You've reached perfection in the skill of wearing heavy armor. Your armor can now be worn with less effort and protects you even more.  
+**Effect:**  
 
 ## Illusion
 
-<details>
-<summary>The School of Illusion involves manipulating the perception of the weak-minded.</summary>
-</details>
+**The School of Illusion involves manipulating the perception of the weak-minded.**
+
+![](https://i.imgur.com/Q4qXJtM.jpg)
+
+Increasing your Illusion skill reduces the cost of your Illusion spells and improves their effectiveness depending your perks. It also makes enemies less likely to resist your Illusion spells.
+
+### Perk Descriptions
+
+**Novice Illusion**  
+**Prerequisites:** None  
+**Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment the strength and duration of all Illusion spells.  
+**Effect:**  
+  
+**Apprentice Illusion**  
+**Prerequisites:** 20 Illusion, Novice Illusion  
+**Description:** By pursuing your apprenticeship in Illusion, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
+**Effect:**  
+  
+**Adept Illusion**  
+**Prerequisites:** 40 Illusion, Apprentice Illusion  
+**Description:** By advancing further into the school of Illusion, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
+**Effect:**  
+  
+**Expert Illusion**  
+**Prerequisites:** 60 Illusion, Adept Illusion  
+**Description:** You've unlocked almost every secret in the school of Illusion and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
+**Effect:**  
+  
+**Master Illusion**  
+**Prerequisites:** 80 Illusion, Expert Illusion  
+**Description:** Your knowledge of Illusion has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
+**Effect:**  
+  
+**Acoustic Manipulation**  
+**Prerequisites:** 25 Illusion, Novice Illusion  
+**Description:** After studying spells like Muffle, Arcane Resonance or Rune of Dampening, you are now familiar with manipulating sounds. Thus, you can empower these spells and their strength and duration are increased.  
+**Effect:**  
+  
+**Visual Manipulation**  
+**Prerequisites:** 35 Illusion, Novice Illusion  
+**Description:** You've experimented with spells like Dark Vision, Invisibility and Blur to manipulate your surroundings. After a lot of training you can now empower such spells, and their strength and duration are increased.  
+**Effect:**  
+  
+**Environmental Manipulation**  
+**Prerequisites:** 65 Illusion, Acoustic Manipulation, Visual Manipulation  
+**Description:** After long training with spells like Shadow Stride, Veil of Silence, Fade Other, Invisibility Sphere and Muffling Sphere, you gained a deep insight into the connections between light and sound. You can now empower these spells and their strength and duration are increased.  
+**Effect:**  
+  
+**Shadow Shaping**  
+**Prerequisites:** 70 Illusion, Expert Illusion  
+**Description:** By studying spells like Shadow Shield, Shadow Wolf and Shadow Simulacrum, you gained even deeper insights into the weave of shadows. Thus, you can empower these spells, and their strength and duration are increased.  
+**Effect:**  
+  
+**Phantasmagoria**  
+**Prerequisites:** 90 Illusion, Shadow Shaping, Environmental Manipulation, Master Illusion  
+**Description:** You've mastered the most powerful forms of Shadow Magic. Therefore, spells like Veil of Shadows, Shadow Sanctuary and Mistress of the Dark can now be empowered and their strength and duration are increased.  
+**Effect:**  
+  
+**Delusive Phantasms**  
+**Prerequisites:** 15 Illusion, Novice Illusion  
+**Description:** You have studied the most common spell formulae that affect basic emotions like fear, calmness and courage. Thus, you can empower related spells and increase their overall effectiveness.  
+**Effect:**  
+  
+**Otherworldly Phantasms**  
+**Prerequisites:** 45 Illusion, Delusive Phantasms  
+**Description:** You have extended your knowledge of affecting emotions, being able to turn your foes into berserking maniacs or cause them to fall asleep with ease. You also learned how to empower related spells.  
+**Effect:**  
+  
+**Pain and Agony**  
+**Prerequisites:** 50 Illusion, Adept Illusion  
+**Description:** Having studied spells like Phantasmal Pain and Nightmare, you can now invoke terrible agony in your foes with ease. In addition, you also learned how to empower related spells.  
+**Effect:**  
+  
+**Obliterate the Mind**  
+**Prerequisites:** 70 Illusion, Pain and Agony, Otherworldly Phantasms  
+**Description:** You have studied spells like Blackout, Command and Phantasmal Killer. Thus, you can now empower them and shatter your foes' minds with ease.  
+**Effect:**  
+  
+**Domination**  
+**Prerequisites:** 90 Illusion, Obliterate the Mind, Master Illusion  
+**Description:** Having studied spells like Phantasmal Miasma and Mind Maelstrom, there is no thinking being that can escape your influence. These spells can now be empowered and sustaining the Miasma is less demanding.  
+**Effect:**  
 
 ## Lockpicking
 
-<details>
-<summary>Lockpicking is the art of defeating mechanical locks and other similar mechanisms.</summary>
-</details>
+**Lockpicking is the art of defeating mechanical locks and other similar mechanisms.**
+
+![](https://i.imgur.com/n1iFwDk.jpg)
+
+Increasing your Lockpicking skill increases the lockpick sweet-spot for locks that are considered easy for your character. See below for information about what this means.
+
+### Perk Descriptions
+
+**Cheap Tricks**  
+**Prerequisites:** None  
+**Description:** You have learned the basics of the art of picking locks. You can now pick novice locks without difficulty, but apprentice locks remain a challenge. If you apply some basic smithing techniques, you can even forge steel ingots into lockpicks.  
+**Effect:**  
+  
+**Improved Lockpicking**  
+**Prerequisites:** 25 Lockpicking, Cheap Tricks  
+**Description:** You have mastered the basics of the art of picking locks. You can now pick apprentice locks without difficulty, but adept locks remain a challenge.  
+**Effect:**  
+  
+**Locksmithing Lore**  
+**Prerequisites:** 50 Lockpicking, Improved Lockpicking  
+**Description:** You have extended your repertoire of lockpicking tricks. Adept locks can be picked without effort and you can attempt to open expert locks.  
+**Effect:**  
+  
+**Treasure Hunter**  
+**Prerequisites:** 50 Lockpicking, Locksmithing Lore  
+**Description:** You are able to locate secret spaces in containers when you search them and can thereby find more loot.  
+**Effect:**  
+  
+**Expert Lockpicking**  
+**Prerequisites:** 75 Lockpicking, Locksmithing Lore  
+**Description:** You have nearly mastered the art of lockpicking. You can now pick expert locks without difficulty and even master locks are no longer safe from you.  
+**Effect:**  
+  
+**Masterly Lockpicking**  
+**Prerequisites:** 100 Lockpicking, Expert Lockpicking  
+**Description:** You learned everything there is to know about the art of lockpicking. You can now pick master locks without difficulty.  
+**Effect:**  
 
 ## Marksman
 
-<details>
-<summary>Archery governs the use of bows and crossbows. The greater the skill, the more deadly the shot.</summary>
-</details>
+**Archery governs the use of bows and crossbows. The greater the skill, the more deadly the shot.**
+
+![](https://i.imgur.com/YCogoPS.jpg)
+
+Increasing your Marksman skill reduces the stamina cost of firing a bow. It also increases the range at which you can land a ranged sneak attack.
+
+### Perk Descriptions
+
+**Ranged Combat Training**  
+**Prerequisites:** None  
+**Description:** After some training at the shooting range you can deal more damage with bows and crossbows. [damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]  
+**Effect:**  
+  
+**Ranger**  
+**Prerequisites:** 15 Marksman, Ranged Combat Training  
+**Description:** You improved your footwork when engaging in ranged combat with light weapons. [allows running while attacking with light bows and crossbows]  
+**Effect:**  
+  
+**Eagle Eye**  
+**Prerequisites:** 25 Marksman, Ranged Combat Training  
+**Description:** By concentrating only on your target and holding your breath, you can now aim much more precisely. [zoom in by holding right mouse button]  
+**Effect:**  
+  
+**Marksman's Focus**  
+**Prerequisites:** 50 Marksman, Eagle Eye  
+**Description:** When fully focusing on your target, everything around you seems to slow down remarkably. [time slows down while zooming, -25% weapon weight penalties]  
+**Effect:**  
+  
+**Rapid Reload**  
+**Prerequisites:** 60 Marksman, Eagle Eye  
+**Description:** Your have familiarized yourself with the mechanics of your crossbow and can use this knowledge to reload it significantly faster. [+50% reload speed with crossbows]  
+**Effect:**  
+  
+**Power Shot**  
+**Prerequisites:** 75 Marksman, Eagle Eye  
+**Description:** You have discovered the art of aiming at tendons and joints. Your shots will now have a chance to stagger enemies [chance to stagger targets]  
+**Effect:**  
+  
+**Quick Shot**  
+**Prerequisites:** 60 Marksman, Eagle Eye  
+**Description:** You have learned to draw and fire in one single movement, increasing your rate of fire with bows greatly. [+50% draw speed with bows]  
+**Effect:**  
+  
+**Precise Aim**  
+**Prerequisites:** 20 Marksman, Ranged Combat Training  
+**Description:** Your aim is now precise enough to target weak spots in the enemy's defenses. [damage x 1.2 with bow and crossbow attacks]  
+**Effect:**  
+  
+**Piercing Shot**  
+**Prerequisites:** 45 Marksman, Precise Aim  
+**Description:** You've learned how to hit the weakest parts of armor, making armored foes more vulnerable to ranged weapons. [+50% armor penetration from ammunition]  
+**Effect:**  
+  
+**Penetrating Shot**  
+**Prerequisites:** 80 Marksman, Piercing Shot  
+**Description:** You've mastered the technique of hitting weak armor parts, making armored foes even more vulnerable to ranged weapons. [+50% armor penetration from ammunition]  
+**Effect:**  
+  
+**Stunning Precision**  
+**Prerequisites:** 100 Marksman, Penetrating Shot, Power Shot  
+**Description:** Any successful staggering shot will almost always stun the target momentarily. [staggering hits will also stun the target]  
+**Effect:**  
+  
+**Hunter 1**  
+**Prerequisites:** None  
+**Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.1, physical damage taken x 0.9, +10% passive poison and disease resist]  
+**Effect:**  
+  
+**Hunter 2**  
+**Prerequisites:** Hunter 1  
+**Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.2, physical damage taken x 0.8, +20% passive poison and disease resist]  
+**Effect:**  
+  
+**Hunter 3**  
+**Prerequisites:** Hunter 2  
+**Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.3, physical damage taken x 0.7, +30% passive poison and disease resist]  
+**Effect:**  
+  
+**Bow Strike 1**  
+**Prerequisites:** None  
+**Description:** You can use your bow or crossbow as a melee weapon in close combat. [+15 bash damage, bash causes stagger, -3 bash stamina cost]  
+**Effect:**  
+  
+**Bow Strike 2**  
+**Prerequisites:** Character Level 15, Bow Strike 1  
+**Description:** You can use your bow or crossbow as a melee weapon in close combat. [+30 bash damage, bash causes stagger, -6 bash stamina cost]  
+**Effect:**  
+  
+**Bow Strike 3**  
+**Prerequisites:** Character Level 30, Bow Strike 2  
+**Description:** You can use your bow or crossbow as a melee weapon in close combat. [+45 bash damage, bash causes stagger, -10 bash stamina cost]  
+**Effect:**  
 
 ## One-handed
 
@@ -509,6 +1062,8 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 <details>
 <summary>The School of Restoration involves both healing and protecting spells, as well as those that undo the undead.</summary>
 </details>
+
+Increasing your Restoration skill reduces the cost of your Restoration spells and improves their effectiveness depending your perks.
 
 ## Smithing
 
