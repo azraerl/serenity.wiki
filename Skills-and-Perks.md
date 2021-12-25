@@ -1047,29 +1047,448 @@ Increasing your Marksman skill reduces the stamina cost of firing a bow. It also
 
 ## One-handed
 
-<details>
-<summary>The skill to use light weaponry, among which are daggers, swords, axes and maces, and also, hand-to-hand combat.</summary>
-</details>
+**The skill to use light weaponry, among which are daggers, swords, axes and maces, and also, hand-to-hand combat.**
+
+![](https://i.imgur.com/y3eKG4V.jpg)
+
+Increasing your One-handed skill reduces the stamina cost of attacking with one-handed weapons.
+
+### Perk Descriptions
+
+**Brawler**  
+**Prerequisites:** None  
+**Description:** You've trained on the basics of hand-to-hand combat, and can throw harder punches. [base unarmed damage +10, extra +3 when under 255 base Health+Stamina]  
+**Effect:**  
+  
+**Boxing Focus 1**  
+**Prerequisites:** 25 One-handed, Brawler  
+**Description:** You've learned the basics of combat boxing, allowing you to increase your attack rate with cestuses slightly. [+3% attack speed, +1% movement speed, +7 armor penetration]  
+**Effect:**  
+  
+**Boxing Focus 2**  
+**Prerequisites:** 50 One-handed, Boxing Focus 1  
+**Description:** You've aquired the advanced techniques of combat boxing, further increasing your attack rate with them. [+6% attack speed, +2% movement speed, +14 armor penetration]  
+**Effect:**  
+  
+**Boxing Focus 3**  
+**Prerequisites:** 75 One-handed, Boxing Focus 2  
+**Description:** You've become a master of combat boxing, allowing you to swing your fists so fast that it's almost undectecable to the mortal eye. [+10% attack speed, +3% movement speed, +21 armor penetration]  
+**Effect:**  
+  
+**Grappling Focus 1**  
+**Prerequisites:** 25 One-handed, Brawler  
+**Description:** You've learned the basics of grappling, allowing you to disarm your opponents and make them trip and fall. [+3% disarm chance, +3% knockdown chance with power attacks, +5 armor penetration]  
+**Effect:**  
+  
+**Grappling Focus 2**  
+**Prerequisites:** 50 One-handed, Grappling Focus 1  
+**Description:** You've aquired the advanced techniques of grappling, further increasing your chance of disarming and knockdown. [+6% disarm chance, +6% knockdown chance with power attacks, +10 armor penetration]  
+**Effect:**  
+  
+**Grappling Focus 3**  
+**Prerequisites:** 50 One-handed, Grappling Focus 2  
+**Description:** You've become a master of grappling, allowing you to deny enemies of thier ability to fight back. [+10% disarm chance, +10% knockdown chance with power attacks, +15 armor penetration]  
+**Effect:**  
+  
+**Weapon Mastery 1**  
+**Prerequisites:** None  
+**Description:** Your improved fighting techniques allow you to swing one-handed weapons and fists with less effort and deal more damage. [damage x 1.2, -50% weapon weight penalties]  
+**Effect:**  
+  
+**Weapon Mastery 2**  
+**Prerequisites:** Weapon Mastery 1  
+**Description:** Your improved fighting techniques increase your damage dealt with one-handed weapons and fists greatly. [damage x 1.4, -50% weapon weight penalties]  
+**Effect:**  
+  
+**Penetrating Strikes**  
+**Prerequisites:** 20 One-handed, Weapon Mastery 1  
+**Description:** Your power attacks with one-handed weapons are now devastating enough to penetrate enemy armor and less exhausting. [-50% power attack stamina cost, +5 armor penetration]  
+**Effect:**  
+  
+**Dagger Focus 1**  
+**Prerequisites:** 25 One-handed, Penetrating Strikes  
+**Description:** You learned some dirty tricks for your dagger and are more likely to find weak spots in enemy armor. [irresistable sneak attack damage x 1.25, +10 armor penetration]  
+**Effect:**  
+  
+**Dagger Focus 2**  
+**Prerequisites:** 50 One-handed, Dagger Focus 1  
+**Description:** A dagger in your hand turns into a deadly weapon that will find a weakness in every armor. [irresistable sneak attack damage x 1.55, +20 armor penetration]  
+**Effect:**  
+  
+**Dagger Focus 3**  
+**Prerequisites:** 75 One-handed, Dagger Focus 2  
+**Description:** You have mastered the deadly art of the dagger and enemy armor stands no chance against your precision. [irresistable sneak attack damage x 2, +30 armor penetration]  
+**Effect:**  
+  
+**War Axe Focus 1**  
+**Prerequisites:** 25 One-handed, Penetrating Strikes  
+**Description:** You've become familiar with war axes, thereby increasing their damage and armor penetration. [damage x 1.05, +10 armor penetration]  
+**Effect:**  
+  
+**War Axe Focus 2**  
+**Prerequisites:** 50 One-handed, War Axe Focus 1  
+**Description:** You've become an advanced axe fighter, further increasing their damage and armor penetration. [damage x 1.15, +20 armor penetration]  
+**Effect:**  
+  
+**War Axe Focus 3**  
+**Prerequisites:** 75 One-handed, War Axe Focus 2  
+**Description:** Having mastered war axe combat, they start to feel like an almost natural extension of your arm. [damage x 1.3, +30 armor penetration]  
+**Effect:**  
+  
+**Mace Focus 1**  
+**Prerequisites:** 25 One-handed, Penetrating Strikes  
+**Description:** You've become familiar with war axes, thereby increasing their damage and armor penetration. [damage x 1.05, +10 armor penetration]  
+**Effect:**  
+  
+**Mace Focus 2**  
+**Prerequisites:** 50 One-handed, Mace Focus 1  
+**Description:** You've become an advanced mace fighter and know how to find weak spots in enemy armor. [power attack damage x 1.1, +30 armor penetration]  
+**Effect:**  
+  
+**Mace Focus 3**  
+**Prerequisites:** 75 One-handed, Mace Focus 2  
+**Description:** You've become a masterly mace fighter, rendering armor almost useless. [power attack damage x 1.15, +45 armor penetration]  
+**Effect:**  
+  
+**Sword Focus 1**  
+**Prerequisites:** 25 One-handed, Penetrating Strikes  
+**Description:** You've learned the basics of sword combat, allowing you to increase your attack rate with them slightly. [+8% attack speed, +7 armor penetration]  
+**Effect:**  
+  
+**Sword Focus 2**  
+**Prerequisites:** 50 One-handed, Sword Focus 1  
+**Description:** You've acquired the advanced techniques of sword combat, further increasing your attack rate with them. [+16% attack speed, +14 armor penetration]  
+**Effect:**  
+  
+**Sword Focus 3**  
+**Prerequisites:** 75 One-handed, Sword Focus 2  
+**Description:** You've become a master of sword combat, allowing you to swing swords so fast that it's almost undetectable to the mortal eye. [+24% attack speed, +21 armor penetration]  
+**Effect:**  
+  
+**Powerful Strike**  
+**Prerequisites:** 50 One-handed, Penetrating Strikes  
+**Description:** You know how to put the maximum force into your power attacks which are now even more devastating. [power attack damage x 1.2]  
+**Effect:**  
+  
+**Powerful Charge**  
+**Prerequisites:** 50 One-handed, Penetrating Strikes  
+**Description:** You have learned to perform a leaping power attack while sprinting, inflicting terrible wounds. [unlocks sprinting power attack, -25% weapon weight penalties]  
+**Effect:**  
+  
+**Stunning Charge**  
+**Prerequisites:** 100 One-handed, Powerful Strike, Powerful Charge  
+**Description:** Putting your whole weight behind your charge, your forward power attacks now have enough momentum to knock down opponent. [forward power attacks can knock down]  
+**Effect:**  
+  
+**Balanced Wielding 1**  
+**Prerequisites:** 25 One-handed, Weapon Mastery 1  
+**Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.06, 6% attack speed]  
+**Effect:**  
+  
+**Balanced Wielding 2**  
+**Prerequisites:** 50 One-handed, Balanced Wielding 1  
+**Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.12, 12% attack speed]  
+**Effect:**  
+  
+**Balanced Wielding 3**  
+**Prerequisites:** 75 One-handed, Balanced Wielding 2  
+**Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.2, 20% attack speed]  
+**Effect:**  
+  
+**Flurry 1**  
+**Prerequisites:** 25 One-handed, Weapon Mastery 1  
+**Description:** When fighting with one-handed weapons, you are able to attack faster than normal. [+10% attack speed]  
+**Effect:**  
+  
+**Flurry 2**  
+**Prerequisites:** 50 One-handed, Flurry 1  
+**Description:** When fighting with one-handed weapons, you're able to attack even faster. [+25% attack speed]  
+**Effect:**  
+  
+**Storm of Steel**  
+**Prerequisites:** 75 One-handed, Flurry 1  
+**Description:** You've become very skilled in wielding two weapons at once. [dual-wield power attack damage x 1.25]  
+**Effect:**  
+  
+**Armed Spellcasting 1**  
+**Prerequisites:** 25 One-handed, Weapon Mastery 1  
+**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
+**Effect:**  
+  
+**Armed Spellcasting 2**  
+**Prerequisites:** 50 One-handed, Armed Spellcasting 1  
+**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
+**Effect:**  
+  
+**Armed Spellcasting 3**  
+**Prerequisites:** 75 One-handed, Armed Spellcasting 2  
+**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
+**Effect:**  
 
 ## Pickpocket
 
-<details>
-<summary>The stealthy art of picking an unsuspecting target's pockets.</summary>
-</details>
+**The stealthy art of picking an unsuspecting target's pockets.**
+
+![](https://i.imgur.com/dwn6zDb.jpg)
+
+Increasing your Pickpocket skill increases your chance of pickpocketing an item.
+
+### Perk Descriptions
+
+**Nimble Fingers 1**  
+**Prerequisites:** None  
+**Description:** You've spent some time improving your sleight of hand, which gives you substantial chances when pickpocketing.  
+**Effect:**  
+  
+**Nimble Fingers 2**  
+**Prerequisites:** Nimble Fingers 1  
+**Description:** People shouldn't burden themselves with purses and keys. Luckily, you now can free them from these burdens more easily.  
+**Effect:**  
+  
+**Cutpurse**  
+**Prerequisites:** 25 Pickpocket, Nimble Fingers 1  
+**Description:** As you practice with your pickpocketing, you get better at avoiding discovery.  
+**Effect:**  
+  
+**Deadly Gift**  
+**Prerequisites:** 25 Pickpocket, Cutpurse  
+**Description:** Your fingers have become very nimble, and they allow you to apply poisons on your victims. Why fight if a vial of deadly venom can also do the trick?  
+**Effect:**  
+  
+**Nightly Thief**  
+**Prerequisites:** 50 Pickpocket, Cutpurse  
+**Description:** You have learned how to avoid waking up targets during your "nightly visits", so you can free them from their worldly burdens with ease.  
+**Effect:**  
+  
+**Misdirection**  
+**Prerequisites:** 75 Pickpocket, Nightly Thief  
+**Description:** Why should someone own a nice weapon or piece of jewelry when it could be yours? Now you can sometimes adjust this inequity.  
+**Effect:**  
+  
+**Perfected Art**  
+**Prerequisites:** 100 Pickpocket, Misdirection  
+**Description:** After having learned everything there is to know about thievery, your legendary skill means you almost never get caught.  
+**Effect:**  
 
 ## Restoration
 
-<details>
-<summary>The School of Restoration involves both healing and protecting spells, as well as those that undo the undead.</summary>
-</details>
+**The School of Restoration involves both healing and protecting spells, as well as those that undo the undead.**
+
+![](https://i.imgur.com/I54BFx2.jpg)
 
 Increasing your Restoration skill reduces the cost of your Restoration spells and improves their effectiveness depending your perks.
 
+### Perk Descriptions
+
+**Aedric Realignment**  
+**Prerequisites:** None  
+**Description:** You've performed rituals to the Aedra, sacrificing part of yourself as an offering. Some Aedra may show mercy - if you haven't transgressed too severely - but your misdeeds will not be forgotten...  
+**Effect:**  
+  
+**Novice Restoration**  
+**Prerequisites:** None  
+**Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Restoration spells.  
+**Effect:**  
+  
+**Apprentice Restoration**  
+**Prerequisites:** 25 Restoration, Novice Restoration  
+**Description:** By pursuing your apprenticeship in Restoration, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
+**Effect:**  
+  
+**Adept Restoration**  
+**Prerequisites:** 50 Restoration, Apprentice Restoration  
+**Description:** By advancing further into the school of Restoration, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
+**Effect:**  
+  
+**Expert Restoration**  
+**Prerequisites:** 75 Restoration, Adept Restoration  
+**Description:** You've unlocked almost every secret in the school of Restoration and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
+**Effect:**  
+  
+**Master Restoration**  
+**Prerequisites:** 100 Restoration, Expert Restoration  
+**Description:** Your knowledge of Restoration has become all-encompassing.You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
+**Effect:**  
+  
+**Benefactor's Insight**  
+**Prerequisites:** 25 Restoration, Novice Restoration  
+**Description:** You learned how to empower Restoration spells. Therefore, you are now able to overcharge their effects.  
+**Effect:**  
+  
+**Focused Mind**  
+**Prerequisites:** 25 Restoration, Apprentice Restoration  
+**Description:** You've learned to focus your mind. Thus, you can keep your concentration even in stressful situations and regenerate your magicka faster.  
+**Effect:**  
+  
+**Power of Life**  
+**Prerequisites:** 50 Restoration, Focused Mind  
+**Description:** Your studies of healing magic now grant you the power of making yourself almost invulnerable for a short duration once a day.  
+**Effect:**  
+  
+**Essence of Life**  
+**Prerequisites:** 75 Restoration, Power of Life  
+**Description:** Your understanding of healing and how magic and life are intertwined allows you to call upon your newfound power more often.  
+**Effect:**  
+  
+**Improved Wards**  
+**Prerequisites:** 75 Restoration, Novice Restoration  
+**Description:** Your arcane wards now absorb magicka from incoming spells and have slightly improved efficiency.  
+**Effect:**  
+  
+**Ward Mastery 1**  
+**Prerequisites:** 25 Restoration, Novice Restoration  
+**Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.85, +5% magic resist while having ward spell on hand]  
+**Effect:**  
+  
+**Ward Mastery 2**  
+**Prerequisites:** 25 Restoration, Ward Mastery 1  
+**Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.7, +10% magic resist while having ward spell on hand]  
+**Effect:**  
+  
+**Ward Mastery 3**  
+**Prerequisites:** 25 Restoration, Ward Mastery 2  
+**Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.5, +15% magic resist while having ward spell on hand]  
+**Effect:**  
+  
+**Improved Healing**  
+**Prerequisites:** 50 Restoration, Novice Restoration  
+**Description:** You've gained more knowledge about restorative magics, allowing you to heal wounds more efficiently with your healing spells.  
+**Effect:**  
+  
+**Respite**  
+**Prerequisites:** 75 Restoration, Improved Healing  
+**Description:** In addition to curing wounds, your healing spells now reinvigorate the body itself, restoring the affected subject's stamina.  
+**Effect:**  
+  
+**Divine Light 1**  
+**Prerequisites:** 25 Restoration, Novice Restoration  
+**Description:** You are able to intensify the heat of your sun spells. Thus, they now deal increased damage.  
+**Effect:**  
+  
+**Divine Light 2**  
+**Prerequisites:** 50 Restoration, Divine Light 1  
+**Description:** Your sun spells burn with almost otherworldly heat and smite the undead with terrifying ease.  
+**Effect:**  
+  
+**Blinding Light**  
+**Prerequisites:** 50 Restoration, Divine Light 1  
+**Description:** Your higher level sun spells are so bright that all but the most powerful foes are stunned, living and dead.  
+**Effect:**  
+  
+**Mysticism**  
+**Prerequisites:** 100 Restoration, Blinding Light  
+**Description:** You've learned the art of weaving mystical energies into your spells, making all of them more effective against the undead and Daedra.  
+**Effect:**  
+  
+**Venomancer 1**  
+**Prerequisites:** 25 Restoration, Novice Restoration  
+**Description:** You are able to intensify the potency of your poison spells. Thus, they now deal increased damage.  
+**Effect:**  
+  
+**Venomancer 2**  
+**Prerequisites:** 50 Restoration, Venomancer 1  
+**Description:** You are able to greatly intensify the potency of your poison spells. Thus, they now deal far more damage.  
+**Effect:**  
+  
+**Sap Strength**  
+**Prerequisites:** 75 Restoration, Venomancer 1  
+**Description:** Your poison spells now sap the strength from your foes, damaging stamina as well.  
+**Effect:**  
+  
+**Poison Master**  
+**Prerequisites:** 100 Restoration, Sap Strength  
+**Description:** Your fascination for poison now grants you a natural resistance to it, while also increasing all your poison spells power even further.  
+**Effect:**  
+
 ## Smithing
 
-<details>
-<summary>The art of creating and improving weapons and armour from raw materials.</summary>
-</details>
+**The art of creating and improving weapons and armour from raw materials.**
+
+![](https://i.imgur.com/jNqTskm.jpg)
+
+Increasing your Smithing skill improves your ability to temper your weapons and armor.
+
+### Perk Descriptions
+
+**Craftsmanship**  
+**Prerequisites:** None  
+**Description:** You've acquired the basics of craftsmanship and know how to properly use all kinds of tools. Thus, you are able to craft and improve a wide variety of common goods.  
+**Effect:**  
+  
+**Advanced Blacksmithing**  
+**Prerequisites:** 50 Smithing, Craftsmanship  
+**Description:** You've gained quite some finesse, allowing you to craft plate armor and fine jewelry. You have also found a way to melt and crush certain gems into alchemically usable dust.  
+**Effect:**  
+  
+**Arcane Craftsmanship**  
+**Prerequisites:** 50 Smithing, Advanced Blacksmithing  
+**Description:** After reading a tome about the ancient secrets of explosive dwemer bolts, you've learned the necessary techniques to craft bolts and arrows that will explode with elemental fury upon impact.  
+**Effect:**  
+  
+**Legendary Blacksmithing**  
+**Prerequisites:** 100 Smithing, Advanced Blacksmithing  
+**Description:** You make steel sing songs on the anvil. Your hammer is no longer a mere tool, but a loom that weaves the fabric of myths. You can even improve the divine artifacts of Aedra and Daedra.  
+**Effect:**  
+  
+**Morrowind Smithing 1**  
+**Prerequisites:** 25 Smithing, Craftsmanship  
+**Description:** As a rule, Dunmer are masters of the processing of bone of the fauna of Morrowind, but you have mastered their knowledge with the help of this compendium written by the famous blacksmith of Morrowind.  
+**Effect:**  
+  
+**Morrowind Smithing 2**  
+**Prerequisites:** 50 Smithing, Morrowind Smithing 1  
+**Description:** You have honed your bone processins skills and are now able to work with such complex material as chitin. Having read the compendium to the holes, you have become a amster of this technology.  
+**Effect:**  
+  
+**Advanced Light Armors**  
+**Prerequisites:** 25 Smithing, Craftsmanship  
+**Description:** You've been able to learn more advanced techniques, allowing you to craft and efficiently improve scale armor.  
+**Effect:**  
+  
+**Elven Smithing**  
+**Prerequisites:** 50 Smithing, Advanced Light Armors  
+**Description:** You've gained enough finesse to create and improve Elven armor and weapons by studying the Elven craftmanship carefully.  
+**Effect:**  
+  
+**Glass Smithing**  
+**Prerequisites:** 75 Smithing, Elven Smithing  
+**Description:** Crafting and improving Glass equipment is not for the unskilled, but having studied intensely, you aren't one of them any more.  
+**Effect:**  
+  
+**Dwarven Smithing**  
+**Prerequisites:** 25 Smithing, Craftsmanship  
+**Description:** You've studied some long-lost schematics of dwarven equipment and acquired the secret knowledge of how to create and improve them efficiently.  
+**Effect:**  
+  
+**Orcish & Nordic Smithing 1**  
+**Prerequisites:** 50 Smithing, Dwarven Smithing  
+**Description:** Orcish equipment is hard to craft, but you've got what it takes. Especially the schematics! You can craft and improve it easily and most efficiently.  
+**Effect:**  
+  
+**Orcish & Nordic Smithing 2**  
+**Prerequisites:** 55 Smithing, Orcish & Nordic Smithing 1  
+**Description:** The key mixture found in Nordic equipment is the blend of Quicksilver and Ebony ore. The combination creates some of the hardest alloys on Nirn. In addition to working with Oricsh you can now work with Nordic materials.  
+**Effect:**  
+  
+**Ebony & Stahlrim Smithing 1**  
+**Prerequisites:** 75 Smithing, Orcish & Nordic Smithing 2  
+**Description:** Ebony weapons and armor - some even fail at heating the metal. But not you. Now that you've studied the related schematics, you can craft and improve ebony equipment with ease.  
+**Effect:**  
+  
+**Ebony & Stahlrim Smithing 2**  
+**Prerequisites:** 85 Smithing, Ebony & Stahlrim Smithing 1  
+**Description:** Around the world, only a few know the secret of properly processing enchanted ice, but you were lucky, for the help you provided to Skaals, they agreed to share their secrets. You can now work with Stalhrim in addition to working with Ebony.  
+**Effect:**  
+  
+**Daedric Smithing**  
+**Prerequisites:** 100 Smithing, Ebony & Stahlrim Smithing 2  
+**Description:** The creation of daedric weapons and armor is a secret few mortals know - still, somehow you managed to acquire this knowledge...  
+**Effect:**  
+  
+**Draconic Blacksmithing**  
+**Prerequisites:** 100 Smithing, Glass Smithing or Ebony & Stahlrim Smithing 1  
+**Description:** The scales and bones of dragons are probably the hardest material to work with, but you've mastered even this art since you studied that old compendium.  
+**Effect:**  
 
 ## Sneak
 
@@ -1148,12 +1567,215 @@ Your Marksman skill limits the maximum which at which you can land a ranged snea
 
 ## Speech
 
-<details>
-<summary>Those who dabble in the fine art of speechcraft are able to haggle for the best prices, and to convince about anyone of anything.</summary>
-</details>
+**Those who dabble in the fine art of speechcraft are able to haggle for the best prices, and to convince about anyone of anything.**
+
+![](https://i.imgur.com/UQxp3dt.jpg)
+
+Increasing your Speech skill improves your ability to barter and persuade others.
+
+### Perk Descriptions
+
+**Haggling**  
+**Prerequisites:** None  
+**Description:** You've learned how to deal with Skyrim's greedy merchants and how to haggle for better prices.  
+**Effect:**  
+  
+**Merchant**  
+**Prerequisites:** 50 Speech, Haggling  
+**Description:** Your trading skills are good enough to sell almost anything to any merchant willing to trade with you, and you can invest some of your gold with a shopkeeper to increase his available gold permanently.  
+**Effect:**  
+  
+**Fencing**  
+**Prerequisites:** 100 Speech, Merchant  
+**Description:** You've become so persuasive that you could make almost anyone believe that your goods are of a legal origin.  
+**Effect:**  
+  
+**Silver Tongue**  
+**Prerequisites:** 25 Speech, Haggling  
+**Description:** You've spent quite some time improving your rhetorical skills and are now able to greatly influence any conversation and to fascinate the opposite gender. You also get better offers at respective vendors.  
+**Effect:**  
+  
+**Leadership**  
+**Prerequisites:** 75 Speech, Silver Tongue  
+**Description:** Your rhetorical skill makes you the perfect leader. By inspiring all those who fight by your side, you encourage your followers to always push their abilities to their very limits.  
+**Effect:**  
+  
+**Masquerade**  
+**Prerequisites:** 50 Speech, Silver Tongue  
+**Description:** You've become proficient at acting, and with the right equipment you can now disguise yourself, although sometimes people can still tell that you are not truly one of them.  
+**Effect:**  
+  
+**Masquerade**  
+**Prerequisites:** 100 Speech, Masquerade  
+**Description:** There is no role you cannot play, and your acting is so believable that there is almost no way for others to see through your disguises.  
+**Effect:**  
+  
+**Lore of the Thu'um**  
+**Prerequisites:** None  
+**Description:** You've been studying the lore and ancient script of dragons and the Thu'um. Thus, you can shout more often.  
+**Effect:**  
+  
+**Destructive Urge**  
+**Prerequisites:** Lore of the Thu'um  
+**Description:** The horrors that the Thu'um can inflict are etched into your mind just as you have seen them etched into stone. Your Thu'um will wreak even greater havoc among your unfortunate foes.  
+**Effect:**  
+  
+**Indomitable Force**  
+**Prerequisites:** Lore of the Thu'um  
+**Description:** You know what it means to be called Ysmir, Dragon of the North. As you have withstood the test of Thu'um, so you will withstand the Thu'um of others.  
+**Effect:**  
+  
+**Spiritual Equilibrium**  
+**Prerequisites:** Lore of the Thu'um  
+**Description:** You have been guided in meditating on the Thu'um. Now your shouts linger, lasting longer than they did before.  
+**Effect:**  
+  
+**The Way of the Voice**  
+**Prerequisites:** Lore of the Thu'um  
+**Description:** You've meditated thoroughly, and acquired vast insights into the Way of the Voice. Thus, you can call upon the power of your Thu'um rapidly once each day.  
+**Effect:**  
+  
+**Tongue's Insight**  
+**Prerequisites:** Lore of the Thu'um  
+**Description:** You've spent time meditating on the Way of the Voice, unearthing more knowledge and gaining valuable insights. Thus, you can harness the might of yet another word of power.  
+**Effect:**  
+  
+**Commander 1**  
+**Prerequisites:** None  
+**Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +10% fortify skill, +3 unarmed damage, +50 magicka & stamina, +25% magicka & stamina regeneration]  
+**Effect:**  
+  
+**Commander 2**  
+**Prerequisites:** Character Level 15, Commander 1  
+**Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +20 % fortify skill, +6 unarmed damage, +100 magicka & stamina, +50% magicka & stamina regeneration]  
+**Effect:**  
+  
+**Commander 3**  
+**Prerequisites:** Character Level 30, Commander 2  
+**Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +30 % fortify skill, +10 unarmed damage, +150 magicka & stamina, +75% magicka & stamina regeneration]  
+**Effect:**  
+  
+**Shout Focus 1**  
+**Prerequisites:** None  
+**Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.05, -10% shout cooldown]  
+**Effect:**  
+  
+**Shout Focus 2**  
+**Prerequisites:** Character Level 15, Shout Focus 1  
+**Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.1, -20% shout cooldown]  
+**Effect:**  
+  
+**Shout Focus 3**  
+**Prerequisites:** Character Level 30, Shout Focus 2  
+**Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.15, -30% shout cooldown]  
+**Effect:**  
 
 ## Two-handed
 
-<details>
-<summary>The art of combat using two-handed weapons, such as greatswords, battle axes, warhammers, and battlestaves.</summary>
-</details>
+**The art of combat using two-handed weapons, such as greatswords, battle axes, warhammers, and battlestaves.**
+
+![](https://i.imgur.com/ubk0NYS.jpg)
+
+Increasing your Two-handed skill reduces the stamina cost of attacking with two-handed weapons.
+
+### Perk Descriptions
+
+**Great Weapon Mastery 1**  
+**Prerequisites:** None  
+**Description:** Your improved fighting techniques increase your damage dealt with two-handed weapons. [damage x 1.2, -50% weapon weight penalties]  
+**Effect:**  
+  
+**Great Weapon Mastery 2**  
+**Prerequisites:** Great Weapon Mastery 1  
+**Description:** Your improved fighting techniques increase your damage dealt with two-handed weapons even more. [damage x 1.4, -50% weapon weight penalties]  
+**Effect:**  
+  
+**Barbaric Might**  
+**Prerequisites:** 20 Two-handed, Great Weapon Mastery 1  
+**Description:** Your power attacks become mighty blows that will penetrate armor and are less tiring. [-50% power attack stamina cost, +5 armor penetration]  
+**Effect:**  
+  
+**Battle Axe Focus 1**  
+**Prerequisites:** 25 Two-handed, Barbaric Might  
+**Description:** You've become familiar with battle axes, thereby increasing their damage and armor penetration. [damage x 1.1, +10 armor penetration]  
+**Effect:**  
+  
+**Battle Axe Focus 2**  
+**Prerequisites:** 50 Two-handed, Battle Axe Focus 1  
+**Description:** You've become an advanced battle axe fighter, further increasing their damage and armor penetration. [damage x 1.2, +20 armor penetration]  
+**Effect:**  
+  
+**Battle Axe Focus 3**  
+**Prerequisites:** 75 Two-handed, Battle Axe Focus 2  
+**Description:** You've become a master of battle axe combat, allowing you to perform devastating attacks with them. [damage x 1.3, +30 armor penetration]  
+**Effect:**  
+  
+**Battlestaff Focus 1**  
+**Prerequisites:** 25 Two-handed, Barbaric Might  
+**Description:** You've learned the basics of battlestaff combat, allowing you to increase your attack rate with them slightly. [+8% attack speed with battlestaves, +7 armor penetration]  
+**Effect:**  
+  
+**Battlestaff Focus 2**  
+**Prerequisites:** 50 Two-handed, Battlestaff Focus 1  
+**Description:** You've acquired the advanced techniques of battlestaff combat, further increasing your attack rate with them. [+16% attack speed with battlestaves, +14 armor penetration]  
+**Effect:**  
+  
+**Battlestaff Focus 3**  
+**Prerequisites:** 75 Two-handed, Battlestaff Focus 2  
+**Description:** You're a master of battlestaff combat, making your swings even faster. [+24% attack speed with battlestaves, +21 armor penetration]  
+**Effect:**  
+  
+**Greatsword Focus 1**  
+**Prerequisites:** 25 Two-handed, Barbaric Might  
+**Description:** You've learned the basics of greatsword combat, allowing you to increase your attack rate with them slightly. [+8% attack speed with greatswords, +7 armor penetration]  
+**Effect:**  
+  
+**Greatsword Focus 2**  
+**Prerequisites:** 50 Two-handed, Greatsword Focus 1  
+**Description:** You've acquired the advanced techniques of greatsword combat, further increasing your attack rate with them. [+16% attack speed with greatswords, +14 armor penetration]  
+**Effect:**  
+  
+**Greatsword Focus 3**  
+**Prerequisites:** 75 Two-handed, Greatsword Focus 2  
+**Description:** You're a master of greatsword combat, making your swings even faster. [+24% attack speed with greatswords, +21 armor penetration]  
+**Effect:**  
+  
+**Warhammer Focus 1**  
+**Prerequisites:** 25 Two-handed, Barbaric Might  
+**Description:** You've become familiar with warhammers, enabling you to partly use their ability to penetrate your foes' armor. [power attack damage x 1.05, +15 armor penetration]  
+**Effect:**  
+  
+**Warhammer Focus 2**  
+**Prerequisites:** 50 Two-handed, Warhammer Focus 1  
+**Description:** You've become an advanced warhammer fighter, further increasing your ability to penetrate armor with them. [power attack damage x 1.1, +30 armor penetration]  
+**Effect:**  
+  
+**Warhammer Focus 3**  
+**Prerequisites:** 75 Two-handed, Warhammer Focus 2  
+**Description:** You've become a masterly warhammer fighter, rendering armor almost useless. [power attack damage x 1.15, +45 armor penetration]  
+**Effect:**  
+  
+**Devastating Charge**  
+**Prerequisites:** 50 Two-handed, Barbaric Might  
+**Description:** You've learned to perform a leaping power attack while sprinting, reducing your enemies to smithereens. [unlocks sprinting power attack, -25% weapon weight penalties]  
+**Effect:**  
+  
+**Devastating Strike**  
+**Prerequisites:** 50 Two-handed, Barbaric Might  
+**Description:** Your two-handed combat style has improved so much that all power attacks have become devastating. [power attack damage x 1.25]  
+**Effect:**  
+  
+**Cleave**  
+**Prerequisites:** 75 Two-handed, Devastating Charge, Devastating Strike  
+**Description:** Your power attacks are truly devastating and you can cut down multiple foes with a single sweeping blow. [sideways power attack can hit multiple targets]  
+**Effect:**  
+  
+**Devastating Cleave**  
+**Prerequisites:** 100 Two-handed, Cleave  
+**Description:** Putting your whole weight behind your swing, your sidewards power attacks are now powerful enough to knock down foes. [sideways power attacks can knock down]  
+**Effect:**  
+  
+**Mighty Strike**  
+**Prerequisites:** 100 Two-handed, Devastating Cleave  
+**Description:** You can kill almost any foe with a single strike of your two-hander, as your blows even fell giants with ease. [damage x 1.25]  
+**Effect:**  
