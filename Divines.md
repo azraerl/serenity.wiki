@@ -2,8 +2,10 @@ Serenity uses [Immersive Divine Blessings](https://www.nexusmods.com/skyrim/mods
 
 
 ## Akatosh
-<details><summary>
 The Dragon of Time and chief Aedra of the Imperial Cult pantheon.
+<details>
+<summary>
+See more
 </summary>
 <br>
 
@@ -37,8 +39,10 @@ _Jaws of Alduin_ weakens PCs who transgress too severely.
 
 
 ## Arkay
-<details><summary>
 Aedra of the Cycle of Life, Death, Mortals burials, and funeral rites.
+<details>
+<summary>
+See more
 </summary>
 <br>
 
@@ -89,5 +93,48 @@ This occurs if:
   * PC traps more than 5 souls into soul gems (manipulating souls away from Arkay's control).
   * PC has any Conjuration perks or learned any Conjuration spells related to necromancy.
   * PC has any Daedric Artifacts, including the Necromancer's Amulet. 
+
+</details>
+
+## Auri-El
+Auri-El is the chief of most Aldmeri pantheons, and the majority of Altmer and Bosmer claim direct descendency from him. 
+<details>
+<summary>
+See more
+</summary>
+<br>
+
+> Auri-El has little regard for the races of Men, Beasts, or the lower castes of Mer, though he won't deny minor benefits to those who are not his children if they serve his purposes. This is not true for Nords though, as any benefit to Nords gives strength to his enemies in the long lasting war over Mundus he and Anui-El have waged with Sithis, Shor/Lorkhan, and Kyne.
+
+> Alduin poses a threat to Auri-El's supremacy, challenging the existence of self/time, while dragons serving Alduin are disloyal to Auri-El's will. Though Auri-El and his Mer followers seek to end Mundus and its control over them, they want to do so on their own terms. Altmer and Bosmer adherents who fight to end the Skyrim dragon crisis earn the greater blessings of Auri-El. Auri-El further exalts Altmer and Bosmer who protect the sun.
+
+**Blessing Conditions**
+
+Receiving greater blessings requires that the PC is an Altmer or Bosmer and is not wearing any Imperial Cult amulets.
+* Minor blessings are offered to all other races except Nords.
+* Not finished the Dark Brotherhood quest With Friends Like These...
+* Not finished the Thieves Guild quest Taking Care of Business.
+* Has not assisted in retrieving any pieces of Wuuthrad and is not a member of The Companions.
+* PC is not a Nord.
+* PC is not a vampire.
+* PC is not a werewolf.
+* PC has no Daedric artifacts, weapons, or armor, including the Necromancer's Amulet.
+* PC doesn't have Kyne's Token or any equipment related to Ysgramor or Kyne.
+
+**Greater Shrine Blessings**
+
+* Every 5 dragon souls absorbed increases the following Shrine of Auri-El blessings:
+  * (Oblivion Lore) Fortify Movement Speed: +5% (+50% max after absorbing 50 dragon souls).
+  *  Auri-El's Protection: reduces damage from disloyal dragons and those who serve them by 10% for every 10 dragons slain (40% max damage reduction after 30 dragons slain).
+
+* Fortify Marksman:
+  * +2.5% for every Main Quest completed starting with Bleak Falls Barrow (max of +35% after 18 Main Quests).
+  * +5% Lesser Blessing to all adherent PCs except Nords.
+
+* Killing Alduin grants +75 to each of Health/Magicka/Stamina. Completing the Dawnguard quest Touching the Sky grants another +75 to each.
+
+* Auri-El's Disgust: Weakens Nords, and a temporary deterrent for those who might consider transgressing.
+
+* Auri-El's Retribution: consequence for those who transgress too severely or assist the enemies and slaughterers of Mer.
 
 </details>
