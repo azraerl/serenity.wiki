@@ -2,7 +2,7 @@ Serenity uses [Immersive Divine Blessings](https://www.nexusmods.com/skyrim/mods
 
 
 ## Akatosh
-The Dragon of Time and chief Aedra of the Imperial Cult pantheon.
+_The Dragon of Time and chief Aedra of the Imperial Cult pantheon._
 <details>
 <summary>
 See more
@@ -39,7 +39,7 @@ _Jaws of Alduin_ weakens PCs who transgress too severely.
 
 
 ## Arkay
-Aedra of the Cycle of Life, Death, Mortals burials, and funeral rites.
+_Aedra of the Cycle of Life, Death, Mortals burials, and funeral rites._
 <details>
 <summary>
 See more
@@ -97,7 +97,7 @@ This occurs if:
 </details>
 
 ## Auri-El
-Auri-El is the chief of most Aldmeri pantheons, and the majority of Altmer and Bosmer claim direct descendency from him. 
+_Auri-El is the chief of most Aldmeri pantheons, and the majority of Altmer and Bosmer claim direct descendency from him._
 <details>
 <summary>
 See more
@@ -136,5 +136,95 @@ Receiving greater blessings requires that the PC is an Altmer or Bosmer and is n
 * Auri-El's Disgust: Weakens Nords, and a temporary deterrent for those who might consider transgressing.
 
 * Auri-El's Retribution: consequence for those who transgress too severely or assist the enemies and slaughterers of Mer.
+
+</details>
+
+## Boethiah
+_Daedric Prince of Plots and Goddess of Destruction._
+<details>
+<summary>
+See more
+</summary>
+<br>
+
+>Boethiah rules over Deceit, Conspiracy, Assassination, Treason, and the Unlawful Overthrow of Authority. Many believe her to be the God ancestor of the Dunmer, and she remains central to their pantheons. Among scholars, who frequently reject the common notion that Daedra are all demons, Boethiah is one of the Daedric Princes consistently viewed as evil in most of Tamriel. The Prince uses followers for bloodsport, even turning on her champion seemingly without reason at times.
+
+**Blessing**
+
+* The Ebony Mail: This powerful artifact grants its wearer resistance to fire and magic, near immunity to poison, silent movement, and the ability to poison enemies who draw near. Only those worthy are granted its power, and Boethiah alone determines who should possess the Mail, and for how long a time. Boethiah will remove her blessing from any current champion who shows weakness, unless they prove themselves strong once again.
+
+* Losing more than 85% of current Health, Stamina, or Magicka will remove all powers from the Ebony Mail unless a PC survives to bring their vitality above 15% again.
+
+</details>﻿
+
+## Clavicus Vile
+_Daedric Prince of Power, Trickery, Wishes, Serenity and Bargains._
+<details>
+<summary>
+See more 
+</summary>
+<br>
+
+>Clavicus' plane of Oblivion is the Fields of Regret, a place where the air smells of both perfume and rotting flesh, while the sky is blue with cottony clouds, and greenish-gray streaks that stain the atmosphere. This reflects the nature of any deal made with Vile, as he tends to offer powerful gifts when summoned, though he toys with his seekers by creating flaws in those items for his entertainment.
+
+**Blessings**
+
+Masque of Clavicus Vile: Offers Daedric armor protection with half the weight, and makes the wearer incredibly charming, but with a bitter catch...
+
+> Legend tells the tale of Avalea, a noblewoman of some renown. As a young girl, she was grossly disfigured by a spiteful servant. Avalea made a deal with Clavicus Vile and received the Masque in return. Though the Masque did not change her looks, suddenly she had the respect and admiration of everyone. A year and a day after her marriage to a well connected baron, Clavicus Vile reclaimed the Masque. Although pregnant with his child, Avalea was banished from the Baron's household. Twenty one years and one day later, Avalea's daughter claimed her vengeance by slaying the Baron.
+
+Rueful Axe: A powerful weapon, though it may occasionally aid those it strikes...
+
+> "One of Clavicus's little jests. A wizard named Sebastian Lort had a daughter who worshiped Hircine. When the daughter became a werewolf it drove Sebastian over the edge. He couldn't stand to see his little girl take on such a bestial form. The wizard wished for the ability to end his daughter's curse. Clavicus gave him an axe." —Barbas, when asked about the axe.
+
+</details>
+
+
+## Dibella
+_Aedra of Beauty._
+<details>
+<summary>
+See more
+</summary><br>
+
+>Dibella exalts the silver tongued, musicians, dancers, artists, and weavers of seductive illusions. She has no interest in those crass enough to commit overt crimes, for why go through that trouble when glamour, grace, and charm can grant her adherents what they wish.
+
+
+**Blessing Conditions**
+
+* Receiving greater blessings requires wearing an Amulet of Dibella.
+* Not finished the Dark Brotherhood quest With Friends Like These...
+* Not finished the Thieves Guild quest Taking Care of Business
+* PC is not a vampire.
+* PC is not a werewolf.
+
+**Greater Shrine Blessings**
+
+* Agent of Dibella: +20 damage to the opposite sex (identical to base Requiem), and +20 Fortify Personality (Shrine blessing)..
+
+* Fortify Personality (Speech and Persuasion): 
+  * +10 for every 20 Illusion skill (+50 max at 100 Illusion skill).
+  * +15 from an Amulet of Dibella.
+
+* Fortify Illusion: +5% for every 20 Speech (+30% max at 100 Speech skill).
+
+* Agent of Lovers: Become both an Agent of Dibella and an Agent of Mara for +25% Stamina Regeneration.
+
+* Dibella's Muse: Complete the quest Tending the Flames (Bard College in Solitude). Grants +50% Illusion and Speech experience skill rates.
+
+* Dibella's Grace: Reduces 5% of damage (or 2.5% of damage when wearing Heavy Armor) for completing each of the following Solitude Bard College quests, and each of the following quests:
+  * Pantea's Flute
+  * Finn's Lute  
+  * Rjorn's Drum
+  * Have at least one Mark of Dibella in PC inventory from the quest Caught Red Handed (in Riften from Svana). Fully completing the quest will cause Dibella sorrow, though doesn't affect her offering of grace.
+  * Lisbet's Missing Shipment (in Markarth from Lisbet).
+
+* Dibella's Sorrow: Fully completing the quest Caught Red Handed (in Riften from Svana) disappoints Dibella for conspiring against her priestess, and brings a -10% Speech debuff. Partially completing this quest does not trouble her.
+
+* Dibella's Disdain: Weakens PCs who transgress too severely.
+
+* Dibella's Flower Bearer: Equip Sanguine's Rose before activating a Shrine of Dibella for +50% Sneak and Evasion experience skill rates.
+
+* Equipping Sanguine's Rose whenever activating a Shrine of Dibella improves the blessings from Dibella's Muse, Dibella's Grace, and Agent of Lovers.
 
 </details>
