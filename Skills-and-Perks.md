@@ -11,82 +11,82 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Alchemical Lore 1**  
 **Prerequisites:** None  
 **Description:** You've acquired basic alchemical insights and understand how to work with a laboratory. Thus, you can now craft your own potions and poisons.  
-**Effect:**  
+**Effect:** Your crafted potions are 25% better. You can craft potions if you do not have a racial proficiency for Alchemy. Allows you to craft Blood-Converving Phials at a smelter if you are a vampire and also have the Craftsmanship perk.
   
 **Alchemical Lore 2**  
 **Prerequisites:** Alchemical Lore 1  
 **Description:** Through obscure knowledge, you now can enhance your mixtures and craft alchemistic powders at a smelter. Besides, your sensory organs have become very keen. Thus, you determine all the alchemical properties of consumed ingredients.  
-**Effect:**  
+**Effect:** Your crafted potions are 50% more effective. Eating an ingredient reveals all of its effects. 50% chance of harvesting additional ingredients until you take the Improved Elixirs perk, at which point it becomes 100%. If you have Catalysis 1 but not Immunization, 50% chance of harvesting additional ingredients. If you have Immunization, 100% chance of harvesting additional ingredients. Allows you to craft Powders of Flames, Ice, and Storms at a smelter. Replaces the effects of Alchemical Lore 1.
   
 **Improved Elixirs**  
 **Prerequisites:** 25 Alchemy, Alchemical Lore 1  
 **Description:** Having refinined the brewing process, you are now able to improve the effects of all your elixirs.  
-**Effect:**  
+**Effect:** All crafted beneficial potions are 25% better. Potions that restore health, magicka, or stamina are an additional 25% better.
   
 **Night Vision**  
-**Prerequisites:** 25 Alchemy, Improved Elixirs  
+**Prerequisites:** 25 Alchemy, Improved Elixirs, Sabrecat Eye in your inventory  
 **Description:** Having altered your body with extracts from a sabrecat eye, you can now make your eyes see in the dark at will.  
-**Effect:**  
+**Effect:** Gives you a Night Vision lesser power. Removes the sabrecate eye from your inventory. 
   
 **Concentrated Poisons**  
 **Prerequisites:** 25 Alchemy, Improved Elixirs, Alchemical Lore 1  
 **Description:** Your experience in the obscure alchemical arts allows you to concentrate your poisons. Thus, you can make most of them last longer before they need to be reapplied.  
-**Effect:**  
+**Effect:**  Frenzy and fear poisons gain an additional dose per usage every 50 levels of Alchemy. All other posions except for paralysis ones gain an additional dose per usage every 20 levels of Alchemy.
   
 **Regeneration**  
-**Prerequisites:** 50 Alchemy, Improved Elixirs  
+**Prerequisites:** 50 Alchemy, Improved Elixirs, and Troll Fat, Slaugherfish Eggs, and Spriggan Sap in your inventory.   
 **Description:** Having altered your body with extracts from troll fat, slaughterfish eggs and spriggan sap, you're now able to regenerate your body, and do so even more rapidly when you are immersed in water.  
-**Effect:**  
+**Effect:** You regenerate 1 health per second at all times and an additional 5 health per second while swimming. Remove a troll fat, slaughterfish eggs, and spriggan sap from your inventory.  
   
 **Catalysis 1**  
 **Prerequisites:** 50 Alchemy, Improved Elixirs  
 **Description:** You've started experimenting with a catalyst that increases the yield of the brewing process.  
-**Effect:**  
+**Effect:** 33% chance of crafting two potions from one set of ingredients. 
   
 **Catalysis 2**  
 **Prerequisites:** 100 Alchemy, Catalysis 1  
 **Description:** You've perfected the catalyst. Thereby, you can craft double the amount of mixtures with the same amount of ingredients.  
-**Effect:**  
+**Effect:** 100% chance of crafting two potions from one set of ingredients. Replaces the bonus from Catalysis 1.  
   
 **Improved Poisons**  
 **Prerequisites:** 50 Alchemy, Concentrated Poisons  
 **Description:** By adding small amounts of truly horrifying ingredients, you are able to make your poisons more potent.  
-**Effect:**  
+**Effect:** Your crafted posions are 25% better. 
   
 **Immunization**  
 **Prerequisites:** 75 Alchemy, Catalysis 1, Improved Poisons  
 **Description:** You've discovered a way to make your body more resilient to all kinds of diseases and poisons.  
-**Effect:**  
+**Effect:** +50% disease resistance and +25% poison resistance.
   
 **Fortified Muscles**  
-**Prerequisites:** 75 Alchemy, Immunization  
+**Prerequisites:** 75 Alchemy, Immunization, and Troll Fat and Mammoth Heart in your inventory   
 **Description:** Having altered your body with extracts from troll fat and a mammoth heart, you've become more resilient to harm.  
-**Effect:**  
+**Effect:** +100 health, +100 stamina, and +50% stamina regeneration (which does not prevent the stamina drain from running). Removes a troll fat and mammoth heart from your inventory.
   
 **Alchemical Intellect**  
-**Prerequisites:** 100 Alchemy, Immunization  
+**Prerequisites:** 100 Alchemy, Immunization, and a Daedra Heart and Ectoplasm in your inventory  
 **Description:** Having altered your body with extracts from a Dremora's Heart and Ectoplasm, your mind has transcended mortal limits, expanding your magicka and improving your spell casting.  
-**Effect:**  
+**Effect:**  All spells have +5% magnitude and duration and cost 5% less to cast. +150 magicka and +3 magicka regenerated per second. Removes a daedra heart and ectoplasm from your inventory.
   
 **Purification Process**  
 **Prerequisites:** 100 Alchemy, Immunization  
 **Description:** You've found a method to eliminate disadvantages from your mixtures and to make all of them even more potent.  
-**Effect:**  
+**Effect:** Removes beneficial effects from poisons and negative effects from potions. All crafted potions are 20% better. All beneficial potions are an additional 50% better. Potions that restore health, magicka, or stamina are an additional 50% better. All potions are an additional 50% better. 
   
 **Drunken Combat 1**  
 **Prerequisites:** None  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1 stamina regeneration, +3% movement speed, melee damage x 1.03, +10% passive poison resist]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Drunken Combat 2**  
 **Prerequisites:** Character Level 15, Drunken Combat 1  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1.5 stamina regeneration, +6% movement speed, melee damage x 1.06, +20% passive poison resist]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Drunken Combat 3**  
 **Prerequisites:** Character Level 30, Drunken Combat 2  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +2 stamina regeneration, +10% movement speed, melee damage x 1.1, +30% passive poison resist]  
-**Effect:**  
+**Effect:** As the description says. 
 
 ## Alteration
 
