@@ -101,162 +101,162 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
 **Novice Alteration**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Alteration spells.  
-**Effect:**  
+**Effect:** Novice level Alteration spells cost 55% less to cast. Learn 2 novice level Alteration level spells of your choice. All Alteration spells have their magnitude and/or duration increased by (0.01 * Alteration Skill)%.  
   
 **Apprentice Alteration**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
 **Description:** By pursuing your apprenticeship in Alteration, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
-**Effect:**  
+**Effect:** Apprentice level Alteration spells cost 55% less to cast. Learn 2 apprentice level Alteration level spells of your choice. All Alteration spells that are apprentice level or above have their magnitude and/or duration increased by (0.02 * Alteration Skill)%. This bonus replaces the one from Novice Alteration for all applicable spells.
   
 **Adept Alteration**  
 **Prerequisites:** 50 Alteration, Apprentice Alteration  
 **Description:** By advancing further into the school of Alteration, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
-**Effect:**  
+**Effect:** Adept level Alteration spells cost 55% less to cast. Learn 2 adept level Alteration level spells of your choice. All Alteration spells that are adept level or above have their magnitude and/or duration increased by (0.03 * Alteration Skill)%. This bonus replaces the one from Apprentice Alteration for all applicable spells. 
   
 **Expert Alteration**  
 **Prerequisites:** 75 Alteration, Adept Alteration  
 **Description:** You've unlocked almost every secret in the school of Alteration and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
-**Effect:**  
+**Effect:** Expert level Alteration spells cost 55% less to cast. Learn 2 expert level Alteration level spells of your choice. All Alteration spells that are expert level or above have their magnitude and/or duration increased by (0.04 * Alteration Skill)%. This bonus replaces the one from Adept Alteration for all applicable spells.  
   
 **Master Alteration**  
 **Prerequisites:** 100 Alteration, Expert Alteration  
 **Description:** Your knowledge of Alteration has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
-**Effect:**  
+**Effect:** Master level Alteration spells cost 55% less to cast. Learn 1 master level Alteration level spell of your choice. All Alteration spells that are master level have their magnitude and/or duration increased by (0.05 * Alteration Skill)%. This bonus replaces the one from Expert Alteration for all applicable spells.  
   
 **Aeromancy 1**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
 **Description:** You are now able to intesify the force of all your wind spells.  
-**Effect:**  
+**Effect:** Wind spells have +15% magnitude.
   
 **Aeromancy 2**  
 **Prerequisites:** 50 Alteration, Aeromancy 1  
 **Description:** You are now able to greatly intesify the force of all your wind spells.  
-**Effect:**  
+**Effect:** Wind spells have +30% magnitude. Replaces the bonus from Aeromancy 1.
   
 **Aeromantic Strength**  
 **Prerequisites:** 75 Alteration, Aeromancy 1  
 **Description:** Your wind spells are now able to throw all but the strongest of targets.  
-**Effect:**  
+**Effect:** Adept and expert level wind spells can now send enemies flying or greatly stagger them. Enemies that have 50 or more magic resistance or are immune to Unrelenting Force are immune. 
   
 **Aeromantic Mastery**  
 **Prerequisites:** 100 Alteration, Aeromantic Strength  
 **Description:** Your wind spells are now able to stagger or throw any target.  
-**Effect:**  
+**Effect:** Whirlwind cloak and expert and master level wind spells send enemies flying or greatly stagger them. 
   
 **Empowered Alterations**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
 **Description:** You learned how to empower Alteration spells. Thus, you now can overcharge their effects into even more powerful, longer lasting versions.  
-**Effect:**  
+**Effect:** Allows you to dual-cast Alteration spells, which generally multiplies their duration and/or magnitude by 2.25x while making the spell cost twice as much.
   
 **Improved Mage Armor**  
 **Prerequisites:** 25 Alteration, Apprentice Alteration  
 **Description:** You've mastered the art of casting armor spells. Their effect is maximized when you don't wear any distracting armor.  
-**Effect:**  
+**Effect:** Mage armor spells give significantly more armor rating as long as you aren't wearing any actual armor. 
   
 **Magic Resistance 1**  
 **Prerequisites:** 25 Alteration, Apprentice Alteration  
 **Description:** You're able to block a part of a dangerous spell's effect.  
-**Effect:**  
+**Effect:** +10% magic resistance. 
   
 **Magic Resistance 2**  
 **Prerequisites:** 50 Alteration, Magic Resistance 1  
 **Description:** You are able to block more of a dangerous spell's effect.  
-**Effect:**  
+**Effect:** +20% magic resistance. Replaces the effect of Magic Resistance 1. 
   
 **Magic Resistance 3**  
 **Prerequisites:** 75 Alteration, Magic Resistance 2  
 **Description:** You are able to block even more of a dangerous spell's effect.  
-**Effect:**  
+**Effect:** +30% magic resistance. Replaces the effect of Magic Resistance 2. 
   
 **Stability**  
 **Prerequisites:** 50 Alteration, Adept Alteration  
 **Description:** You've become exceptionally good at making your alteration spells more stable. Thus, they now last longer.  
-**Effect:**  
+**Effect:** Alteration spells have +50% duration. 
   
 **Metamagical Thesis**  
 **Prerequisites:** 75 Alteration, Stability  
 **Description:** Your knowledge of the very fabric of magic itself allows you to cast any spell of any school with decreased effort.  
-**Effect:**  
+**Effect:** All spells cost 10% less to cast. 
   
 **Metamagical Empowerment**  
 **Prerequisites:** 100 Alteration, Metamagical Thesis  
 **Description:** Having delved even deeper in metamagical lore, you can cast any spell more effectively and augment all other magical effects.  
-**Effect:**  
+**Effect:** All spells have +20% magnitude and duration. 
   
 **Spell Armor**  
 **Prerequisites:** 75 Alteration, Expert Alteration  
 **Description:** You've expanded the versatility of your Mage Armor spells by enabling them to also decrease incoming elemental damage.  
-**Effect:**  
+**Effect:** While you have an active mage armor spell, you take 15% less damage from fire, frost, and shock spells. (NOTE: This does NOT give you resistances, it is a separate multiplier.) 
   
 **Magical Absorbtion**  
 **Prerequisites:** 100 Alteration, Expert Alteration  
 **Description:** You've mastered the art of absorbing Magicka from incoming spells, and are now able to fully absorb their power from time to time.  
-**Effect:**  
+**Effect:** +30% spell absorption chance. 
   
 **Hemomancer 1**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
 **Description:** You are now able to intesify the strength of your drain life spells.  
-**Effect:**  
+**Effect:** +15% magnitude to all drain life spells. 
   
 **Hemomancer 2**  
 **Prerequisites:** 50 Alteration, Hemomancer 1  
 **Description:** You are now able to greatly intesify the strength of your drain life spells.  
-**Effect:**  
+**Effect:** +30% magnitude to all drain life spells. Replaces bonus from Hemomancer 1.
   
 **Drain Strength**  
 **Prerequisites:** 75 Alteration, Hemomancer 1  
 **Description:** Your drain life spells now sap the strength from your foes, draining stamina as well.  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Drain Willpower**  
 **Prerequisites:** 100 Alteration, Drain Strength  
 **Description:** Your drain life spells now sap the willpower from your foes, draining magicka as well.  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Unskilled Spellcasting 1**  
 **Prerequisites:** None  
 **Description:** Having learned over the shoulders, you can cast some spells that you are not very skilled at. [spell cost x 0.5, spell magnitude and duration x (1 + 0.005 x skill level), for spells up to Novice tier]  
-**Effect:**  
+**Effect:** As the description says.
   
 **Unskilled Spellcasting 2**  
 **Prerequisites:** Character Level 15, Unskilled Spellcasting 1  
 **Description:** Having learned over the shoulders, you can cast some spells that you are not very skilled at. [spell cost x 0.5, spell magnitude and duration x (1 + 0.005 x skill level), for spells up to Apprentice tier]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Unskilled Spellcasting 3**  
 **Prerequisites:** Character Level 30, Unskilled Spellcasting 2  
 **Description:** Having learned over the shoulders, you can cast some spells that you are not very skilled at. [spell cost x 0.5, spell magnitude and duration x (1 + 0.005 x skill level), for spells up to Adept tier]  
-**Effect:**  
+**Effect:** As the description says.  
   
 **Willpower 1**  
 **Prerequisites:** None  
 **Description:** Your strong willpower provides resistance to harmful magic. [+5% magic resist, when Magic Resistance perk is not taken]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Willpower 2**  
 **Prerequisites:** Character Level 15, Willpower 1  
 **Description:** Your strong willpower provides resistance to harmful magic. [+10% magic resist, when Magic Resistance perk is not taken]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Willpower 3**  
 **Prerequisites:** Character Level 30, Willpower 2  
 **Description:** Your strong willpower provides resistance to harmful magic. [+15% magic resist, when Magic Resistance perk is not taken]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Metamagic 1**  
 **Prerequisites:** None  
 **Description:** By focusing on your Magicka, you can alter the effects of your spells in cost of more Magicka used to cast them. [Overpowered (magnitude), Extended (duration), Distant (range), Silenced (noise)]  
-**Effect:**  
+**Effect:** Gives you 4 lesser powers that allow you to toggle between each mode. You can only have one mode active at a time. Overpowered spells cost 50% more but have 10% higher magnitude. Extended spells cost 50% more but have 10% longer duration. Distant spells have 2.25x range but cost 50% more. Silenced spells cost 100% more but make no noise as long as you are sneaking and not detected.
   
 **Metamagic 2**  
 **Prerequisites:** Character Level 15, Metamagic 1  
 **Description:** By focusing on your Magicka, you can alter the effects of your spells in cost of more Magicka used to cast them. [Overpowered (magnitude), Extended (duration), Distant (range), Silenced (noise)]  
-**Effect:**  
+**Effect:** Overpowered spells now have 20% higher magnitude. Extended spells now have 20% longer duration. Distant spells now have 3.5x range. Silenced spells now only cost 75% more. 
   
 **Metamagic 3**  
 **Prerequisites:** Character Level 30, Metamagic 2  
 **Description:** By focusing on your Magicka, you can alter the effects of your spells in cost of more Magicka used to cast them. [Overpowered (magnitude), Extended (duration), Distant (range), Silenced (noise)]  
-**Effect:**  
+**Effect:** Overpowered spells now have 30% higher magnitude. Extended spells now have 30% longer duration. Distant spells now have 5x range. Silenced spells now only cost 50% more.  
 
 ## Block
 
