@@ -271,78 +271,85 @@ Increasing your Block skill increases the amount of damage you can block and red
 **Improved Blocking**  
 **Prerequisites:** None  
 **Description:** You strengthened your shield arm and trained to parry blows a little. Thus you can block somewhat better.  
-**Effect:**  
+**Effect:** You block 25% more damage.  
   
 **Experienced Blocking**  
 **Prerequisites:** 20 Block, Improved Blocking  
 **Description:** With weapon or shield you can block almost any blow with rock-solid confidence. Additionally, when blocking a hit you feel the adrenaline rushing through your veins, recovering a small amount of stamina.  
-**Effect:**  
+**Effect:**  You block 20% more damage. You gain 12 stamina after blocking a physical attack. 
   
 **Strong Grip**  
 **Prerequisites:** 15 Block, Improved Blocking  
 **Description:** You have honed your defensive movements to perfection. Therefore, blocking will no longer slow you down, and your shield is more protective.  
-**Effect:**  
+**Effect:** You block 40% more damage. While blocking, you take 50% less damage from arrows. Your shield weighs 50% less and has a 25% higher armor rating.  
   
 **Elemental Protection**  
 **Prerequisites:** 50 Block, Strong Grip  
-**Description:** You've learned how to block damaging spells so that you can now  increase your resistance against them when blocking with a shield.  
-**Effect:**  
+**Description:** You've learned how to block damaging spells so that you can now increase your resistance against them when blocking with a shield.  
+**Effect:**  While blocking with a shield, you take 50% less damage from fire, frost, and shock spells. If you have a shield equipped but are not blocking, you take 25% less damage from fire, frost, and shock spells.
   
 **Defensive Stance**  
 **Prerequisites:** 75 Block, Elemental Protection  
 **Description:** You have honed your defensive movements to perfection. Therefore, blocking incoming attacks will no longer slow you down.  
-**Effect:**  
+**Effect:** You can run while blocking. Your shield has a 20% higher armor rating, and weighs half as much. 
   
 **Powerful Bashes**  
 **Prerequisites:** 25 Block, Improved Blocking  
 **Description:** By gathering your strength for a short while, you can perform a much more powerful bash. Bashing an enemy like this with your shield or the pommel of your weapon will likely put him off balance.  
-**Effect:**  
+**Effect:** Allows you to power bash, which is likely to stagger human-sized enemies.
   
 **Overpowering Bashes**  
 **Prerequisites:** 50 Block, Powerful Bashes  
 **Description:** When you put all of your power into your shield bashes, you will often overpower your foes. They will be staggered much more now and likely will even trip and fall.  
-**Effect:**  
+**Effect:** Power bashes with a shield have a chance to knock down enemies. This chance depends on the mass of yourself and the target. 
   
 **Disarming Bash**  
 **Prerequisites:** 75 Block, Overpowering Bashes  
 **Description:** Sometimes, when you put all your strength into your bashes your foes drop their weapon because of the pain.  
-**Effect:**  
+**Effect:** Power bashes have a chance to disarm an enemy. This only seems to function if the enemy is hit while attacking. 
   
 **Unstoppable Charge**  
 **Prerequisites:** 100 Block, Defensive Stance, Disarming Bash  
 **Description:** When bull rushing with your shield raised, you are nearly invulnerable to physical and elemental damage. In addition to likely being knocked down, enemies will also suffer serious wounds from the impact itself.  
-**Effect:**  
+**Effect:** You can sprint while blocking. If you are sprinting while blocking with a shield, you take 50% less damage from physical attacks and fire, frost, and shock spells. Your shield bashes do 50% more damage. If you bullrush an enemy with a shield, it does more damage.  
   
 **Shield Strike 1**  
 **Prerequisites:** 25 Block, Improved Blocking  
 **Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 1.5, fortify block increases shield bash damage, -3 shield bash stamina cost.  
-**Effect:**  
+**Effect:** As the description says.  
   
 **Shield Strike 2**  
 **Prerequisites:** 50 Block, Shield Strike 1  
 **Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 1.75, fortify block increases shield bash damage, -6 shield bash stamina cost.  
-**Effect:**  
+**Effect:** As the description says.  
   
 **Shield Strike 3**  
 **Prerequisites:** 75 Block, Shield Strike 2  
 **Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 2, fortify block increases shield bash damage, -10 shield bash stamina cost.  
-**Effect:**  
+**Effect:** As the description says.  
   
 **Torch Combat 1**  
 **Prerequisites:** None  
 **Description:** You can use your torch more effectively in combat, causing stronger burns and blocking frost damage. [+2 light fire damage, +7 power bash fire damage, power bash staggers, +5% frost resist with torch equipped]  
-**Effect:**  
+**Effect:** As the description says. 
   
 **Torch Combat 2**  
 **Prerequisites:** Character Level 15, Torch Combat 1  
 **Description:** You can use your torch more effectively in combat. Torch bashes do more damage and can put enemy off balance better.  
-**Effect:**  
+**Effect:** +10% frost resist with a torch equipped, +4 light fire damage, +14 power bash fire damage. Replaces bonus from Torch Combat 1.
   
 **Torch Combat 3**  
 **Prerequisites:** Character Level 30, Torch Combat 2  
 **Description:** You can use your torch more effectively in combat. Torch bashes do more damage and can put enemy off balance better.  
-**Effect:**  
-  
+**Effect:** +15% frost resist with a torch equipped, +7 light fire damage, +22 power bash fire damage. Replaces bonus from Torch Combat 2.  
+
+### Block Percent Analysis
+
+The maximum amount of physical damage you can block is 90%. Before any other factors are taken into account, weapons block 50% of damage and shields block 70% of damage. Blocking a power attack multiplies your % blocked by 0.7.
+
+Your block skill improves the % blocked, as does the armor rating of the shield or the damage of the weapon.
+
+If you are using a shield and have the Improved Blocking, Experienced Blocking, and Strong Grip perks, your block % is at least 70% * 1.25 * 1.4 * 1.2 = 147%, which is then capped at 90%. Even if you are blocking a power attack, your block % is 147% * 0.7 = 103%, which is still above the cap. For this reason, fortify block effects are actually of little value to a shield user, unless you want to skip one of these perks or you take the Shield Strike perks to improve bashing damage.
 
 ## Conjuration
 
