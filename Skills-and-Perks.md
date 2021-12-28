@@ -438,7 +438,7 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 **Summoner's Insight**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** You've learned how to empower Conjuration spells. Thus, you can now make them last longer in this realm.  
-**Effect:** You can empower Conjuration spells, which generally multiplies their magnitude and/or duration by 2.25x while increasing their cost by 2x.
+**Effect:** You can dual-cast Conjuration spells, which generally multiplies their magnitude and/or duration by 2.25x while increasing their cost by 2x.
   
 **Cognitive Flexibility 1**  
 **Prerequisites:** 50 Conjuration, Summoner's Insight  
@@ -495,137 +495,137 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 **Novice Destruction**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Destruction spells.  
-**Effect:**  
+**Effect:** Novice level Destruction spells cost 55% less to cast. Learn 2 novice level Destruction level spells of your choice. All Destructioni spells have their magnitude and/or duration increased by (0.01 * Destruction Skill)%.   
   
 **Apprentice Destruction**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** By pursuing your apprenticeship in Destruction, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
-**Effect:**  
+**Effect:** Apprentice level Destruction spells cost 55% less to cast. Learn 2 apprentice level Destruction level spells of your choice. All Destruction spells that are apprentice level or above have their magnitude and/or duration increased by (0.02 * Destruction Skill)%. This bonus replaces the one from Novice Destruction for all applicable spells. 
   
 **Adept Destruction**  
 **Prerequisites:** 50 Destruction, Apprentice Destruction  
 **Description:** By advancing further into the school of Destruction, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
-**Effect:**  
+**Effect:** Adept level Destruction spells cost 55% less to cast. Learn 2 adept level Destruction level spells of your choice. All Destruction spells that are adept level or above have their magnitude and/or duration increased by (0.03 * Destruction Skill)%. This bonus replaces the one from Apprentice Destruction for all applicable spells. 
   
 **Expert Destruction**  
 **Prerequisites:** 75 Destruction, Adept Destruction  
 **Description:** You've unlocked almost every secret in the school of Destruction and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
-**Effect:**  
+**Effect:** Expert level Destruction spells cost 55% less to cast. Learn 2 expert level Destruction level spells of your choice. All Destruction spells that are expert level or above have their magnitude and/or duration increased by (0.04 * Destruction Skill)%. This bonus replaces the one from Adept Destruction for all applicable spells.  
   
 **Master Destruction**  
 **Prerequisites:** 100 Destruction, Expert Destruction  
 **Description:** Your knowledge of Destruction has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
-**Effect:**  
+**Effect:** Master level Destruction spells cost 55% less to cast. Learn 1 master level Destruction level spell of your choice. All Destruction spells that are master level have their magnitude and/or duration increased by (0.05 * Destruction Skill)%. This bonus replaces the one from Expert Destruction for all applicable spells.
   
 **Arcane Assassin 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.15 on sneak attack, destruction spells are silent when out of combat.  
-**Effect:**  
+**Effect:** As the description says. Rune spells do not do extra damage. Targets that are immune to sneak attacks do not take extra damage.  
   
 **Arcane Assassin 2**  
 **Prerequisites:** 50 Destruction, Arcane Assassin 1  
 **Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.3 on sneak attack, destruction spells are silent when out of combat.  
-**Effect:**  
+**Effect:** As the description says. Rune spells do not do extra damage. Targets that are immune to sneak attacks do not take extra damage. 
   
 **Arcane Assassin 3**  
 **Prerequisites:** 75 Destruction, Arcane Assassin 2  
 **Description:** You can control your Destruction spells better, dealing more damage to unwary targets. Destruction spell magnitude x 1.5 on sneak attack, destruction spells are silent when out of combat.  
-**Effect:**  
+**Effect:** As the description says. Rune spells do not do extra damage. Targets that are immune to sneak attacks do not take extra damage. 
   
 **Geomancy 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You now are able to intensify the strength of your earth spells. Thus, they now deal increased damage.  
-**Effect:**  
+**Effect:** Earth spells have +15% magnitude.   
   
 **Geomancy 2**  
 **Prerequisites:** 50 Destruction, Geomancy 1  
 **Description:** You now are able to greatly intensify the strength of your earth spells. Thus, they now deal increased damage.  
-**Effect:**  
+**Effect:** Earth spells have +30% magnitude. Replaces the bonus from Geomancy 1.  
   
 **Knockout**  
 **Prerequisites:** 75 Destruction, Geomancy 1  
 **Description:** Your higher level earth spells are so strong that foes are sometimes knocked out.  
-**Effect:**  
+**Effect:** Adept and above level earth spells have a chance of paralyzing enemies. The chance is 2% for concentration spells and 10% for others. The following enemies are immune: undead, daedra, dwemer constructs, dragons, and anything with more than 800 armor.
   
 **Earth Mastery**  
 **Prerequisites:** 100 Destruction, Knockout  
 **Description:** Your fascination for geomancy now grants you a natural resistance to physical damage, while also increasing all your earth spells' power even further.  
-**Effect:**  
+**Effect:** Earth spells have +5% magnitude and cost 10% less to cast. You gain +200 armor. 
   
 **Pyromancy 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You now are able to intensify the heat of your fire spells. Thus, they now deal increased damage.  
-**Effect:**  
+**Effect:** Fire spells have +15% magnitude.  
   
 **Pyromancy 2**  
 **Prerequisites:** 50 Destruction, Pyromancy 1  
 **Description:** Your fire spells burn with almost otherworldly heat and consume earth and flesh with terrifying ease.  
-**Effect:**  
+**Effect:** Fire spells have +30% magnitude. Replaces the bonus from Pyromancy 1. 
   
 **Cremation**  
 **Prerequisites:** 75 Destruction, Pyromancy 1  
 **Description:** Your higher level fire spells burn so ferociously that foes are set ablaze, often causing them to run away in gruesome agony as their very skin becomes molten.  
-**Effect:**  
+**Effect:** Adept level and above fire spells can fear enemies. The following enemies are immune: undead, daedra, dwemer constructs, anything with 80% or more fire resistance, and anything with 50% or more magic resistance.
   
 **Fire Mastery**  
 **Prerequisites:** 100 Destruction, Cremation  
 **Description:** Your fascination for fire now grants you a natural resistance to it, while also increasing all your fire spells' power even further.  
-**Effect:**  
+**Effect:** Fire spells have +5% magnitude and cost 10% less to cast. You gain +25% fire resistance.  
   
 **Cyromancy 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You now are able to improve your ice spells and thereby increase their effectiveness.  
-**Effect:**  
+**Effect:** Frost spells have +15% magnitude.  
   
 **Cyromancy 2**  
 **Prerequisites:** 50 Destruction, Cyromancy 1  
 **Description:** Your ice spells freeze even air in a trice and make the harsh winters of Skyrim look like a refreshing breeze.  
-**Effect:**  
+**Effect:** Frost spells have +30% magnitude. Replaces the bonus from Cryomancy 1. 
   
 **Deep Freeze**  
 **Prerequisites:** 75 Destruction, Cyromancy 1  
 **Description:** Your higher level ice spells are colder than Skyrim's most ferocious blizzards, causing them to freeze foes with low resistance to frost.  
-**Effect:**  
+**Effect:** Most adept or higher level frost spells paralyze the target. Immunity to paralysis or high frost resistance prevents the effect. 
   
 **Frost Mastery**  
 **Prerequisites:** 100 Destruction, Deep Freeze  
 **Description:** Your understanding of all that is cold grants you a natural resistance to it, while  increasing all your frost spells' power even further.  
-**Effect:**  
+**Effect:** Frost spells have +5% magnitude and cost 10% less to cast. You gain +25% frost resistance.   
   
 **Electromancy 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You can now energize your lightning spells more effectively, causing them to deal more damage.  
-**Effect:**  
+**Effect:** Lightning spells have +15% magnitude.  
   
 **Electromancy 2**  
 **Prerequisites:** 50 Destruction, Electromancy 1  
 **Description:** Compared to your lightning spells, the worst tempests would look like a mild summer breeze.  
-**Effect:**  
+**Effect:** Lightning spells have +30% magnitude. Replaces the bonus from Electromancy 1. 
   
 **Electrostatic Discharge**  
 **Prerequisites:** 75 Destruction, Electromancy 1  
 **Description:** Your lightning strikes pass through body and mind with thundering intensity. Thus, they now vaporize vast amounts of Magicka off your targets.  
-**Effect:**  
+**Effect:** Some lightning spells damage the target's magicka more. 
   
 **Lightning Mastery**  
 **Prerequisites:** 100 Destruction, Electrostatic Discharge  
 **Description:** Your aptitude with lightning grants you a natural resistance to it, while also increasing all your shock spells' power even further.  
-**Effect:**  
+**Effect:** Lightning spells have +5% magnitude and cost 10% less to cast. You gain +25% shock resistance.    
   
 **Rune Mastery**  
 **Prerequisites:** 50 Destruction, Apprentice Destruction  
 **Description:** By studying the arcane symbols of all three elements, you have developed more powerful rune spells and have unlocked the secret of maintaining three active runes instead of just one.  
-**Effect:**  
+**Effect:** You can have 3 active runes at a time. 
   
 **Empowered Elements**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You learned how to empower Destruction spells. Thus, you're able to overcharge their effects.  
-**Effect:**  
+**Effect:** You can dual-cast Destruction spells, generally multiplying their magnitude and/or duration by 2.25x while making them cost 2x more to cast.  
   
 **Impact**  
 **Prerequisites:** 50 Destruction, Empowered Elements  
 **Description:** By intensifying the force of most of your overcharged Destruction spells, you're now capable of staggering your foes.  
-**Effect:**  
+**Effect:** Most projectile based Destruction spells can stagger a target when dual-cast. 
 
 </details>
 
