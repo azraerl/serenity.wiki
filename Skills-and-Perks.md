@@ -378,99 +378,106 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 **Novice Conjuration**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Conjuration spells.  
-**Effect:**  
+**Effect:** Novice level Conjuration spells cost 55% less to cast. Learn 2 novice level Conjuration level spells of your choice. All Conjurationi spells have their magnitude and/or duration increased by (0.01 * Conjuration Skill)%.   
   
 **Apprentice Conjuration**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** By pursuing your apprenticeship in Conjuration, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
-**Effect:**  
+**Effect:** Apprentice level Conjuration spells cost 55% less to cast. Learn 2 apprentice level Conjuration level spells of your choice. All Conjuration spells that are apprentice level or above have their magnitude and/or duration increased by (0.02 * Conjuration Skill)%. This bonus replaces the one from Novice Conjuration for all applicable spells. 
   
 **Adept Conjuration**  
 **Prerequisites:** 50 Conjuration, Apprentice Conjuration  
 **Description:** By advancing further into the school of Conjuration, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
-**Effect:**  
+**Effect:** Adept level Conjuration spells cost 55% less to cast. Learn 2 adept level Conjuration level spells of your choice. All Conjuration spells that are adept level or above have their magnitude and/or duration increased by (0.03 * Conjuration Skill)%. This bonus replaces the one from Apprentice Conjuration for all applicable spells. 
   
 **Expert Conjuration**  
 **Prerequisites:** 75 Conjuration, Adept Conjuration  
 **Description:** You've unlocked almost every secret in the school of Conjuration and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
-**Effect:**  
+**Effect:** Expert level Conjuration spells cost 55% less to cast. Learn 2 expert level Conjuration level spells of your choice. All Conjuration spells that are expert level or above have their magnitude and/or duration increased by (0.04 * Conjuration Skill)%. This bonus replaces the one from Adept Conjuration for all applicable spells.  
   
 **Master Conjuration**  
 **Prerequisites:** 100 Conjuration, Expert Conjuration  
 **Description:** Your knowledge of Conjuration has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
-**Effect:**  
+**Effect:** Master level Conjuration spells cost 55% less to cast. Learn 1 master level Conjuration level spell of your choice. All Conjuration spells that are master level have their magnitude and/or duration increased by (0.05 * Conjuration Skill)%. This bonus replaces the one from Expert Conjuration for all applicable spells.
   
 **Mystic Binding**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** You've become very skilled in binding weapon-shaped daedra from Oblivion. Thereby, bound weapons are stronger and longer-lasting.  
-**Effect:**  
+**Effect:** Base duration for all bound weapon spells is increased by 60 seconds. Bound weapons do more damage. Bound arrows do more damage and have better armor penetration. 
   
 **Mystic Maelstrom**  
 **Prerequisites:** 50 Conjuration, Mystic Binding  
 **Description:** You've improved your ability to bind weapon-shaped daedra from Oblivion. Thereby, bound weapons are stronger and longer-lasting.  
-**Effect:**  
+**Effect:** Base duration for all bound weapon spells is increased by 60 seconds. Bound weapons do more damage. Bound arrows do more damage and have better armor penetration. 
   
 **Mystic Banishment**  
 **Prerequisites:** 75 Conjuration, Mystic Maelstrom  
 **Description:** You've greatly improved your ability to bind weapon-shaped daedra from Oblivion. Thereby, bound weapons are stronger and longer-lasting.  
-**Effect:**  
+**Effect:** Base duration for all bound weapon spells is increased by 60 seconds. Bound weapons do more damage. Bound arrows do more damage and have better armor penetration. 
   
 **Mystic Disruption**  
 **Prerequisites:** 100 Conjuration, Mystic Banishment  
 **Description:** You've perfected your ability to bind weapon-shaped daedra from Oblivion. Thereby, bound weapons are stronger and longer-lasting.  
-**Effect:**  
+**Effect:** Base duration for all bound weapon spells is increased by 60 seconds. Bound weapons do more damage. Bound arrows do more damage and have better armor penetration. 
   
 **Necromancy**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** You've developed a knack for making the dead serve your commands. Therefore, all spells that summon or raise the dead and ghosts last longer and can raise more powerful entities.  
-**Effect:**  
+**Effect:** Spells that summon undead creatures last 50% longer. The level cap for spells that raise the dead is 3 times higher. Spells that raise the dead last 10 times longer. 
   
 **Ritualism**  
 **Prerequisites:** 50 Conjuration, Necromancy  
 **Description:** Your knowledge of the realms of the dead surpasses that of many and decreases the effort needed to raise or summon the dead and ghosts.  
-**Effect:**  
+**Effect:** Spells that summon the undead or raise the dead cost 25% less to cast. 
   
 **Dark Infusion**  
 **Prerequisites:** 75 Conjuration, Ritualism  
 **Description:** By infusing your undead creations with dark energies, you are able to make them stronger and more resilient. You can even prevent your creations from decaying to dust.  
-**Effect:**  
+**Effect:** Reanimated creatues no longer turn to dust and have 350 more health, more elemental resistances, and do 50 more damage with unarmed attacks.
   
 **Summoner's Insight**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** You've learned how to empower Conjuration spells. Thus, you can now make them last longer in this realm.  
-**Effect:**  
+**Effect:** You can empower Conjuration spells, which generally multiplies their magnitude and/or duration by 2.25x while increasing their cost by 2x.
   
 **Cognitive Flexibility 1**  
 **Prerequisites:** 50 Conjuration, Summoner's Insight  
 **Description:** You have practiced the mental ability of maintaining two summons at the same time. This power extends to controlling any type of conjured or conceived entity, even outside the school of Conjuration.  
-**Effect:**  
+**Effect:** You can have 1 extra summoned or raised creature active at a time. 
   
 **Cognitive Flexibility 2**  
 **Prerequisites:** 100 Conjuration, Cognitive Flexibility 1  
 **Description:** You have mastered the art of Cognitive Flexibility, a trait of only the most accomplished Summoners throughout history. You can now control three summons, of any type, simultaneously.  
-**Effect:**  
+**Effect:** You can have 1 extra summoned or raised creature active at a time. 
   
 **Stabilized Binding**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
 **Description:** Having studied the barriers that divide the planes of existence, you can make your summoned daedra and spirits last longer in this realm.  
-**Effect:**  
+**Effect:** Spells that summon daedra or spirits last 50% longer.
   
 **Spiritual Binding**  
 **Prerequisites:** 35 Conjuration, Stabilized Binding  
 **Description:** Your knowledge of Oblivion's spiritual aspects increases the strength of all your summoned spirits.  
-**Effect:**  
+**Effect:** Summoned spirits are stronger, generally giving them more health, damage, and armor. 
   
 **Extended Binding**  
 **Prerequisites:** 50 Conjuration, Spiritual Binding  
 **Description:** You've perfected your spells' formulae to summon daedra and spirits, and are now able to cast them more easily and further away.  
-**Effect:**  
+**Effect:** Spells that summon daedra and spirits cost 25% less to cast and have a 5x longer range. 
   
 **Elemental Binding**  
 **Prerequisites:** 75 Conjuration, Extended Binding  
 **Description:** Your knowledge of Oblivion's elemental aspects increases the strength of all your summoned Atronachs while the highest level rituals will conjure Thralls that are immune to Banishment and Control spells.  
-**Effect:**  
+**Effect:** Summoned atronachs are stronger, generally giving them more health and damage. Summoned thralls are stronger as well and have higher character level, making them immune to banish and control spells.
   
 </details>
+
+### Undead and Spirit Summons
+
+The distinction between undead and spirit summon spells is important for determining which perks improve its effect. If the spell has the word "spirit" in the name, it generally summons a spirit and if the spell has "ghostly" or "spectral" in the name it generally summons an undead creature. However, a number of the spells from Expanded Grimoire do not follow this convention. For that reason, here is a list of all spells in each category.
+
+**Undead:** Spectral Archer, Spectral Warrior, Ghostly Dragonpriest, Spectral Warhound, Skeletal Hero, Skeletal Soldier, Skeletal Archer, Skeletal Warlock, Wrathman, Mistman, Boneman  
+**Spirit:** Spirit Wolf, Spirit Steed, Spirit Bear, Spirit Mudcrab, Spirit Sabrecat, Spirit Troll, Spirit Werewolf, Spirit Ice Wraith, Ghostly Knight, Ghostly Ebony Knight, Ghostly Draconic Knight, Corrupted Shade, Wispmother, Corrupted Lich  
 
 ## Destruction
 
