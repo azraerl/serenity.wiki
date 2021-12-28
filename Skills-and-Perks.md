@@ -8,6 +8,9 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 
 ### Perk Descriptions
 
+<details>
+<summary>Click to view</summary>
+
 **Alchemical Lore 1**  
 **Prerequisites:** None  
 **Description:** You've acquired basic alchemical insights and understand how to work with a laboratory. Thus, you can now craft your own potions and poisons.  
@@ -87,6 +90,7 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Prerequisites:** Character Level 30, Drunken Combat 2  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +2 stamina regeneration, +10% movement speed, melee damage x 1.1, +30% passive poison resist]  
 **Effect:** As the description says. 
+</details>
 
 ## Alteration
 
@@ -97,6 +101,8 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 Increasing your Alteration skill reduces the cost of your Alteration spells and improves their effectiveness depending your perks.
 
 ### Perk Descriptions
+<details>
+<summary>Click to view</summary>
 
 **Novice Alteration**  
 **Prerequisites:** None  
@@ -257,6 +263,7 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
 **Prerequisites:** Character Level 30, Metamagic 2  
 **Description:** By focusing on your Magicka, you can alter the effects of your spells in cost of more Magicka used to cast them. [Overpowered (magnitude), Extended (duration), Distant (range), Silenced (noise)]  
 **Effect:** Overpowered spells now have 30% higher magnitude. Extended spells now have 30% longer duration. Distant spells now have 5x range. Silenced spells now only cost 50% more.  
+</details>
 
 ## Block
 
@@ -267,6 +274,9 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
 Increasing your Block skill increases the amount of damage you can block and reduces the stamina cost from blocking.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Improved Blocking**  
 **Prerequisites:** None  
@@ -342,6 +352,7 @@ Increasing your Block skill increases the amount of damage you can block and red
 **Prerequisites:** Character Level 30, Torch Combat 2  
 **Description:** You can use your torch more effectively in combat. Torch bashes do more damage and can put enemy off balance better.  
 **Effect:** +15% frost resist with a torch equipped, +7 light fire damage, +22 power bash fire damage. Replaces bonus from Torch Combat 2.  
+</details>
 
 ### Block Percent Analysis
 
@@ -360,6 +371,9 @@ If you are using a shield and have the Improved Blocking, Experienced Blocking, 
 Increasing your Conjuration skill reduces the cost of your Conjuration spells and improves their effectiveness depending your perks.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Novice Conjuration**  
 **Prerequisites:** None  
@@ -456,6 +470,7 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 **Description:** Your knowledge of Oblivion's elemental aspects increases the strength of all your summoned Atronachs while the highest level rituals will conjure Thralls that are immune to Banishment and Control spells.  
 **Effect:**  
   
+</details>
 
 ## Destruction
 
@@ -466,6 +481,9 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 Increasing your Destruction skill reduces the cost of your Destruction spells and improves their effectiveness depending your perks.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Novice Destruction**  
 **Prerequisites:** None  
@@ -602,6 +620,8 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 **Description:** By intensifying the force of most of your overcharged Destruction spells, you're now capable of staggering your foes.  
 **Effect:**  
 
+</details>
+
 ## Enchanting
 
 **Enchanting is the arcane art of infusing matter permanently with magic energy.**
@@ -611,6 +631,9 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 Increasing your Enchanting skill improves the effectives of your crafted enchanted items.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Enchanter's Insight 1**  
 **Prerequisites:** None  
@@ -687,6 +710,8 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.15, spell cost x 0.7, for spells casted by yourself]  
 **Effect:**  
 
+</details>
+
 ## Evasion
 
 **Evasion is the art to evade enemy blows and allows a character to defend efficiently if he wears only light or even no armor.**
@@ -696,6 +721,9 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 Increasing your Evasion skill has no inherent effect.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Agility**  
 **Prerequisites:** None  
@@ -772,6 +800,8 @@ Increasing your Evasion skill has no inherent effect.
 **Description:** Your trained reflexes allow you to dodge incoming blows when wearing no heavy armor. By sprinting a step or two away, you can attempt to dodge hostile attacks.  
 **Effect:**  
 
+</details>
+
 ## Heavy Armor
 
 **Heavy armor reflects a warrior's talent in wearing heavy armor and fighting in it.**
@@ -781,6 +811,9 @@ Increasing your Evasion skill has no inherent effect.
 Increasing your Heavy Armor skill has no inherent effect.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Conditioning**  
 **Prerequisites:** None  
@@ -832,6 +865,8 @@ Increasing your Heavy Armor skill has no inherent effect.
 **Description:** You've reached perfection in the skill of wearing heavy armor. Your armor can now be worn with less effort and protects you even more.  
 **Effect:**  
 
+</details>
+
 ## Illusion
 
 **The School of Illusion involves manipulating the perception of the weak-minded.**
@@ -841,6 +876,9 @@ Increasing your Heavy Armor skill has no inherent effect.
 Increasing your Illusion skill reduces the cost of your Illusion spells and improves their effectiveness depending your perks. It also makes enemies less likely to resist your Illusion spells.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Novice Illusion**  
 **Prerequisites:** None  
@@ -917,6 +955,8 @@ Increasing your Illusion skill reduces the cost of your Illusion spells and impr
 **Description:** Having studied spells like Phantasmal Miasma and Mind Maelstrom, there is no thinking being that can escape your influence. These spells can now be empowered and sustaining the Miasma is less demanding.  
 **Effect:**  
 
+</details>
+
 ## Lockpicking
 
 **Lockpicking is the art of defeating mechanical locks and other similar mechanisms.**
@@ -926,6 +966,9 @@ Increasing your Illusion skill reduces the cost of your Illusion spells and impr
 Increasing your Lockpicking skill increases the lockpick sweet-spot for locks that are considered easy for your character. See below for information about what this means.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Cheap Tricks**  
 **Prerequisites:** None  
@@ -957,6 +1000,8 @@ Increasing your Lockpicking skill increases the lockpick sweet-spot for locks th
 **Description:** You learned everything there is to know about the art of lockpicking. You can now pick master locks without difficulty.  
 **Effect:**  
 
+</details>
+
 ## Marksman
 
 **Archery governs the use of bows and crossbows. The greater the skill, the more deadly the shot.**
@@ -966,6 +1011,9 @@ Increasing your Lockpicking skill increases the lockpick sweet-spot for locks th
 Increasing your Marksman skill reduces the stamina cost of firing a bow. It also increases the range at which you can land a ranged sneak attack.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Ranged Combat Training**  
 **Prerequisites:** None  
@@ -1052,6 +1100,8 @@ Increasing your Marksman skill reduces the stamina cost of firing a bow. It also
 **Description:** You can use your bow or crossbow as a melee weapon in close combat. [+45 bash damage, bash causes stagger, -10 bash stamina cost]  
 **Effect:**  
 
+</details>
+
 ## One-handed
 
 **The skill to use light weaponry, among which are daggers, swords, axes and maces, and also, hand-to-hand combat.**
@@ -1061,6 +1111,9 @@ Increasing your Marksman skill reduces the stamina cost of firing a bow. It also
 Increasing your One-handed skill reduces the stamina cost of attacking with one-handed weapons.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Brawler**  
 **Prerequisites:** None  
@@ -1232,6 +1285,8 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
 **Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
 **Effect:**  
 
+</details>
+
 ## Pickpocket
 
 **The stealthy art of picking an unsuspecting target's pockets.**
@@ -1241,6 +1296,9 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
 Increasing your Pickpocket skill increases your chance of pickpocketing an item.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Nimble Fingers 1**  
 **Prerequisites:** None  
@@ -1277,6 +1335,8 @@ Increasing your Pickpocket skill increases your chance of pickpocketing an item.
 **Description:** After having learned everything there is to know about thievery, your legendary skill means you almost never get caught.  
 **Effect:**  
 
+</details>
+
 ## Restoration
 
 **The School of Restoration involves both healing and protecting spells, as well as those that undo the undead.**
@@ -1286,6 +1346,9 @@ Increasing your Pickpocket skill increases your chance of pickpocketing an item.
 Increasing your Restoration skill reduces the cost of your Restoration spells and improves their effectiveness depending your perks.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Aedric Realignment**  
 **Prerequisites:** None  
@@ -1407,6 +1470,8 @@ Increasing your Restoration skill reduces the cost of your Restoration spells an
 **Description:** Your fascination for poison now grants you a natural resistance to it, while also increasing all your poison spells power even further.  
 **Effect:**  
 
+</details>
+
 ## Smithing
 
 **The art of creating and improving weapons and armour from raw materials.**
@@ -1416,6 +1481,9 @@ Increasing your Restoration skill reduces the cost of your Restoration spells an
 Increasing your Smithing skill improves your ability to temper your weapons and armor.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Craftsmanship**  
 **Prerequisites:** None  
@@ -1497,6 +1565,8 @@ Increasing your Smithing skill improves your ability to temper your weapons and 
 **Description:** The scales and bones of dragons are probably the hardest material to work with, but you've mastered even this art since you studied that old compendium.  
 **Effect:**  
 
+</details>
+
 ## Sneak
 
 **Sneaking is the art of moving unseen and unheard.**
@@ -1507,6 +1577,9 @@ Increasing your Sneak skill makes it harder for enemies to detect you.
 If you do not have the first rank of Stealth and do not have a racial proficiency in Sneak, your ability to remain undetected is reduced to 1/3 of what it otherwise would be.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Stealth 1**<br>
 **Prerequisites:** None<br>
@@ -1558,6 +1631,8 @@ If you do not have the first rank of Stealth and do not have a racial proficienc
 **Description:** There's almost nothing you cannot evade. You are even harder to detect, more silent and all falling damage is decreased.<br>
 **Effect:** +15 to your effective sneak skill while not wearing any heavy armor. You make 10% less noise while moving. You take 25% less fall damage.
 
+</details>
+
 ### Sneak Attack Multipliers and Sneak Attack Immunity
 
 The base sneak attack multiplier is 3x for one-handed weapons and 2x for two-handed weapons, bows, and crossbows. This can be increased by the Anatomical Lore perks as described above. Additionally, taking the Dagger Mastery perks in the One-handed tree increases your sneak attack multiplier with daggers. This bonus stacks multiplicatively, so it is possible to achieve a 30x multiplier with daggers.
@@ -1581,6 +1656,9 @@ Your Marksman skill limits the maximum which at which you can land a ranged snea
 Increasing your Speech skill improves your ability to barter and persuade others.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Haggling**  
 **Prerequisites:** None  
@@ -1677,6 +1755,8 @@ Increasing your Speech skill improves your ability to barter and persuade others
 **Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.15, -30% shout cooldown]  
 **Effect:**  
 
+</details>
+
 ## Two-handed
 
 **The art of combat using two-handed weapons, such as greatswords, battle axes, warhammers, and battlestaves.**
@@ -1686,6 +1766,9 @@ Increasing your Speech skill improves your ability to barter and persuade others
 Increasing your Two-handed skill reduces the stamina cost of attacking with two-handed weapons.
 
 ### Perk Descriptions
+
+<details>
+<summary>Click to view</summary>
 
 **Great Weapon Mastery 1**  
 **Prerequisites:** None  
@@ -1786,3 +1869,5 @@ Increasing your Two-handed skill reduces the stamina cost of attacking with two-
 **Prerequisites:** 100 Two-handed, Devastating Cleave  
 **Description:** You can kill almost any foe with a single strike of your two-hander, as your blows even fell giants with ease. [damage x 1.25]  
 **Effect:**  
+
+</details>
