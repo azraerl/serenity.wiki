@@ -645,77 +645,77 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Enchanter's Insight 1**  
 **Prerequisites:** None  
 **Description:** You've acquired fundamental insights into how matter and magic intertwine. Thus, you can now infuse items with arcane energy at an enchanter and use soul gems to recharge enchanted items of all kinds.  
-**Effect:**  
+**Effect:** You can enchant items at an enchanter. You can recharge enchanted items if you do not have a racial profiency in Enchanting. Crafted enchanted items are 15% better. 
   
 **Enchanter's Insight 2**  
 **Prerequisites:** 20 Enchanting, Enchanter's Insight 1  
 **Description:** Your advanced knowledge of arcane energy allows you to improve all your enchantments even more.  
-**Effect:**  
+**Effect:** Crafted enchanted items are 50% better. Replaces the bonus from Enchanter's Insight 1. 
   
 **Soul Gem Mastery**  
 **Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
 **Description:** You've learned how to draw more energy from soul gems and are now able to craft them at a smelter by transmuting and melting certain minerals.  
-**Effect:**  
+**Effect:** Soul gems recharge 25% more charges. You can craft soul gems at a smelter. You need 50 Enchanting to craft common soul gems, 75 Enchanting to craft greater soul gems, and 100 Enchanting to craft grand and black soul gems. Black soul gems can only be crafted between 11 PM and midnight and require you to have the Necromancer's Amulet.
   
 **Arcane Experimentation**  
 **Prerequisites:** 50 Enchanting, Soul Gem Mastery  
 **Description:** Your studies have enabled you to research unique enchantments of your own and to craft better staves at the forge.  
-**Effect:**  
+**Effect:** Crafted enchantments are 15% better. You can craft glass staves at a forge. Gives you a lesser power that allows you to turn 5 iron daggers and a filled grand soul gem into iron daggers with the Arcane Power, Flamebursting, Shockbursting, Frostbursting, and Force enchantments. These daggers can then be disenchanted to allow you to learn those enchantments.
   
 **Artificer's Insight**  
 **Prerequisites:** 75 Enchanting, Arcane Experimentation  
 **Description:** You could fill grimoires with your newfound knowledge that allows you to create even better enchantments and staves.  
-**Effect:**  
+**Effect:** Crafted enchantments are 15% better. You can craft ebony and stalhrim staves at a forge. Gives you a lesser power that allows you to turn 5 iron daggers and a filled grand soul gem into iron daggers with the Spellbreaking, Elemental Fury, Greater Force, Annihilation, and Toxicity enchantments. These daggers can then be disenchanted to allow you to learn those enchantments. 
   
 **Elemental Lore**  
 **Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
 **Description:** You've learned how to tame the elements most efficiently.  Thus, all elemental enchantments are stronger.  
-**Effect:**  
+**Effect:** Crafted elemental damange and resistance enchantments are 100% better. 
   
 **Corpus Lore**  
 **Prerequisites:** 50 Enchanting, Elemental Lore  
 **Description:** You've become skilled in using enchantments to strengthen mind and body. Thus, all such enchantments are stronger.  
-**Effect:**  
+**Effect:** Crafted enchantments that fortify health, magicka, or stamina or their regeneration rates are 75% better. 
   
 **Skill Lore**  
 **Prerequisites:** 75 Enchanting, Corpus Lore  
 **Description:** You've become a master of infusing enchantments that transfer knowledge and skill to the user, making all such ones stronger.  
-**Effect:**  
+**Effect:** Crafted enchantments that fortify skills are 75% better. 
   
 **Enchantment Mastery**  
 **Prerequisites:** 100 Enchanting, Artificer's Insight, Skill Lore  
 **Description:** You've found a way to bind even more energy into inanimate matter. Thus, you can bend the Law of Firsts to an extent and even create Daedric staves. Additionally, all enchanted items also consume less energy.  
-**Effect:**  
+**Effect:** Gives a lesser power that allows you to put two enchantments on the same item at the cost of making both 45% weaker. Enchanted items consum 15% less charges per use. You can craft daedric staves at a forge.
   
 **Arcane Artificery 1**  
 **Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
 **Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.9, recharge amount x 1.1, scroll magnitude and duration x 1.1.  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Arcane Artificery 2**  
 **Prerequisites:** 50 Enchanting, Arcane Artificery 1  
 **Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.8, recharge amount x 1.2, scroll magnitude and duration x 1.2.  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Arcane Artificery 3**  
 **Prerequisites:** 75 Enchanting, Arcane Artificery 2  
 **Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.7, recharge amount x 1.3, scroll magnitude and duration x 1.3.  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Staff Channeling 1**  
 **Prerequisites:** 25 Enchanting  
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.05, spell cost x 0.9, for spells casted by yourself]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Staff Channeling 2**  
 **Prerequisites:** 50 Enchanting, Staff Channeling 1  
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.1, spell cost x 0.8, for spells casted by yourself]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Staff Channeling 3**  
 **Prerequisites:** 75 Enchanting, Staff Channeling 2  
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.15, spell cost x 0.7, for spells casted by yourself]  
-**Effect:**  
+**Effect:** Self-explanatory.   
 
 </details>
 
