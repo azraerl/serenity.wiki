@@ -695,12 +695,12 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Arcane Artificery 2**  
 **Prerequisites:** 50 Enchanting, Arcane Artificery 1  
 **Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.8, recharge amount x 1.2, scroll magnitude and duration x 1.2.  
-**Effect:** Self-explanatory. 
+**Effect:** Self-explanatory. Replaces the bonus from Arcane Artificery 1. 
   
 **Arcane Artificery 3**  
 **Prerequisites:** 75 Enchanting, Arcane Artificery 2  
 **Description:** Your understanding of enchantments allows you to use them more effectively and efficiently. Enchantment charge cost x 0.7, recharge amount x 1.3, scroll magnitude and duration x 1.3.  
-**Effect:** Self-explanatory.   
+**Effect:** Self-explanatory. Replaces the bonus from Arcane Artificery 2.  
   
 **Staff Channeling 1**  
 **Prerequisites:** 25 Enchanting  
@@ -710,12 +710,12 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Staff Channeling 2**  
 **Prerequisites:** 50 Enchanting, Staff Channeling 1  
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.1, spell cost x 0.8, for spells casted by yourself]  
-**Effect:** Self-explanatory.   
+**Effect:** Self-explanatory. Replaces the bonus from Staff Channeling 1.   
   
 **Staff Channeling 3**  
 **Prerequisites:** 75 Enchanting, Staff Channeling 2  
 **Description:** You can use your magic staff to channel your own spells, making them more powerful and more efficient. [while having staff equipped, spell magnitude and duration x 1.15, spell cost x 0.7, for spells casted by yourself]  
-**Effect:** Self-explanatory.   
+**Effect:** Self-explanatory. Replaces the bonus from Staff Channeling 2.  
 
 </details>
 
@@ -732,80 +732,82 @@ Increasing your Evasion skill has no inherent effect.
 <details>
 <summary>Click to view</summary>
 
+**NOTE:** All perks in Evasion also have the effect of making you take 2% less damage from physical attacks and fire, frost, and shock spells as long as you are not wearing any heavy armor. This effect stacks multiplicatively. If you are not using Static Skill Levelling, they also cause your Evasion skill to increase 25% faster.
+
 **Agility**  
 **Prerequisites:** None  
 **Description:** After some training you are now much more confident in your evasive movements. Your light armor and clothes will now hinder your movements less and you take less damage from falling.  
-**Effect:**  
+**Effect:** Light armor and clothing contributes 50% less to your effective mass. Falling damage is reduced by (Evasion skill * 0.1) and then reduced by 25%. Evasion 
   
 **Athletics 1**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** You are more agile and can recover from exhaustion faster. +3% movement speed, +5% movement speed when sprinting or swimming, +15% stamina regeneration.  
-**Effect:**  
+**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running.  
   
 **Athletics 2**  
 **Prerequisites:** 50 Evasion, Athletics 1  
 **Description:** You are more agile and can recover from exhaustion faster. +6% movement speed, +10% movement speed when sprinting or swimming, +30% stamina regeneration.  
-**Effect:**  
+**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 1.  
   
 **Athletics 3**  
 **Prerequisites:** 75 Evasion, Athletics 2  
 **Description:** You are more agile and can recover from exhaustion faster. +10% movement speed, +15% movement speed when sprinting or swimming, +50% stamina regeneration.  
-**Effect:**  
+**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 2.  
   
 **Unarmored 1**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +50 armor rating, -2% incoming physical damage, +2% movement speed, damage x 1.05  
-**Effect:**  
+**Effect:** Self-explantory. 
   
 **Unarmored 2**  
 **Prerequisites:** 50 Evasion, Unarmored 1  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +100 armor rating, -4% incoming physical damage, +4% movement speed, damage x 1.1  
-**Effect:**  
+**Effect:** Self-explantory. Replaces the bonus from Unarmored 1. 
   
 **Unarmored 3**  
 **Prerequisites:** 50 Evasion, Unarmored 2  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +150 armor rating, -6% incoming physical damage, +6% movement speed, damage x 1.15  
-**Effect:**  
+**Effect:** Self-explantory. Replaces the bonus from Unarmored 2.  
   
 **Agile Spellcasting**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** You learned how to avoid the limitations light armors bestow upon somatic spell components. Thus, you can cast spells in them unhindered.  
-**Effect:**  
+**Effect:** Removes the spell cost penalty from wearing light armor. 
   
 **Finesse**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** You inflict increased damage with all your power attacks, for you're able to hit more precisely.  
-**Effect:**  
+**Effect:** For each of the 4 main armor slots (head, body, hands, feet) where you do NOT have heavy armor equipped, power attacks do 3% more damage and bows and crossbows do 2% more damage. 
   
 **Dexterity**  
 **Prerequisites:** 50 Evasion, Finesse  
 **Description:** You are able to balance your weapon better. Thus, you can decrease the effort to execute power attacks.  
-**Effect:**  
+**Effect:** For each of the 4 main armor slots (head, body, hands, feet) where you do NOT have heavy armor equipped, power attacks cost 6% less stamina.  
   
 **Windrunner**  
 **Prerequisites:** 75 Evasion, Dexterity  
 **Description:** Your light armor and clothes have become your second skin. You can move faster in them and running no longer exhausts you. Furthermore, your light armor hinders you even less than before.  
-**Effect:**  
+**Effect:** Light armor and clothing contributes 25% less to your effective mass. +50 stamina. +10% move speed and running does not cost stamina as long as you wear no heavy armor.  
   
 **Vexing Flanker**  
 **Prerequisites:** 50 Evasion, Finesse  
 **Description:** You deal more damage with melee weapons while you are running, for you have learned to flank your enemies with ease. Furthermore, your reflexes will never betray you when an enemy attempts a lethal strike.  
-**Effect:**  
+**Effect:** For each of the 4 main armor slots (head, body, hands, feet) where you do NOT have heavy armor equipped, melee weapons do 4% more damage while you are running or sprinting. If you have killmoves enabled, enemies should no longer be able to killmove you.
   
 **Combat Reflexes**  
 **Prerequisites:** 75 Evasion, Vexing Flanker  
 **Description:** You've gained the ability to act faster in combat, though doing so will quickly exhaust you.  
-**Effect:**  
+**Effect:** Gives you a lesser power that allows you to slow time by 50% at the cost of 5 stamina per second. This power can only be activated if you are not wearing any heavy armor and have at least 90 stamina. 
   
 **Meteoric Reflexes**  
 **Prerequisites:** 100 Evasion, Combat Reflexes, Windrunner  
 **Description:** Your reflexes are lightning fast and grant you a chance to decrease the damage of incoming melee attacks while not wearing any Heavy Armor.  
-**Effect:**  
+**Effect:** If you are not wearing any heavy armor, you have a 50% chance to take 95% less damage from melee attacks. 
   
 **Dodge**  
 **Prerequisites:** 20 Evasion, Agility  
 **Description:** Your trained reflexes allow you to dodge incoming blows when wearing no heavy armor. By sprinting a step or two away, you can attempt to dodge hostile attacks.  
-**Effect:**  
+**Effect:** You are not wearing any heavy armor, attempting to sprint backwards to to the side causes you to quickly move in that direction at the cost of 15 stamina. 
 
 </details>
 
