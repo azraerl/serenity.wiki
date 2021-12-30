@@ -625,7 +625,7 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 **Impact**  
 **Prerequisites:** 50 Destruction, Empowered Elements  
 **Description:** By intensifying the force of most of your overcharged Destruction spells, you're now capable of staggering your foes.  
-**Effect:** Most projectile based Destruction spells can stagger a target when dual-cast. 
+**Effect:** Most projectile based Destruction spells have a 30% chance to stagger a target when dual-cast. 
 
 </details>
 
