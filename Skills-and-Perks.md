@@ -982,34 +982,48 @@ Increasing your Lockpicking skill increases the lockpick sweet-spot for locks th
 **Cheap Tricks**  
 **Prerequisites:** None  
 **Description:** You have learned the basics of the art of picking locks. You can now pick novice locks without difficulty, but apprentice locks remain a challenge. If you apply some basic smithing techniques, you can even forge steel ingots into lockpicks.  
-**Effect:**  
+**Effect:** +20 lockpicking expertise. If you also have the Craftsmanship perks, you can craft lockpicks at a forge. 
   
 **Improved Lockpicking**  
 **Prerequisites:** 25 Lockpicking, Cheap Tricks  
 **Description:** You have mastered the basics of the art of picking locks. You can now pick apprentice locks without difficulty, but adept locks remain a challenge.  
-**Effect:**  
+**Effect:** +20 lockpicking expertise. The sweetspot for novice level locks is twice as large.  
   
 **Locksmithing Lore**  
 **Prerequisites:** 50 Lockpicking, Improved Lockpicking  
 **Description:** You have extended your repertoire of lockpicking tricks. Adept locks can be picked without effort and you can attempt to open expert locks.  
-**Effect:**  
+**Effect:** +20 lockpicking expertise. The sweetspot for apprentice level locks is twice as large. 
   
 **Treasure Hunter**  
 **Prerequisites:** 50 Lockpicking, Locksmithing Lore  
 **Description:** You are able to locate secret spaces in containers when you search them and can thereby find more loot.  
-**Effect:**  
+**Effect:** Some chests have a chance of containing extra gold or an extra item. 
   
 **Expert Lockpicking**  
 **Prerequisites:** 75 Lockpicking, Locksmithing Lore  
 **Description:** You have nearly mastered the art of lockpicking. You can now pick expert locks without difficulty and even master locks are no longer safe from you.  
-**Effect:**  
+**Effect:** +20 lockpicking expertise. The sweetspot for adept level lock is twice as large.   
   
 **Masterly Lockpicking**  
 **Prerequisites:** 100 Lockpicking, Expert Lockpicking  
 **Description:** You learned everything there is to know about the art of lockpicking. You can now pick master locks without difficulty.  
-**Effect:**  
+**Effect:** +20 lockpicking expertise. The sweetspot for expert level locks is twice as large.  
 
 </details>
+
+### Lockpicking Expertise
+
+Requiem restricts your ability to pick locks based on the level of the lock and your lockpicking expertise. To be able to pick the lock at all, you need a certain level of expertise, and you need more than that to be able to pick it easily. If you can pick the lock but not easily, a message will pop up telling you about this. **Read the message carefully. You can still pick the lock, but the sweetspot will be much smaller.**  
+
+|Lock Level|Expertise to Pick|Expertise to Pick Easily|
+|---|---|---|
+|Novice|5|10|
+|Apprentice|20|30|
+|Adept|40|50|
+|Expert|60|70|
+|Master|80|100|
+
+Fortify lockpicking expertise effects from enchantments and potions do not stack with each other, but do stack with all other sources of lockpicking expertise.
 
 ## Marksman
 
