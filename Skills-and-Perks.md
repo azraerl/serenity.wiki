@@ -827,52 +827,52 @@ Increasing your Heavy Armor skill has no inherent effect.
 **Conditioning**  
 **Prerequisites:** None  
 **Description:** You've accustomed yourself to using heavy armor. You no longer get tired just by wearing it and can cast Novice level spells without severe penalties.  
-**Effect:**  
+**Effect:** You not longer lose stamina just from wearing heavy armor. The heavy armor casting cost penalty is significantly reduced for novice level spells. Heavy armor contributes 35% less to your effective mass. If you are wearing at least 3 pieces of heavy armor you take 5% less damage from physical attacks and from fire, frost, and shock spells.
   
 **Relentless Onslaught**  
 **Prerequisites:** 20 Heavy Armor, Conditioning  
 **Description:** After extensive training you now can sprint in heavy armor without problems. Your familiarity with your armor also allows you to deflect most melee attacks while bull rushing.  
-**Effect:**  
+**Effect:** Sprinting in heavy armor no longer costs extra stamina. If you a full suit of heavy armor, are sprinting, and are not attacking, you take 80% less damage from melee attacks. Heavy armor contributes 10% less to your effective mass.  
   
 **Combat Casting**  
 **Prerequisites:** 25 Heavy Armor, Conditioning  
 **Description:** You're able to keep concentrated enough in heavy armor to cast Apprentice level spells without severe penalties.  
-**Effect:**  
+**Effect:** The heavy armor casting cost penalty is significantly reduced for apprentice level spells. 
   
 **Combat Trance**  
 **Prerequisites:** 50 Heavy Armor, Combat Casting  
 **Description:** Your heavy armor distracts you even less, allowing you to cast Adept level spells with almost no penalty.  
-**Effect:**  
+**Effect:** The heavy armor casting cost penalty is significantly reduced for adept level spells.  
   
 **Combat Meditation**  
 **Prerequisites:** 75 Heavy Armor, Combat Trance  
 **Description:** You're accustomed to your heavy armor so much that you can now cast even Expert level spells with relative ease.  
-**Effect:**  
+**Effect:** The heavy armor casting cost penalty is significantly reduced for expert level spells.  
   
 **Battle Mage**  
 **Prerequisites:** 100 Heavy Armor, Combat Meditation  
 **Description:** You have mastered spellcasting while wearing heavy armor and now can even cast Master level spells with ease. Bolstered by wearing your full heavy armor, you can concentrate even more and cast all spells easier.  
-**Effect:**  
+**Effect:** The heavy armor casting cost penalty is significantly reduced for master level spells. If you are wearing a full suit of heavy armor, all spells cost 15% less to cast. 
   
 **Combat Training**  
 **Prerequisites:** 25 Heavy Armor, Conditioning  
 **Description:** You require no extra stamina for power attacks when wearing heavy armor and are less hindered by your armor. Also, your gauntlets improve your unarmed damage.  
-**Effect:**  
+**Effect:** Power attacks no longer cost extra stamina while wearing heavy armor. Your gauntlets improve your unarmed damage, with better materials providing a bigger bonus. If you are wearing at least 3 pieces of heavy armor you take 5% less damage from physical attacks and from fire, frost, and shock spells. Heavy armor contributes 10% less to your effective mass. 
   
 **Fortitude**  
 **Prerequisites:** 50 Heavy Armor, Combat Training  
 **Description:** Your training made you stronger and you are now less burdened by the rigidity of your armor. You also receive some additional stamina and carry weight. Getting hit does not disrupt your focus.  
-**Effect:**  
+**Effect:** +40 stamina and +20 carry weight, even while not wearing any heavy armor. If you are wearing at least 3 pieces of heavy armor you take 5% less damage from physical attacks and from fire, frost, and shock spells. If you ae wearing at least 3 pieces of heavy armor, getting hit no longer drains your magicka. Heavy armor contributes 10% less to your effective mass. 
   
 **Power of the Combatant**  
 **Prerequisites:** 75 Heavy Armor, Fortitude  
 **Description:** Once a day, you can now push yourself to continue fighting,  allowing you to regenerate stamina very fast. Furthermore, you learned some new tricks to overcome the mobility limitations of your armor.  
-**Effect:**  
+**Effect:** Gives a once per day power that restores 100 stamina and gives +25% stamina regeneration for 30 seconds. If you are wearing at least 3 pieces of heavy armor you take 5% less damage from physical attacks and from fire, frost, and shock spells. Heavy armor contributes 10% less to your effective mass. 
   
 **Juggernaut**  
 **Prerequisites:** 100 Heavy Armor, Power of the Combatant  
 **Description:** You've reached perfection in the skill of wearing heavy armor. Your armor can now be worn with less effort and protects you even more.  
-**Effect:**  
+**Effect:** Heavy armor weights 15% less and has gives +10% armor. If you are wearing a full suit of heavy armor, stagger is reduced by 90%. If you are wearing at least 3 pieces of heavy armor you take 5% less damage from physical attacks and from fire, frost, and shock spells.  
 
 </details>
 
