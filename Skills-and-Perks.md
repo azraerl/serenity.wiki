@@ -1141,172 +1141,172 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
 **Brawler**  
 **Prerequisites:** None  
 **Description:** You've trained on the basics of hand-to-hand combat, and can throw harder punches. [base unarmed damage +10, extra +3 when under 255 base Health+Stamina]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Boxing Focus 1**  
 **Prerequisites:** 25 One-handed, Brawler  
 **Description:** You've learned the basics of combat boxing, allowing you to increase your attack rate with cestuses slightly. [+3% attack speed, +1% movement speed, +7 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Boxing Focus 2**  
 **Prerequisites:** 50 One-handed, Boxing Focus 1  
 **Description:** You've aquired the advanced techniques of combat boxing, further increasing your attack rate with them. [+6% attack speed, +2% movement speed, +14 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Boxing Focus 3**  
 **Prerequisites:** 75 One-handed, Boxing Focus 2  
 **Description:** You've become a master of combat boxing, allowing you to swing your fists so fast that it's almost undectecable to the mortal eye. [+10% attack speed, +3% movement speed, +21 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Grappling Focus 1**  
 **Prerequisites:** 25 One-handed, Brawler  
 **Description:** You've learned the basics of grappling, allowing you to disarm your opponents and make them trip and fall. [+3% disarm chance, +3% knockdown chance with power attacks, +5 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Grappling Focus 2**  
 **Prerequisites:** 50 One-handed, Grappling Focus 1  
 **Description:** You've aquired the advanced techniques of grappling, further increasing your chance of disarming and knockdown. [+6% disarm chance, +6% knockdown chance with power attacks, +10 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Grappling Focus 3**  
 **Prerequisites:** 50 One-handed, Grappling Focus 2  
 **Description:** You've become a master of grappling, allowing you to deny enemies of thier ability to fight back. [+10% disarm chance, +10% knockdown chance with power attacks, +15 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Weapon Mastery 1**  
 **Prerequisites:** None  
 **Description:** Your improved fighting techniques allow you to swing one-handed weapons and fists with less effort and deal more damage. [damage x 1.2, -50% weapon weight penalties]  
-**Effect:**  
+**Effect:** +20% damage with one-handed weapons and fists. One-handed and fist weapons contribute 50% less to your effective mass. 
   
 **Weapon Mastery 2**  
 **Prerequisites:** Weapon Mastery 1  
 **Description:** Your improved fighting techniques increase your damage dealt with one-handed weapons and fists greatly. [damage x 1.4, -50% weapon weight penalties]  
-**Effect:**  
+**Effect:** +40% damage with one-handed weapons and fists. One-handed and fist weapons contribute 50% less to your effective mass. Replaces bonus from Weapon Master 1.
   
 **Penetrating Strikes**  
 **Prerequisites:** 20 One-handed, Weapon Mastery 1  
 **Description:** Your power attacks with one-handed weapons are now devastating enough to penetrate enemy armor and less exhausting. [-50% power attack stamina cost, +5 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Dagger Focus 1**  
 **Prerequisites:** 25 One-handed, Penetrating Strikes  
 **Description:** You learned some dirty tricks for your dagger and are more likely to find weak spots in enemy armor. [irresistable sneak attack damage x 1.25, +10 armor penetration]  
-**Effect:**  
+**Effect:** Mostly self-explanatory. As described in the Sneak section, "irresistable" means that it applies even against targets that are immune to sneak attacks. 
   
 **Dagger Focus 2**  
 **Prerequisites:** 50 One-handed, Dagger Focus 1  
 **Description:** A dagger in your hand turns into a deadly weapon that will find a weakness in every armor. [irresistable sneak attack damage x 1.55, +20 armor penetration]  
-**Effect:**  
+**Effect:** Mostly self-explanatory. As described in the Sneak section, "irresistable" means that it applies even against targets that are immune to sneak attacks. Replaces the bonus form Dagger Focus 1. 
   
 **Dagger Focus 3**  
 **Prerequisites:** 75 One-handed, Dagger Focus 2  
 **Description:** You have mastered the deadly art of the dagger and enemy armor stands no chance against your precision. [irresistable sneak attack damage x 2, +30 armor penetration]  
-**Effect:**  
+**Effect:** Mostly self-explanatory. As described in the Sneak section, "irresistable" means that it applies even against targets that are immune to sneak attacks. Replaces the bonus form Dagger Focus 1.  
   
 **War Axe Focus 1**  
 **Prerequisites:** 25 One-handed, Penetrating Strikes  
-**Description:** You've become familiar with war axes, thereby increasing their damage and armor penetration. [damage x 1.05, +10 armor penetration]  
-**Effect:**  
+**Description:** You've become familiar with war axes, thereby increasing their damage and armor penetration. [damage x 1.1, +10 armor penetration]  
+**Effect:** Self-explanatory.  
   
 **War Axe Focus 2**  
 **Prerequisites:** 50 One-handed, War Axe Focus 1  
-**Description:** You've become an advanced axe fighter, further increasing their damage and armor penetration. [damage x 1.15, +20 armor penetration]  
-**Effect:**  
+**Description:** You've become an advanced axe fighter, further increasing their damage and armor penetration. [damage x 1.2, +20 armor penetration]  
+**Effect:** Self-explanatory. Replaces bonus from War Axe Focus 1. 
   
 **War Axe Focus 3**  
 **Prerequisites:** 75 One-handed, War Axe Focus 2  
 **Description:** Having mastered war axe combat, they start to feel like an almost natural extension of your arm. [damage x 1.3, +30 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from War Axe Focus 2.  
   
 **Mace Focus 1**  
 **Prerequisites:** 25 One-handed, Penetrating Strikes  
 **Description:** You've become familiar with war axes, thereby increasing their damage and armor penetration. [damage x 1.05, +10 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Mace Focus 2**  
 **Prerequisites:** 50 One-handed, Mace Focus 1  
 **Description:** You've become an advanced mace fighter and know how to find weak spots in enemy armor. [power attack damage x 1.1, +30 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Mace Focus 1.  
   
 **Mace Focus 3**  
 **Prerequisites:** 75 One-handed, Mace Focus 2  
 **Description:** You've become a masterly mace fighter, rendering armor almost useless. [power attack damage x 1.15, +45 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Mace Focus 2.   
   
 **Sword Focus 1**  
 **Prerequisites:** 25 One-handed, Penetrating Strikes  
 **Description:** You've learned the basics of sword combat, allowing you to increase your attack rate with them slightly. [+8% attack speed, +7 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Sword Focus 2**  
 **Prerequisites:** 50 One-handed, Sword Focus 1  
 **Description:** You've acquired the advanced techniques of sword combat, further increasing your attack rate with them. [+16% attack speed, +14 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Sword Focus 1.   
   
 **Sword Focus 3**  
 **Prerequisites:** 75 One-handed, Sword Focus 2  
 **Description:** You've become a master of sword combat, allowing you to swing swords so fast that it's almost undetectable to the mortal eye. [+24% attack speed, +21 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Sword Focus 2. 
   
 **Powerful Strike**  
 **Prerequisites:** 50 One-handed, Penetrating Strikes  
 **Description:** You know how to put the maximum force into your power attacks which are now even more devastating. [power attack damage x 1.2]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Powerful Charge**  
 **Prerequisites:** 50 One-handed, Penetrating Strikes  
 **Description:** You have learned to perform a leaping power attack while sprinting, inflicting terrible wounds. [unlocks sprinting power attack, -25% weapon weight penalties]  
-**Effect:**  
+**Effect:** Allows you to do a sprinting power attack with one-handed and fist weapons which does 50% more damage and small amount of armor-ignoring critial damage. One-handed and fist weapons contribute 25% less to your effective mass. 
   
 **Stunning Charge**  
 **Prerequisites:** 100 One-handed, Powerful Strike, Powerful Charge  
 **Description:** Putting your whole weight behind your charge, your forward power attacks now have enough momentum to knock down opponent. [forward power attacks can knock down]  
-**Effect:**  
+**Effect:** Forward power attacks with one-handed weapons have a chance to knock the target down. The chance depends on the mass of yourself and the target. 
   
 **Balanced Wielding 1**  
 **Prerequisites:** 25 One-handed, Weapon Mastery 1  
 **Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.06, 6% attack speed]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Balanced Wielding 2**  
 **Prerequisites:** 50 One-handed, Balanced Wielding 1  
 **Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.12, 12% attack speed]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Balanced Wielding 3**  
 **Prerequisites:** 75 One-handed, Balanced Wielding 2  
 **Description:** With your off hand free you can balance your weapon better, swinging it even faster and stronger. [while having off hand free, damage x 1.2, 20% attack speed]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Flurry 1**  
 **Prerequisites:** 25 One-handed, Weapon Mastery 1  
 **Description:** When fighting with one-handed weapons, you are able to attack faster than normal. [+10% attack speed]  
-**Effect:**  
+**Effect:** Self-explanatory. Note that you do not need to be dual wielding for this to work. 
   
 **Flurry 2**  
 **Prerequisites:** 50 One-handed, Flurry 1  
 **Description:** When fighting with one-handed weapons, you're able to attack even faster. [+25% attack speed]  
-**Effect:**  
+**Effect:** Self-explanatory. Note that you do not need to be dual wielding for this to work. Replaces the bonus from Flurry 1. 
   
 **Storm of Steel**  
 **Prerequisites:** 75 One-handed, Flurry 1  
 **Description:** You've become very skilled in wielding two weapons at once. [dual-wield power attack damage x 1.25]  
-**Effect:**  
+**Effect:** Self-explanatory. Note that you do not need to be dual wielding for this to work.  
   
 **Armed Spellcasting 1**  
 **Prerequisites:** 25 One-handed, Weapon Mastery 1  
-**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
-**Effect:**  
+**Description:** You're more adapted to wielding both weapon & magic, and can use your weapon to aid your spellcasting. [with one-handed weapon on right hand and magic on left hand (or empty), +5% attack speed, spell cost x 0.9].  
+**Effect:** Self-explanatory. 
   
 **Armed Spellcasting 2**  
 **Prerequisites:** 50 One-handed, Armed Spellcasting 1  
-**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
-**Effect:**  
+**Description:** You're more adapted to wielding both weapon & magic, and can use your weapon to aid your spellcasting. [with one-handed weapon on right hand and magic on left hand (or empty), +10% attack speed, spell cost x 0.8].  
+**Effect:** Self-explanatory. Replaces bonus form Armed Spellcasting 1. 
   
 **Armed Spellcasting 3**  
 **Prerequisites:** 75 One-handed, Armed Spellcasting 2  
-**Description:** While having your left hand empty or equipped with magic, 1H weapons are 5/10/15% faster. While having a 1H weapon on right hand, spell costs are reduced by 10/20/30%.  
-**Effect:**  
+**Description:** You're more adapted to wielding both weapon & magic, and can use your weapon to aid your spellcasting. [with one-handed weapon on right hand and magic on left hand (or empty), +15% attack speed, spell cost x 0.7].  
+**Effect:** Self-explanatory. Replaces bonus form Armed Spellcasting 2.  
 
 </details>
 
