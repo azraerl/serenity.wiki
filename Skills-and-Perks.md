@@ -1041,87 +1041,87 @@ Increasing your Marksman skill reduces the stamina cost of firing a bow. It also
 **Ranged Combat Training**  
 **Prerequisites:** None  
 **Description:** After some training at the shooting range you can deal more damage with bows and crossbows. [damage x 1.2, -50% weapon weight penalties, ammunition grants armor penetration]  
-**Effect:**  
+**Effect:** +20% damage with bows and crossbows. Bows and crossbows contribute 50% less to your effective mass. Ammunition grants armor penetration, with better material giving more. Silver arrows and bolts ignore 25% of an undead target's armor until the Piercing Shot perk is taken. 
   
 **Ranger**  
 **Prerequisites:** 15 Marksman, Ranged Combat Training  
 **Description:** You improved your footwork when engaging in ranged combat with light weapons. [allows running while attacking with light bows and crossbows]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Eagle Eye**  
 **Prerequisites:** 25 Marksman, Ranged Combat Training  
 **Description:** By concentrating only on your target and holding your breath, you can now aim much more precisely. [zoom in by holding right mouse button]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Marksman's Focus**  
 **Prerequisites:** 50 Marksman, Eagle Eye  
 **Description:** When fully focusing on your target, everything around you seems to slow down remarkably. [time slows down while zooming, -25% weapon weight penalties]  
-**Effect:**  
+**Effect:**  Self-explanatory. Bows and crossbows contribute 25% less to your effective mass.
   
 **Rapid Reload**  
 **Prerequisites:** 60 Marksman, Eagle Eye  
 **Description:** Your have familiarized yourself with the mechanics of your crossbow and can use this knowledge to reload it significantly faster. [+50% reload speed with crossbows]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Power Shot**  
 **Prerequisites:** 75 Marksman, Eagle Eye  
 **Description:** You have discovered the art of aiming at tendons and joints. Your shots will now have a chance to stagger enemies [chance to stagger targets]  
-**Effect:**  
+**Effect:** Bows and crossbows shots have a chance to stagger targets. Larger and heavier targets are less likely to be staggered. 
   
 **Quick Shot**  
 **Prerequisites:** 60 Marksman, Eagle Eye  
 **Description:** You have learned to draw and fire in one single movement, increasing your rate of fire with bows greatly. [+50% draw speed with bows]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Precise Aim**  
 **Prerequisites:** 20 Marksman, Ranged Combat Training  
 **Description:** Your aim is now precise enough to target weak spots in the enemy's defenses. [damage x 1.2 with bow and crossbow attacks]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Piercing Shot**  
 **Prerequisites:** 45 Marksman, Precise Aim  
 **Description:** You've learned how to hit the weakest parts of armor, making armored foes more vulnerable to ranged weapons. [+50% armor penetration from ammunition]  
-**Effect:**  
+**Effect:** Ammunition gives 50% more armor penetration. Silver arrows and bolts ignore 37.5% of an undead target's armor until the Penetrating Shot perk is taken.   
   
 **Penetrating Shot**  
 **Prerequisites:** 80 Marksman, Piercing Shot  
 **Description:** You've mastered the technique of hitting weak armor parts, making armored foes even more vulnerable to ranged weapons. [+50% armor penetration from ammunition]  
-**Effect:**  
+**Effect:** Ammunition gives 50% more armor penetration, which combines with Piercing Shot to give a total of 100% more. Silver arrows and bolts ignore 50% of an undead target's armor. 
   
 **Stunning Precision**  
 **Prerequisites:** 100 Marksman, Penetrating Shot, Power Shot  
 **Description:** Any successful staggering shot will almost always stun the target momentarily. [staggering hits will also stun the target]  
-**Effect:**  
+**Effect:** Shooting a staggered target with a bow or crossbow has an 80% chance to paralyze it for 3 seconds. Targets that are immune to paralysis or are blocking with a shield are unaffected.
   
 **Hunter 1**  
 **Prerequisites:** None  
 **Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.1, physical damage taken x 0.9, +10% passive poison and disease resist]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Hunter 2**  
 **Prerequisites:** Hunter 1  
 **Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.2, physical damage taken x 0.8, +20% passive poison and disease resist]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Hunter 3**  
 **Prerequisites:** Hunter 2  
 **Description:** You are more adapted to wildlife, and better understand it's inhabitants. [against animals, physical damage dealt x 1.3, physical damage taken x 0.7, +30% passive poison and disease resist]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Bow Strike 1**  
 **Prerequisites:** None  
 **Description:** You can use your bow or crossbow as a melee weapon in close combat. [+15 bash damage, bash causes stagger, -3 bash stamina cost]  
-**Effect:**  
+**Effect:** Self-explanatory.    
   
 **Bow Strike 2**  
 **Prerequisites:** Character Level 15, Bow Strike 1  
 **Description:** You can use your bow or crossbow as a melee weapon in close combat. [+30 bash damage, bash causes stagger, -6 bash stamina cost]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Bow Strike 3**  
 **Prerequisites:** Character Level 30, Bow Strike 2  
 **Description:** You can use your bow or crossbow as a melee weapon in close combat. [+45 bash damage, bash causes stagger, -10 bash stamina cost]  
-**Effect:**  
+**Effect:** Self-explanatory.    
 
 </details>
 
