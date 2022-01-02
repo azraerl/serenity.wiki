@@ -1316,7 +1316,7 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
 
 ![](https://i.imgur.com/dwn6zDb.jpg)
 
-Increasing your Pickpocket skill increases your chance of pickpocketing an item.
+Increasing your Pickpocket skill very slightly increases your chance of pickpocketing an item.
 
 ### Perk Descriptions
 
@@ -1326,39 +1326,43 @@ Increasing your Pickpocket skill increases your chance of pickpocketing an item.
 **Nimble Fingers 1**  
 **Prerequisites:** None  
 **Description:** You've spent some time improving your sleight of hand, which gives you substantial chances when pickpocketing.  
-**Effect:**  
+**Effect:** You can pickpocket if you don't have a racial proficiency in Pickpocket. If you are wearing no heavy armor, +30% pickpocket chance against sleeping targets and +30% pickpocket chance against targets that have not detected you. 
   
 **Nimble Fingers 2**  
 **Prerequisites:** Nimble Fingers 1  
 **Description:** People shouldn't burden themselves with purses and keys. Luckily, you now can free them from these burdens more easily.  
-**Effect:**  
+**Effect:** If you are wearing no heavy armor, +100% pickpocket chance for septims and keys against targets that have not detected you. 
   
 **Cutpurse**  
 **Prerequisites:** 25 Pickpocket, Nimble Fingers 1  
 **Description:** As you practice with your pickpocketing, you get better at avoiding discovery.  
-**Effect:**  
+**Effect:** If you are wearing no heavy armor, add your pickpocket skill level to your pickpocket chance % against targets that have not detected you. 
   
 **Deadly Gift**  
 **Prerequisites:** 25 Pickpocket, Cutpurse  
 **Description:** Your fingers have become very nimble, and they allow you to apply poisons on your victims. Why fight if a vial of deadly venom can also do the trick?  
-**Effect:**  
+**Effect:** You can reverse-pickpocket poisons onto a target to poison them if they have not detected you.. 
   
 **Nightly Thief**  
 **Prerequisites:** 50 Pickpocket, Cutpurse  
 **Description:** You have learned how to avoid waking up targets during your "nightly visits", so you can free them from their worldly burdens with ease.  
-**Effect:**  
+**Effect:** If you are wearing no heavy armor, your pickpocket chance is set to the maximum against targets that are sleeping.  
   
 **Misdirection**  
 **Prerequisites:** 75 Pickpocket, Nightly Thief  
 **Description:** Why should someone own a nice weapon or piece of jewelry when it could be yours? Now you can sometimes adjust this inequity.  
-**Effect:**  
+**Effect:** If you are wearing no heavy armor, you can pickpocket a target's equipped weapons and jewelry. 
   
 **Perfected Art**  
 **Prerequisites:** 100 Pickpocket, Misdirection  
 **Description:** After having learned everything there is to know about thievery, your legendary skill means you almost never get caught.  
-**Effect:**  
+**Effect:** Your pickpocket chance is always set to the maximum against targets that have not detected you. You can now pickpocket Slighted.  
 
 </details>
+
+### Pickpocket Chance
+
+The maximum pickpocket chance is 99%. The effect of your Pickpocket skill on your success chance is very low: at 100 Pickpocket it only adds 5%.
 
 ## Restoration
 
