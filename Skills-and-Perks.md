@@ -212,12 +212,12 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
 **Drain Strength**  
 **Prerequisites:** 75 Alteration, Hemomancer 1  
 **Description:** Your drain life spells now sap the strength from your foes, draining stamina as well.  
-**Effect:** As the description says. 
+**Effect:** As the description says. Does not apply to the spell Absorbing Beam.
   
 **Drain Willpower**  
 **Prerequisites:** 100 Alteration, Drain Strength  
 **Description:** Your drain life spells now sap the willpower from your foes, draining magicka as well.  
-**Effect:** As the description says. 
+**Effect:** As the description says. Does not apply to the spells Absorbing Beam, Absorbing Blast, and Absorbing Ray. 
   
 **Unskilled Spellcasting 1**  
 **Prerequisites:** None  
