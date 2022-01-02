@@ -378,7 +378,7 @@ Increasing your Conjuration skill reduces the cost of your Conjuration spells an
 **Novice Conjuration**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Conjuration spells.  
-**Effect:** Novice level Conjuration spells cost 55% less to cast. Learn 2 novice level Conjuration level spells of your choice. All Conjurationi spells have their magnitude and/or duration increased by (0.01 * Conjuration Skill)%.   
+**Effect:** Novice level Conjuration spells cost 55% less to cast. Learn 2 novice level Conjuration level spells of your choice. All Conjuration spells have their magnitude and/or duration increased by (0.01 * Conjuration Skill)%.   
   
 **Apprentice Conjuration**  
 **Prerequisites:** 25 Conjuration, Novice Conjuration  
@@ -1378,124 +1378,124 @@ Increasing your Restoration skill reduces the cost of your Restoration spells an
 <summary>Click to view</summary>
 
 **Aedric Realignment**  
-**Prerequisites:** None  
+**Prerequisites:** 5 or more pockets picked, 5 or more items stolen, total lifetime bounty of 3000 or more, 3 or more souls trapped, or 2 or more murders
 **Description:** You've performed rituals to the Aedra, sacrificing part of yourself as an offering. Some Aedra may show mercy - if you haven't transgressed too severely - but your misdeeds will not be forgotten...  
-**Effect:**  
-  
+**Effect:** Buy prices are 20% higher. All spells cost 15% more to cast. If you are not using Static Skill Levelling, all skills improve 15% slower. Sell prices are 20% lower. Power attacks cost 15 more stamina. May allows you to have diseases cured at shrines again. 
+
 **Novice Restoration**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Restoration spells.  
-**Effect:**  
+**Effect:** Novice level Restoration spells cost 55% less to cast. Learn 2 novice level Restoration level spells of your choice. All Restoration spells have their magnitude increased by (0.01 * Restoration Skill)%.  
   
 **Apprentice Restoration**  
 **Prerequisites:** 25 Restoration, Novice Restoration  
 **Description:** By pursuing your apprenticeship in Restoration, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
-**Effect:**  
+**Effect:** Apprentice level Restoration spells cost 55% less to cast. Learn 2 apprentice level Restoration level spells of your choice. All Restoration spells that are apprentice level or above have their magnitude increased by (0.02 * Restoration Skill)%. This bonus replaces the one from Novice Restoration for all applicable spells.
   
 **Adept Restoration**  
 **Prerequisites:** 50 Restoration, Apprentice Restoration  
 **Description:** By advancing further into the school of Restoration, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
-**Effect:**  
+**Effect:** Adept level Restoration spells cost 55% less to cast. Learn 2 adept level Restoration level spells of your choice. All Restoration spells that are adept level or above have their magnitude increased by (0.03 * Restoration Skill)%. This bonus replaces the one from Apprentice Restoration for all applicable spells. 
   
 **Expert Restoration**  
 **Prerequisites:** 75 Restoration, Adept Restoration  
 **Description:** You've unlocked almost every secret in the school of Restoration and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
-**Effect:**  
+**Effect:** Expert level Restoration spells cost 55% less to cast. Learn 2 expert level Restoration level spells of your choice. All Restoration spells that are expert level or above have their magnitude increased by (0.04 * Restoration Skill)%. This bonus replaces the one from Adept Restoration for all applicable spells.  
   
 **Master Restoration**  
 **Prerequisites:** 100 Restoration, Expert Restoration  
-**Description:** Your knowledge of Restoration has become all-encompassing.You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
-**Effect:**  
+**Description:** Your knowledge of Restoration has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
+**Effect:** Master level Restoration spells cost 55% less to cast. Learn 1 master level Restoration level spell of your choice. All Restoration spells that are master level have their magnitude increased by (0.05 * Restoration Skill)%. This bonus replaces the one from Expert Restoration for all applicable spells.  
   
 **Benefactor's Insight**  
 **Prerequisites:** 25 Restoration, Novice Restoration  
 **Description:** You learned how to empower Restoration spells. Therefore, you are now able to overcharge their effects.  
-**Effect:**  
+**Effect:** You can dual-cast all Restoration spells, general multiplying their magnitude and/or duration by 2.25x while making them cost twice as much to cast.
   
 **Focused Mind**  
 **Prerequisites:** 25 Restoration, Apprentice Restoration  
 **Description:** You've learned to focus your mind. Thus, you can keep your concentration even in stressful situations and regenerate your magicka faster.  
-**Effect:**  
+**Effect:** +50% magicka regeneration. You no longer lose magicka from running or from getting hit. 
   
 **Power of Life**  
 **Prerequisites:** 50 Restoration, Focused Mind  
 **Description:** Your studies of healing magic now grant you the power of making yourself almost invulnerable for a short duration once a day.  
-**Effect:**  
+**Effect:** Gives you a once per day power that cures poison and restores 5000 health per second for 12 seconds. 
   
 **Essence of Life**  
 **Prerequisites:** 75 Restoration, Power of Life  
 **Description:** Your understanding of healing and how magic and life are intertwined allows you to call upon your newfound power more often.  
-**Effect:**  
+**Effect:** The power from Power of Life can now be used 3 times per day. 
   
 **Improved Wards**  
 **Prerequisites:** 75 Restoration, Novice Restoration  
 **Description:** Your arcane wards now absorb magicka from incoming spells and have slightly improved efficiency.  
-**Effect:**  
+**Effect:** Wards have +25% magnitude, cost 5% less to cast, and absorb 25% of the magicka from incoming spells.
   
 **Ward Mastery 1**  
 **Prerequisites:** 25 Restoration, Novice Restoration  
 **Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.85, +5% magic resist while having ward spell on hand]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Ward Mastery 2**  
 **Prerequisites:** 25 Restoration, Ward Mastery 1  
 **Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.7, +10% magic resist while having ward spell on hand]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Ward Mastery 1. 
   
 **Ward Mastery 3**  
 **Prerequisites:** 25 Restoration, Ward Mastery 2  
 **Description:** You are more proficient with ward spells, using them more efficiently to resist magic. [ward spell cost x 0.5, +15% magic resist while having ward spell on hand]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Ward Mastery 2.  
   
 **Improved Healing**  
 **Prerequisites:** 50 Restoration, Novice Restoration  
-**Description:** You've gained more knowledge about restorative magics, allowing you to heal wounds more efficiently with your healing spells.  
-**Effect:**  
+**Description:** Your healing spells are now more effective, and, with the expection of healing aura's, also restore the affected subject's stamina if they are out of combat. 
+**Effect:** Spells that restore health have +25% magnitude and also restore stamina when out of combat. 
   
 **Respite**  
 **Prerequisites:** 75 Restoration, Improved Healing  
 **Description:** In addition to curing wounds, your healing spells now reinvigorate the body itself, restoring the affected subject's stamina.  
-**Effect:**  
+**Effect:** Healing spells restore stamina even in combat. Healing Aura spells also restore stamina, with the exception of the novice level Healing Aura. 
   
 **Divine Light 1**  
 **Prerequisites:** 25 Restoration, Novice Restoration  
 **Description:** You are able to intensify the heat of your sun spells. Thus, they now deal increased damage.  
-**Effect:**  
+**Effect:** +15% magnitude for sun spells. 
   
 **Divine Light 2**  
 **Prerequisites:** 50 Restoration, Divine Light 1  
 **Description:** Your sun spells burn with almost otherworldly heat and smite the undead with terrifying ease.  
-**Effect:**  
+**Effect:** +30% magnitude for sun spells, Replace the bonus form Divine Light 1. 
   
 **Blinding Light**  
-**Prerequisites:** 50 Restoration, Divine Light 1  
+**Prerequisites:** 75 Restoration, Divine Light 1  
 **Description:** Your higher level sun spells are so bright that all but the most powerful foes are stunned, living and dead.  
-**Effect:**  
+**Effect:** Apprentice level and above sun spells also stagger the target. Some powerful enemies that are also immune to Unrelenting Force are unaffected.  
   
 **Mysticism**  
 **Prerequisites:** 100 Restoration, Blinding Light  
 **Description:** You've learned the art of weaving mystical energies into your spells, making all of them more effective against the undead and Daedra.  
-**Effect:**  
+**Effect:** All spells have +10% magnitude and +25% duration against undead or daedric targets as long as you are not undead. 
   
 **Venomancer 1**  
 **Prerequisites:** 25 Restoration, Novice Restoration  
 **Description:** You are able to intensify the potency of your poison spells. Thus, they now deal increased damage.  
-**Effect:**  
+**Effect:** +15% magnitude for poison spells. 
   
 **Venomancer 2**  
 **Prerequisites:** 50 Restoration, Venomancer 1  
 **Description:** You are able to greatly intensify the potency of your poison spells. Thus, they now deal far more damage.  
-**Effect:**  
+**Effect:** +30% magnitude for poison spells, Replace the bonus form Venomancer 1.  
   
 **Sap Strength**  
 **Prerequisites:** 75 Restoration, Venomancer 1  
 **Description:** Your poison spells now sap the strength from your foes, damaging stamina as well.  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Poison Master**  
 **Prerequisites:** 100 Restoration, Sap Strength  
 **Description:** Your fascination for poison now grants you a natural resistance to it, while also increasing all your poison spells power even further.  
-**Effect:**  
+**Effect:** Poison spells have +5% magnitude and cost 10% less to cast. You gain +25% poison resistance. 
 
 </details>
 
