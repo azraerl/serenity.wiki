@@ -152,3 +152,14 @@ Yes, this is LOTD Curator's Companion expansion. See visual tip below -
 > Daedric Greatsword
 >
 > Bound Greatsword
+
+### How do I use hotkey groups in Sky UI Favourites?
+1. Item has to be in favourites
+2. Hover over item you want. Press F
+3. Click which group you want it in. It's at the bottom 1 - 10
+4. Press E to place item in group.
+5. Repeat 1 - 4 for rest of items.
+
+You now can select group with F1-F4 (or even F5-F7*), to equip all items in group at once.
+
+\* F5+ has to be set up in the SkyUI MCM separately.
