@@ -1690,97 +1690,97 @@ Increasing your Speech skill improves your ability to barter and persuade others
 **Haggling**  
 **Prerequisites:** None  
 **Description:** You've learned how to deal with Skyrim's greedy merchants and how to haggle for better prices.  
-**Effect:**  
+**Effect:** Buying and selling prices improve even more with your Speech skill. 
   
 **Merchant**  
 **Prerequisites:** 50 Speech, Haggling  
 **Description:** Your trading skills are good enough to sell almost anything to any merchant willing to trade with you, and you can invest some of your gold with a shopkeeper to increase his available gold permanently.  
-**Effect:**  
+**Effect:** You can sell any type of item to any merchant. You can invest gold with a merchant to permanently increase their gold supply. Sell prices are 15% higher. 
   
 **Fencing**  
 **Prerequisites:** 100 Speech, Merchant  
 **Description:** You've become so persuasive that you could make almost anyone believe that your goods are of a legal origin.  
-**Effect:**  
+**Effect:** You can sell stolen goods to any merchant.  
   
 **Silver Tongue**  
 **Prerequisites:** 25 Speech, Haggling  
 **Description:** You've spent quite some time improving your rhetorical skills and are now able to greatly influence any conversation and to fascinate the opposite gender. You also get better offers at respective vendors.  
-**Effect:**  
+**Effect:** Persuasion checks are easier, just like the [Persuasion perk in vanilla Skyrim.](https://en.uesp.net/wiki/Skyrim:Speech#Persuasion_Options) Intimidation attempts are much more likely to succeed. 10% better selling and buying prices from merchants of the opposite sex. 
   
 **Leadership**  
 **Prerequisites:** 75 Speech, Silver Tongue  
 **Description:** Your rhetorical skill makes you the perfect leader. By inspiring all those who fight by your side, you encourage your followers to always push their abilities to their very limits.  
-**Effect:**  
+**Effect:** Followers gain the following bonuses: +50 carry weight, +75% fortify block, +20% damage with all weapons, all spells cost 15% less, +100 magicka and stamina, +50% magicka and stamina regeneration.   
   
-**Masquerade**  
+**Masquerade 1**  
 **Prerequisites:** 50 Speech, Silver Tongue  
 **Description:** You've become proficient at acting, and with the right equipment you can now disguise yourself, although sometimes people can still tell that you are not truly one of them.  
-**Effect:**  
+**Effect:** By wearing the appropriate body armor, you can disguise yourself as an Imperial soldier, Stormcloak soldier, necromancer, or warlock. Altmer can also disguise as a Thalmor and Bretons can also disguise as a Forsworn. Diguising yourself makes you a member of that faction temporarily, so NPCs in that faction will not attack you. While around actual members of that faction, you must pass regular checks to avoid having your disguise blown. The chance depends on your Speech skill, your light level, and how close the NPC is to you. Sprinting or sneaking increases the chance that your disguise will be blown. Attacking a member of that faction will also blow your disguise.  
   
-**Masquerade**  
-**Prerequisites:** 100 Speech, Masquerade  
+**Masquerade 2**  
+**Prerequisites:** 100 Speech, Masquerade 1  
 **Description:** There is no role you cannot play, and your acting is so believable that there is almost no way for others to see through your disguises.  
-**Effect:**  
+**Effect:** You no longer need to pass regular checks to avoid having your disguise blown. 
   
 **Lore of the Thu'um**  
-**Prerequisites:** None  
+**Prerequisites:** Completion of the quest "The Way of the Voice"  
 **Description:** You've been studying the lore and ancient script of dragons and the Thu'um. Thus, you can shout more often.  
-**Effect:**  
+**Effect:** -10% shout cooldown. 
   
 **Destructive Urge**  
-**Prerequisites:** Lore of the Thu'um  
+**Prerequisites:** Lore of the Thu'um , Completion of the quest "Alduin's Wall" 
 **Description:** The horrors that the Thu'um can inflict are etched into your mind just as you have seen them etched into stone. Your Thu'um will wreak even greater havoc among your unfortunate foes.  
-**Effect:**  
+**Effect:** +15% shout magnitude.  
   
 **Indomitable Force**  
-**Prerequisites:** Lore of the Thu'um  
+**Prerequisites:** Lore of the Thu'um, Completion of the quest "The Horn of Jurgen Windcaller" 
 **Description:** You know what it means to be called Ysmir, Dragon of the North. As you have withstood the test of Thu'um, so you will withstand the Thu'um of others.  
-**Effect:**  
+**Effect:** Incoming hostile shouts have only 50% magnitude.  
   
 **Spiritual Equilibrium**  
-**Prerequisites:** Lore of the Thu'um  
+**Prerequisites:** Lore of the Thu'um, Completion of the quest "The Throat of the World" 
 **Description:** You have been guided in meditating on the Thu'um. Now your shouts linger, lasting longer than they did before.  
-**Effect:**  
+**Effect:** +15% shout duration.  
   
 **The Way of the Voice**  
-**Prerequisites:** Lore of the Thu'um  
+**Prerequisites:** Lore of the Thu'um, Completion of the quest "The Throat of the World"  
 **Description:** You've meditated thoroughly, and acquired vast insights into the Way of the Voice. Thus, you can call upon the power of your Thu'um rapidly once each day.  
-**Effect:**  
+**Effect:** Give you a once per day power that reduces shout cooldowns to 0 for 5 seconds.  
   
 **Tongue's Insight**  
-**Prerequisites:** Lore of the Thu'um  
+**Prerequisites:** Lore of the Thu'um, Completion of the quest "The Way of the Voice"  
 **Description:** You've spent time meditating on the Way of the Voice, unearthing more knowledge and gaining valuable insights. Thus, you can harness the might of yet another word of power.  
-**Effect:**  
+**Effect:** +1 dragon soul. Can be taken multiple times. 
   
 **Commander 1**  
 **Prerequisites:** None  
 **Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +10% fortify skill, +3 unarmed damage, +50 magicka & stamina, +25% magicka & stamina regeneration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Commander 2**  
 **Prerequisites:** Character Level 15, Commander 1  
 **Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +20 % fortify skill, +6 unarmed damage, +100 magicka & stamina, +50% magicka & stamina regeneration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Commander 1.  
   
 **Commander 3**  
 **Prerequisites:** Character Level 30, Commander 2  
 **Description:** Your knowledge in combat tactics allow you to effectively lead your allies in combat. [nearby allies get +30 % fortify skill, +10 unarmed damage, +150 magicka & stamina, +75% magicka & stamina regeneration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Commander 2.    
   
 **Shout Focus 1**  
 **Prerequisites:** None  
 **Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.05, -10% shout cooldown]  
-**Effect:**  
+**Effect:** Self-explanatory.    
   
 **Shout Focus 2**  
 **Prerequisites:** Character Level 15, Shout Focus 1  
 **Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.1, -20% shout cooldown]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Shout Focus 1. 
   
 **Shout Focus 3**  
 **Prerequisites:** Character Level 30, Shout Focus 2  
 **Description:** You meditate on the Thu'um for deeper understanding of the Words of Power, making them more powerful. [shout magnitude and duration x 1.15, -30% shout cooldown]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Shout Focus 2. 
 
 </details>
 
