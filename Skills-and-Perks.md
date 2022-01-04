@@ -1512,86 +1512,156 @@ Increasing your Smithing skill improves your ability to temper your weapons and 
 <details>
 <summary>Click to view</summary>
 
+**NOTE:** The majority of the perks in the Smithing tree require you to have a particular book in your inventory in order to take them. A list of where you can find these books is included in this section. You can also disable this requirement in the MCM for Requiem.
+
 **Craftsmanship**  
-**Prerequisites:** None  
+**Prerequisites:** The book "The Craftsman's Manual"  
 **Description:** You've acquired the basics of craftsmanship and know how to properly use all kinds of tools. Thus, you are able to craft and improve a wide variety of common goods.  
-**Effect:**  
+**Effect:** You can craft items made with wood, leather, iron, steel, and silver. Items of the following types can be tempered 50% more: steel, draugr, falmer, iron, silver, wood, and Imperial, along with other unique items made of similar materials.   
   
 **Advanced Blacksmithing**  
 **Prerequisites:** 50 Smithing, Craftsmanship  
 **Description:** You've gained quite some finesse, allowing you to craft plate armor and fine jewelry. You have also found a way to melt and crush certain gems into alchemically usable dust.  
-**Effect:**  
+**Effect:** You can craft steel plate armor, jewelry, and many other items that don't fall into any particular category. You can smelt gems into dust that can be used to make potions. Items of the following types can be tempered 50% more: steel plate, nordic, and other items mae of similar materials.  
   
 **Arcane Craftsmanship**  
-**Prerequisites:** 50 Smithing, Advanced Blacksmithing  
+**Prerequisites:** 50 Smithing, Advanced Blacksmithing, The book "Arcane Craftsmanship"   
 **Description:** After reading a tome about the ancient secrets of explosive dwemer bolts, you've learned the necessary techniques to craft bolts and arrows that will explode with elemental fury upon impact.  
-**Effect:**  
+**Effect:** You can craft elemental exploding bolts and arrows.  
   
 **Legendary Blacksmithing**  
 **Prerequisites:** 100 Smithing, Advanced Blacksmithing  
 **Description:** You make steel sing songs on the anvil. Your hammer is no longer a mere tool, but a loom that weaves the fabric of myths. You can even improve the divine artifacts of Aedra and Daedra.  
-**Effect:**  
+**Effect:** All items can be tempered 50% more. Allows you to temper most artifacts, particularly those associated with the divines or the Daedric Princes. Some items that don't receive a tempering bonus from other perks can be tempered 50% more.  
   
 **Morrowind Smithing 1**  
-**Prerequisites:** 25 Smithing, Craftsmanship  
+**Prerequisites:** 25 Smithing, Craftsmanship, The book "Blacksmithing of Morrowind"  
 **Description:** As a rule, Dunmer are masters of the processing of bone of the fauna of Morrowind, but you have mastered their knowledge with the help of this compendium written by the famous blacksmith of Morrowind.  
-**Effect:**  
+**Effect:** You can craft bonemold armor and temper it 60% more.  
   
 **Morrowind Smithing 2**  
-**Prerequisites:** 50 Smithing, Morrowind Smithing 1  
+**Prerequisites:** 50 Smithing, Morrowind Smithing 1, The book "Blacksmithing of Morrowind"    
 **Description:** You have honed your bone processins skills and are now able to work with such complex material as chitin. Having read the compendium to the holes, you have become a amster of this technology.  
-**Effect:**  
+**Effect:** You can craft chitin armor, and temper it and Morag Tong armor 70% more. 
   
 **Advanced Light Armors**  
-**Prerequisites:** 25 Smithing, Craftsmanship  
+**Prerequisites:** 25 Smithing, Craftsmanship, The book "An Introduction to Scale Armors"  
 **Description:** You've been able to learn more advanced techniques, allowing you to craft and efficiently improve scale armor.  
-**Effect:**  
+**Effect:** You can craft scale armors. Scale armors and some other types of armor can be tempered 60% more. 
   
 **Elven Smithing**  
-**Prerequisites:** 50 Smithing, Advanced Light Armors  
+**Prerequisites:** 50 Smithing, Advanced Light Armors, The book "About Elven Craftsmanship"  
 **Description:** You've gained enough finesse to create and improve Elven armor and weapons by studying the Elven craftmanship carefully.  
-**Effect:**  
+**Effect:** You can craft elven items and temper them 70% more. 
   
 **Glass Smithing**  
-**Prerequisites:** 75 Smithing, Elven Smithing  
+**Prerequisites:** 75 Smithing, Elven Smithing or Morrowind Smithing 2, The book "An Introduction to Malachite"  
 **Description:** Crafting and improving Glass equipment is not for the unskilled, but having studied intensely, you aren't one of them any more.  
-**Effect:**  
+**Effect:** You can craft glass items and other similar gear made from malachite, and t 
   
 **Dwarven Smithing**  
-**Prerequisites:** 25 Smithing, Craftsmanship  
+**Prerequisites:** 25 Smithing, Craftsmanship, The book "The Art of Dwarven Blacksmithing"  
 **Description:** You've studied some long-lost schematics of dwarven equipment and acquired the secret knowledge of how to create and improve them efficiently.  
-**Effect:**  
+**Effect:** You can craft dwarven items and other similar gear made from dwarven metals, and temper them 60% more.  
   
 **Orcish & Nordic Smithing 1**  
-**Prerequisites:** 50 Smithing, Dwarven Smithing  
+**Prerequisites:** 50 Smithing, Dwarven Smithing, The book "The Almanac of Orcish Blacksmithing"  
 **Description:** Orcish equipment is hard to craft, but you've got what it takes. Especially the schematics! You can craft and improve it easily and most efficiently.  
-**Effect:**  
+**Effect:** You can craft orcish items and other gear made with orichalcum, and temper them 70% more. 
   
 **Orcish & Nordic Smithing 2**  
-**Prerequisites:** 55 Smithing, Orcish & Nordic Smithing 1  
+**Prerequisites:** 55 Smithing, Orcish & Nordic Smithing 1, The book "Art of the Nordic Blacksmiths"  
 **Description:** The key mixture found in Nordic equipment is the blend of Quicksilver and Ebony ore. The combination creates some of the hardest alloys on Nirn. In addition to working with Oricsh you can now work with Nordic materials.  
-**Effect:**  
+**Effect:** You can craft nordic items and temper them 80% more.  
   
 **Ebony & Stahlrim Smithing 1**  
-**Prerequisites:** 75 Smithing, Orcish & Nordic Smithing 2  
+**Prerequisites:** 75 Smithing, Orcish & Nordic Smithing 2, The book "Harder than Steel - How to worth with Ebony"  
 **Description:** Ebony weapons and armor - some even fail at heating the metal. But not you. Now that you've studied the related schematics, you can craft and improve ebony equipment with ease.  
-**Effect:**  
+**Effect:** You can craft ebony items and temper them 90% more.  
   
 **Ebony & Stahlrim Smithing 2**  
-**Prerequisites:** 85 Smithing, Ebony & Stahlrim Smithing 1  
+**Prerequisites:** 85 Smithing, Ebony & Stahlrim Smithing 1, Completion of the quest "A New Source of Stahlrim"  
 **Description:** Around the world, only a few know the secret of properly processing enchanted ice, but you were lucky, for the help you provided to Skaals, they agreed to share their secrets. You can now work with Stalhrim in addition to working with Ebony.  
-**Effect:**  
+**Effect:** You can craft stahlrim items and temper them 100% more. 
   
 **Daedric Smithing**  
-**Prerequisites:** 100 Smithing, Ebony & Stahlrim Smithing 2  
+**Prerequisites:** 100 Smithing, Ebony & Stahlrim Smithing 1, The book "Daedric Craftsmanship"  
 **Description:** The creation of daedric weapons and armor is a secret few mortals know - still, somehow you managed to acquire this knowledge...  
-**Effect:**  
+**Effect:** You can craft daedric items and temper them 100% more. Crafting and tempering daedric items can generally only be done between 11 PM and midnight. 
   
 **Draconic Blacksmithing**  
-**Prerequisites:** 100 Smithing, Glass Smithing or Ebony & Stahlrim Smithing 1  
+**Prerequisites:** 100 Smithing, Glass Smithing or Ebony & Stahlrim Smithing 1, the Book "The Compendium of Draconic Armor"  
 **Description:** The scales and bones of dragons are probably the hardest material to work with, but you've mastered even this art since you studied that old compendium.  
-**Effect:**  
+**Effect:** You can craft items from dragon scales and bones, and temper them 100% more. 
 
+</details>
+
+### Tempering and Weapon Types
+
+To compensate for the fact that tempering a weapon adds a flat bonus to its damage, Requiem reduces your ability to temper smaller weapons. Two-handed weapons, bows, and crossbows can be tempered fully. One-handed weapons other than daggers and cestus receive 50% less damage from tempering. Daggers receive 75% less damage from tempering. Cestus receive 87.5% less damage from tempering.
+
+### Smithing Book Locations
+
+Click the name of each book to see where it can be found. 
+
+<details>
+<summary>An Introduction to Scale Armors</summary>
+Embershard Mine, Halted Stream Camp, or bought from Warmaiden's or the blacksmith in Understone Keep
+</details>
+
+<details>
+<summary>Daedric Craftsmanship</summary>
+Inside the Shrine of Mehrunes Dagon
+</details>
+
+<details>
+<summary>The Compendium of Draconic Armor</summary>
+Skyhaven Temple or Skuldafn North Tower
+</details>
+
+<details>
+<summary>The Art of Dwarven Blacksmithing</summary>
+Avanchnzel Boilery, Mzulft Aedrome, Bthardamz Upper District, Nchuand-Zel Quarters, Sinderion's Field Laborator, Alftand Animonculory, Tower of Mzark, bought or stolen from Calcelmo, or bought from Urag. May also be found as random loot. 
+</details>
+
+<details>
+<summary>Harder than Steel - How to work with Ebony</summary>
+Alftand Animonculory or bought or stolen from Narzulbur
+</details>
+
+<details>
+<summary>About Elven Craftsmanship</summary>
+The Arcanaeum, the Thalmor Embassy, or bought from Urag or Calcelmo. May also be found as random loot.
+</details>
+
+<details>
+<summary>Arcane Craftsmanship</summary>
+The Chill, reward for the quest Stoking the Flames, Katria's corpse in Arkngthamz, bought from Calcelmo
+</details>
+
+<details>
+<summary>An Introduction to Malachite</summary>
+Alftand Animonculory, The Pride of the Tel Vos, stolen from Steamscorch Mine, bought from the Kynesgrove Inn. May rarely be found as random loot.
+</details>
+
+<details>
+<summary>The Almanac of Orcish Blacksmithing</summary>
+Cracked Tusk Keep exterior, bought from the Understone Keep blacsksmith or from the blacksmiths at orc strongholds. May rarely be found as random loot.
+</details>
+
+<details>
+<summary>The Craftsman's Manual</summary>
+Helgen Keep, or bought from most blacksmiths. May also be found as random loot.
+</details>
+
+<details>
+<summary>Blacksmithing of Morrowind</summary>
+Bought from Glover Mallory.
+</details>
+
+<details>
+<summary>Art of the Nordic Blacksmiths</summary>
+Bought from Eorlund Graymane or Baldor Iron-Shaper
 </details>
 
 ## Sneak
