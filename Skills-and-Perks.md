@@ -1870,101 +1870,101 @@ Increasing your Two-handed skill reduces the stamina cost of attacking with two-
 **Great Weapon Mastery 1**  
 **Prerequisites:** None  
 **Description:** Your improved fighting techniques increase your damage dealt with two-handed weapons. [damage x 1.2, -50% weapon weight penalties]  
-**Effect:**  
+**Effect:** Two-handed weapons do 20% more damage and contribute 50% less to your effective mass. 
   
 **Great Weapon Mastery 2**  
 **Prerequisites:** Great Weapon Mastery 1  
 **Description:** Your improved fighting techniques increase your damage dealt with two-handed weapons even more. [damage x 1.4, -50% weapon weight penalties]  
-**Effect:**  
+**Effect:** Two-handed weapons do 40% more damage and contribute 50% less to your effective mass. Replaces bonus from Great Weapon Mastery 1. 
   
 **Barbaric Might**  
 **Prerequisites:** 20 Two-handed, Great Weapon Mastery 1  
 **Description:** Your power attacks become mighty blows that will penetrate armor and are less tiring. [-50% power attack stamina cost, +5 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Battle Axe Focus 1**  
 **Prerequisites:** 25 Two-handed, Barbaric Might  
 **Description:** You've become familiar with battle axes, thereby increasing their damage and armor penetration. [damage x 1.1, +10 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Battle Axe Focus 2**  
 **Prerequisites:** 50 Two-handed, Battle Axe Focus 1  
 **Description:** You've become an advanced battle axe fighter, further increasing their damage and armor penetration. [damage x 1.2, +20 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Battle Axe Focus 1. 
   
 **Battle Axe Focus 3**  
 **Prerequisites:** 75 Two-handed, Battle Axe Focus 2  
 **Description:** You've become a master of battle axe combat, allowing you to perform devastating attacks with them. [damage x 1.3, +30 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Battle Axe Focus 2.  
   
 **Battlestaff Focus 1**  
 **Prerequisites:** 25 Two-handed, Barbaric Might  
 **Description:** You've learned the basics of battlestaff combat, allowing you to increase your attack rate with them slightly. [+8% attack speed with battlestaves, +7 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory.   
   
 **Battlestaff Focus 2**  
 **Prerequisites:** 50 Two-handed, Battlestaff Focus 1  
 **Description:** You've acquired the advanced techniques of battlestaff combat, further increasing your attack rate with them. [+16% attack speed with battlestaves, +14 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Battlestaff Focus 1.  
   
 **Battlestaff Focus 3**  
 **Prerequisites:** 75 Two-handed, Battlestaff Focus 2  
 **Description:** You're a master of battlestaff combat, making your swings even faster. [+24% attack speed with battlestaves, +21 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Battlestaff Focus 2.  
   
 **Greatsword Focus 1**  
 **Prerequisites:** 25 Two-handed, Barbaric Might  
 **Description:** You've learned the basics of greatsword combat, allowing you to increase your attack rate with them slightly. [+8% attack speed with greatswords, +7 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Greatsword Focus 2**  
 **Prerequisites:** 50 Two-handed, Greatsword Focus 1  
 **Description:** You've acquired the advanced techniques of greatsword combat, further increasing your attack rate with them. [+16% attack speed with greatswords, +14 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Greatsword Focus 1.  
   
 **Greatsword Focus 3**  
 **Prerequisites:** 75 Two-handed, Greatsword Focus 2  
 **Description:** You're a master of greatsword combat, making your swings even faster. [+24% attack speed with greatswords, +21 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Greatsword Focus 2.  
   
 **Warhammer Focus 1**  
 **Prerequisites:** 25 Two-handed, Barbaric Might  
 **Description:** You've become familiar with warhammers, enabling you to partly use their ability to penetrate your foes' armor. [power attack damage x 1.05, +15 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. 
   
 **Warhammer Focus 2**  
 **Prerequisites:** 50 Two-handed, Warhammer Focus 1  
 **Description:** You've become an advanced warhammer fighter, further increasing your ability to penetrate armor with them. [power attack damage x 1.1, +30 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Warhammer Focus 1.   
   
 **Warhammer Focus 3**  
 **Prerequisites:** 75 Two-handed, Warhammer Focus 2  
 **Description:** You've become a masterly warhammer fighter, rendering armor almost useless. [power attack damage x 1.15, +45 armor penetration]  
-**Effect:**  
+**Effect:** Self-explanatory. Replaces bonus from Warhammer Focus 2. 
   
 **Devastating Charge**  
 **Prerequisites:** 50 Two-handed, Barbaric Might  
 **Description:** You've learned to perform a leaping power attack while sprinting, reducing your enemies to smithereens. [unlocks sprinting power attack, -25% weapon weight penalties]  
-**Effect:**  
+**Effect:** Allows you to do a sprinting power attack which two-handed weapons, which adds a small amount of armor ignoring critical damage. Two-handed weapons contribute 25% less to your effective mass.  
   
 **Devastating Strike**  
 **Prerequisites:** 50 Two-handed, Barbaric Might  
 **Description:** Your two-handed combat style has improved so much that all power attacks have become devastating. [power attack damage x 1.25]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Cleave**  
 **Prerequisites:** 75 Two-handed, Devastating Charge, Devastating Strike  
 **Description:** Your power attacks are truly devastating and you can cut down multiple foes with a single sweeping blow. [sideways power attack can hit multiple targets]  
-**Effect:**  
+**Effect:** Self-explanatory.  
   
 **Devastating Cleave**  
 **Prerequisites:** 100 Two-handed, Cleave  
 **Description:** Putting your whole weight behind your swing, your sidewards power attacks are now powerful enough to knock down foes. [sideways power attacks can knock down]  
-**Effect:**  
+**Effect:** Self-explanatory. The knockdown chance depends on the mass of yourself and the target.   
   
 **Mighty Strike**  
 **Prerequisites:** 100 Two-handed, Devastating Cleave  
 **Description:** You can kill almost any foe with a single strike of your two-hander, as your blows even fell giants with ease. [damage x 1.25]  
-**Effect:**  
+**Effect:** Self-explanatory. 
 
 </details>
