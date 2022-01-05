@@ -95,7 +95,7 @@ Yes, please refer to the list below:
 So there's a few different methods and they span across various character builds. Simply not having a method of opening locks is also completely viable. Aside from the occasional Companions radiant quest that sees an object in a locked metal chest, very little, if any essential content has a hard requirement of opening a lock - and as a rule such locks have a key hidden somewhere.
 
 ### What is the formula for bashing open locked chests?
-Only wooden chests can be bashed open. The formula is `2 * Current Health + Current Stamina >= Difficulty Threshold`. Difficulty thresholds are 350, 450, and 550 for Novice, Apprentice, and Adept locks respectively. Pro Tip: Alcohol is a very easy way to increase your current health above the threshold. 
+Only wooden chests and doors can be bashed open. The formula is `2 * Current Health + Current Stamina >= Difficulty Threshold`. Difficulty thresholds are 350, 450, and 550 for Novice, Apprentice, and Adept locks respectively. Pro Tip: Alcohol is a very easy way to increase your current health above the threshold. 
 
 ### What happens if I edit the vanilla difficulty settings in Skyrim?
 Nothing. Edit the damage taken and done values in the Requiem tab from the MCM menu to adjust difficulty. 
