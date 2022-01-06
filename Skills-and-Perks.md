@@ -971,7 +971,8 @@ Increasing your Illusion skill reduces the cost of your Illusion spells and impr
 Illusion has a few significant diffences from the other 4 schools of magic.
 
 * The Novice, Apprentice, Adept, Expert, and Master Illusion perks have lower skill requirements.
-* There is no single perk that allows you to dual-cast all Illusion spells. Intead, each spell is associated with a perk and you must take that perk to dual-cast it.
+* There is no single perk that allows you to dual-cast all Illusion spells. Instead, each spell is associated with a perk and you must take that perk to dual-cast it.
+* Dual-casting an Illusion spell often unlocks new effects rather than improving the magnitude or duration of the spell.
 * For spells that affect a target, there is a unique Illusion resistance mechanic that determines how long the traget is affected, or if they are affected at all.
 
 ### Illusion Resistance
