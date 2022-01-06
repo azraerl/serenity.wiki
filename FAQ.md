@@ -1,4 +1,6 @@
-The following FAQ page is an accumulation of questions and answers from various users in the #serenity-chat put together by **Kazu#1726** and is intended to be used for the Serenity II, modlist that is publicly available from the automated modlist installer Wabbajack. The most prominent mod included in this list is **Requiem - The Roleplaying Overhaul**, along with a substantial amount of changes and additions from **Experience**, **Static Skill Leveling**, **LOTD**, **3DNPC**, **Wyrmstooth**, **Requiem - Enhanced Grimoire** and **Special Feats**, and many more mods that seek to touch almost every aspect of Skyrim in order to provide a beautiful, immersive, and jam-packed adventure to the player.
+_The following FAQ page is an accumulation of questions and answers from various users in the #serenity-chat put together originally by **Kazu#1726** and being improved/expanded by community._
+
+_It is intended to be used for the Serenity II, modlist that is publicly available from the automated modlist installer Wabbajack. The most prominent mod included in this list is **Requiem - The Roleplaying Overhaul**, along with a substantial amount of changes and additions from **Experience**, **Static Skill Leveling**, **LOTD**, **3DNPC**, **Wyrmstooth**, **Requiem - Enhanced Grimoire** and **Special Feats**, and many more mods that seek to touch almost every aspect of Skyrim in order to provide a beautiful, immersive, and jam-packed adventure to the player._
 
 [IF YOU HAVE INSTALLATION RELATED QUESTIONS MAKE SURE TO LOOK AT THE SERENITY README FIRST](https://github.com/azraerl/serenity/blob/master/README.md)
 
@@ -163,3 +165,22 @@ Yes, this is LOTD Curator's Companion expansion. See visual tip below -
 You now can select group with F1-F4 (or even F5-F7*), to equip all items in group at once.
 
 \* F5+ has to be set up in the SkyUI MCM separately.
+
+### Which enemies are immune to sneak attacks?
+> Storm/Flame/Frost Atronach
+>
+> Death Hounds
+>
+> Almost everything found in Soul Cairn
+> 
+> Dragon Priests
+> 
+> Dwarven Centurions/Spiders/Spheres
+>
+> Ice Wraiths
+>
+> Almost all variants of Skeletons
+>
+> Almost all variants of Spriggans
+>
+> Wisps
