@@ -882,7 +882,7 @@ Increasing your Heavy Armor skill has no inherent effect.
 
 ![](https://i.imgur.com/Q4qXJtM.jpg)
 
-Increasing your Illusion skill reduces the cost of your Illusion spells and improves their effectiveness depending your perks. It also makes enemies less likely to resist your Illusion spells.
+Increasing your Illusion skill reduces the cost of your Illusion spells and improves their effectiveness depending your perks. It also makes your Illusion spells more difficult to resist.
 
 ### Perk Descriptions
 
@@ -892,77 +892,118 @@ Increasing your Illusion skill reduces the cost of your Illusion spells and impr
 **Novice Illusion**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment the strength and duration of all Illusion spells.  
-**Effect:**  
+**Effect:** Novice level Illusion spells cost 55% less to cast. Learn 2 novice level Illusion level spells of your choice. All Illusion spells have their magnitude and/or duration increased by (0.01 * Illusion Skill)%. Novice level and higher Illusion spells are more likely to affect their targets. 
   
 **Apprentice Illusion**  
 **Prerequisites:** 20 Illusion, Novice Illusion  
 **Description:** By pursuing your apprenticeship in Illusion, you've gained knowledge of Apprentice level spells which you now augment while casting them with less effort.  
-**Effect:**  
+**Effect:** Apprentice level Illusion spells cost 55% less to cast. Learn 2 apprentice level Illusion level spells of your choice. All Illusion spells that are apprentice level or above have their magnitude and/or duration increased by (0.02 * Illusion Skill)%. This bonus replaces the one from Novice Illusion for all applicable spells. Apprentice level and higher Illusion spells are more likely to affect their targets.  
   
 **Adept Illusion**  
 **Prerequisites:** 40 Illusion, Apprentice Illusion  
 **Description:** By advancing further into the school of Illusion, you've gained some Adept level spells and learned how to augment and cast spells of this rank more easily.  
-**Effect:**  
+**Effect:** Adept level Illusion spells cost 55% less to cast. Learn 2 adept level Illusion level spells of your choice. All Illusion spells that are adept level or above have their magnitude and/or duration increased by (0.03 * Illusion Skill)%. This bonus replaces the one from Apprentice Illusion for all applicable spells. Adept level and higher Illusion spells are more likely to affect their targets.  
   
 **Expert Illusion**  
 **Prerequisites:** 60 Illusion, Adept Illusion  
 **Description:** You've unlocked almost every secret in the school of Illusion and you've acquired some Expert level spells. You can now cast spells of this level easier and augment them to an almost otherworldly extent.  
-**Effect:**  
+**Effect:** Expert level Illusion spells cost 55% less to cast. Learn 2 expert level Illusion level spells of your choice. All Illusion spells that are expert level or above have their magnitude and/or duration increased by (0.04 * Illusion Skill)%. This bonus replaces the one from Adept Illusion for all applicable spells. Expert level and higher Illusion spells are more likely to affect their targets. 
   
 **Master Illusion**  
 **Prerequisites:** 80 Illusion, Expert Illusion  
 **Description:** Your knowledge of Illusion has become all-encompassing. You taught yourself a Master level spell and you can cast the most complex spells from this school with less effort while augmenting them beyond mortal limits.  
-**Effect:**  
+**Effect:** Master level Illusion spells cost 55% less to cast. Learn 1 master level Illusion level spell of your choice. All Illusion spells that are master level have their magnitude and/or duration increased by (0.05 * Illusion Skill)%. This bonus replaces the one from Expert Illusion for all applicable spells. Master level and higher Illusion spells are more likely to affect their targets. 
   
 **Acoustic Manipulation**  
 **Prerequisites:** 25 Illusion, Novice Illusion  
 **Description:** After studying spells like Muffle, Arcane Resonance or Rune of Dampening, you are now familiar with manipulating sounds. Thus, you can empower these spells and their strength and duration are increased.  
-**Effect:**  
+**Effect:** You can empower the spells Muffle, Arcane Resonance, and Rune of Dampening. These spells also have +30% duration and magnitude. 
   
 **Visual Manipulation**  
 **Prerequisites:** 35 Illusion, Novice Illusion  
 **Description:** You've experimented with spells like Dark Vision, Invisibility and Blur to manipulate your surroundings. After a lot of training you can now empower such spells, and their strength and duration are increased.  
-**Effect:**  
+**Effect:** You can empower the spells Dark Vision, Invisibility, and Blur. Invisibility has +30% magnitude. Invisibility and Blur have +30% duration. Darkvision lasts 3 times longer. 
   
 **Environmental Manipulation**  
 **Prerequisites:** 65 Illusion, Acoustic Manipulation, Visual Manipulation  
 **Description:** After long training with spells like Shadow Stride, Veil of Silence, Fade Other, Invisibility Sphere and Muffling Sphere, you gained a deep insight into the connections between light and sound. You can now empower these spells and their strength and duration are increased.  
-**Effect:**  
+**Effect:** You can empower the spells Shadow Stride, Invisibility Sphere, Muffling Sphere, and Veil of Silence. These spells, along with Fade Other, have +30% magnitude and duration. 
   
 **Shadow Shaping**  
 **Prerequisites:** 70 Illusion, Expert Illusion  
 **Description:** By studying spells like Shadow Shield, Shadow Wolf and Shadow Simulacrum, you gained even deeper insights into the weave of shadows. Thus, you can empower these spells, and their strength and duration are increased.  
-**Effect:**  
+**Effect:** You can empower the spells Shadow Shield, Shadow Wolf, and Shadow Simulacrum. These spells also have +30% magnitude and duration.  
   
 **Phantasmagoria**  
 **Prerequisites:** 90 Illusion, Shadow Shaping, Environmental Manipulation, Master Illusion  
 **Description:** You've mastered the most powerful forms of Shadow Magic. Therefore, spells like Veil of Shadows, Shadow Sanctuary and Mistress of the Dark can now be empowered and their strength and duration are increased.  
-**Effect:**  
+**Effect:** You can empower the spells Shadow Sanctuary, Mistress of the Dark, and Veil of Shadows. These spells also have +30% magnitude and duration.  
   
 **Delusive Phantasms**  
 **Prerequisites:** 15 Illusion, Novice Illusion  
 **Description:** You have studied the most common spell formulae that affect basic emotions like fear, calmness and courage. Thus, you can empower related spells and increase their overall effectiveness.  
-**Effect:**  
+**Effect:** You can empower the spells Frightening Orb, Frightening Sphere, Calming Orb, Lionheart, Frightening Touch, Calming Touch, Calming Sphere, Lionheart Standard, Frightening Rune, Calming Rune, Calming Aura, Charm, Alluring Aura, and Allure. The spells in this list that affect a target are more difficult to resist. Charming Aura, Charm, Alluring Aura, and Allure have +30% duration. All other spells on the list have +30% magnitude.  
   
 **Otherworldly Phantasms**  
 **Prerequisites:** 45 Illusion, Delusive Phantasms  
 **Description:** You have extended your knowledge of affecting emotions, being able to turn your foes into berserking maniacs or cause them to fall asleep with ease. You also learned how to empower related spells.  
-**Effect:**  
+**Effect:** You can empower the spells Enraging Orb, Frenzy Sphere, Enraging Rune, Hibernation Touch, Hibernation Spray, Enraging Touch, and Enraging Sphere. These spells are more difficult to resist and have +30% magnitude.  
   
 **Pain and Agony**  
 **Prerequisites:** 50 Illusion, Adept Illusion  
 **Description:** Having studied spells like Phantasmal Pain and Nightmare, you can now invoke terrible agony in your foes with ease. In addition, you also learned how to empower related spells.  
-**Effect:**  
+**Effect:** You can empower the spells Nightmare and Phantasmal Pain. These spells are more difficult to resist and have +30% magnitude.  
   
 **Obliterate the Mind**  
 **Prerequisites:** 70 Illusion, Pain and Agony, Otherworldly Phantasms  
 **Description:** You have studied spells like Blackout, Command and Phantasmal Killer. Thus, you can now empower them and shatter your foes' minds with ease.  
-**Effect:**  
+**Effect:** You can empower the spells Blackout, Command, and Phantasmal Killer. These spells are more difficult to resist and have +30% magnitude.  
   
 **Domination**  
 **Prerequisites:** 90 Illusion, Obliterate the Mind, Master Illusion  
 **Description:** Having studied spells like Phantasmal Miasma and Mind Maelstrom, there is no thinking being that can escape your influence. These spells can now be empowered and sustaining the Miasma is less demanding.  
-**Effect:**  
+**Effect:** You can empower the spells Phantasmal Miasma, Mind Maelstrom, Enthrall, and Fog of Shadows. These spells have +30% magnitude. Phantasmal Miasma and Fog of Shadows have +30% duration. 
+
+</details>
+
+### Differences from Other Magic Schools
+
+Illusion has a few significant diffences from the other 4 schools of magic.
+
+* The Novice, Apprentice, Adept, Expert, and Master Illusion perks have lower skill requirements.
+* There is no single perk that allows you to dual-cast all Illusion spells. Intead, each spell is associated with a perk and you must take that perk to dual-cast it.
+* For spells that affect a target, there is a unique Illusion resistance mechanic that determines how long the traget is affected, or if they are affected at all.
+
+### Illusion Resistance
+
+<details>
+<summary>Click to view more information</summary>
+
+The chance of a given enemy to resist a given Illusion spell is given by the following formula, with a few adjustments.
+
+![](https://i.imgur.com/WKcK498.jpg)
+
+Replace the word "fundamental" with "novice", "advanced" with "apprentice", etc. Also change the Fog of Shadows factor from 0.5F to 9F. In other words, Fog of Shadows reduces a target's Illusion resistance by 90%. Fog of Shadows itself cannot be resisted. 
+
+This formula is evaluated when the spell first hits the target. If they resist the spell, it has no effect on them at all. If they do not resist, they are affected by the spell, but every 2 seconds they get another chance to resist and end the spell. This continues until the spell naturally expires.
+
+You can view some graphs of how this forumla applies to different enemies in the Requiem manual on page 119. The manual itself can be found in Serenity's install directory under the directory mods\Requiem - The Roleplaying Overhaul\documentation. (Be aware that much of the other informatin in the manual is outdated or changed by other mods in Serenity, but the Illusion resistance formula is generally accurate.)
+
+The short version is that enemies with the following characteristics will be tougher to affect with Illusion spells:
+
+* High character level
+* High magic resistance
+* High Illusion skill
+* High magicka
+
+The last factor is particularly important as there generally no cap on how much magicka an enemy can have. Enemies with very large magicka pools, including dragons and dragon priests, may be completely immune to Illusion spells unless you use Fog of Shadows on them first.
+
+To make your Illusion spells more difficult to resist:
+
+* Increase your Illusion skill
+* Use higher level spells
+* Take more perks in Illusion
+* Use Fog of Shadows on the target first
 
 </details>
 
