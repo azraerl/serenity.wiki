@@ -39,7 +39,7 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Regeneration**  
 **Prerequisites:** 50 Alchemy, Improved Elixirs, and Troll Fat, Slaugherfish Eggs, and Spriggan Sap in your inventory.   
 **Description:** Having altered your body with extracts from troll fat, slaughterfish eggs and spriggan sap, you're now able to regenerate your body, and do so even more rapidly when you are immersed in water.  
-**Effect:** You regenerate 1 health per second at all times and an additional 5 health per second while swimming. Remove a troll fat, slaughterfish eggs, and spriggan sap from your inventory.  
+**Effect:** You regenerate 1 health per second at all times and an additional 5 health per second while swimming. Remove a troll fat, slaughterfish eggs, and spriggan sap from your inventory. Dos not function if taken as a vampire.  
   
 **Catalysis 1**  
 **Prerequisites:** 50 Alchemy, Improved Elixirs  
