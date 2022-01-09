@@ -79,17 +79,17 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Drunken Combat 1**  
 **Prerequisites:** None  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1 stamina regeneration, +3% movement speed, melee damage x 1.03, +10% passive poison resist]  
-**Effect:** As the description says. 
+**Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. 
   
 **Drunken Combat 2**  
 **Prerequisites:** Character Level 15, Drunken Combat 1  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1.5 stamina regeneration, +6% movement speed, melee damage x 1.06, +20% passive poison resist]  
-**Effect:** As the description says. 
+**Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. Replaces bonus form Drunken Combat 1.
   
 **Drunken Combat 3**  
 **Prerequisites:** Character Level 30, Drunken Combat 2  
 **Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +2 stamina regeneration, +10% movement speed, melee damage x 1.1, +30% passive poison resist]  
-**Effect:** As the description says. 
+**Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. Replaces bonus form Drunken Combat 2.
 </details>
 
 ## Alteration
