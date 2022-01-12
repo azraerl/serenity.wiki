@@ -184,3 +184,16 @@ You now can select group with F1-F4 (or even F5-F7*), to equip all items in grou
 > Almost all variants of Spriggans
 >
 > Wisps
+
+### What does the Oghma Infinium do?
+
+It gives you +7 perk points and +200 to the attribute of your choice: Might for health, Endurance for stamina, and Magic for magicka.
+
+### What are the options for the White Phial?
+
+* _"I want to resist the forces of magic."_ +100% magic resistance for 60 seconds.
+* _"I want to be tougher in battle."_ +500 maximum stamina for 300 seconds.
+* _"I want to be better hidden in the shadows."_ Fortify sneak +20% for 3600 seconds.
+* _"I want to strengthen my magical skills."_ +500 maximum magicka for 300 seconds.
+* _"I want to deal more damage in battle."_ +50% damage with all weapons for 30 seconds.
+* _"I'd like it to have the power of healing."_ Restores 500 health immediately.
