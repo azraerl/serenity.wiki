@@ -14,7 +14,7 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Alchemical Lore 1**  
 **Prerequisites:** None  
 **Description:** You've acquired basic alchemical insights and understand how to work with a laboratory. Thus, you can now craft your own potions and poisons.  
-**Effect:** Your crafted potions are 25% better. You can craft potions if you do not have a racial proficiency for Alchemy. Allows you to craft Blood-Converving Phials at a smelter if you are a vampire and also have the Craftsmanship perk.
+**Effect:** Your crafted potions are 25% better. You can craft potions if you do not have a racial proficiency for Alchemy. Allows you to craft Blood-Conserving Phials at a smelter if you are a vampire and also have the Craftsmanship perk.
   
 **Alchemical Lore 2**  
 **Prerequisites:** Alchemical Lore 1  
@@ -23,7 +23,7 @@ Increasing your Alchemy skill makes your crafted potions more effective.
   
 **Improved Elixirs**  
 **Prerequisites:** 25 Alchemy, Alchemical Lore 1  
-**Description:** Having refinined the brewing process, you are now able to improve the effects of all your elixirs.  
+**Description:** Having refined the brewing process, you are now able to improve the effects of all your elixirs.  
 **Effect:** All crafted beneficial potions are 25% better. Potions that restore health, magicka, or stamina are an additional 25% better.
   
 **Night Vision**  
@@ -54,7 +54,7 @@ Increasing your Alchemy skill makes your crafted potions more effective.
 **Improved Poisons**  
 **Prerequisites:** 50 Alchemy, Concentrated Poisons  
 **Description:** By adding small amounts of truly horrifying ingredients, you are able to make your poisons more potent.  
-**Effect:** Your crafted posions are 25% better. 
+**Effect:** Your crafted poisons are 25% better. 
   
 **Immunization**  
 **Prerequisites:** 75 Alchemy, Catalysis 1, Improved Poisons  
@@ -78,17 +78,17 @@ Increasing your Alchemy skill makes your crafted potions more effective.
   
 **Drunken Combat 1**  
 **Prerequisites:** None  
-**Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1 stamina regeneration, +3% movement speed, melee damage x 1.03, +10% passive poison resist]  
+**Description:** Alcohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1 stamina regeneration, +3% movement speed, melee damage x 1.03, +10% passive poison resist]  
 **Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. 
   
 **Drunken Combat 2**  
 **Prerequisites:** Character Level 15, Drunken Combat 1  
-**Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1.5 stamina regeneration, +6% movement speed, melee damage x 1.06, +20% passive poison resist]  
+**Description:** Alcohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +1.5 stamina regeneration, +6% movement speed, melee damage x 1.06, +20% passive poison resist]  
 **Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. Replaces bonus form Drunken Combat 1.
   
 **Drunken Combat 3**  
 **Prerequisites:** Character Level 30, Drunken Combat 2  
-**Description:** Alchohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +2 stamina regeneration, +10% movement speed, melee damage x 1.1, +30% passive poison resist]  
+**Description:** Alcohol pumps you up, boosting your melee combat abilities. Also gain resistance to poison at all times. [while on alcohol, +2 stamina regeneration, +10% movement speed, melee damage x 1.1, +30% passive poison resist]  
 **Effect:** As the description says. Also removes the blurry vision effect from drinking alcohol. Replaces bonus form Drunken Combat 2.
 </details>
 
@@ -131,12 +131,12 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
   
 **Aeromancy 1**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
-**Description:** You are now able to intesify the force of all your wind spells.  
+**Description:** You are now able to intensify the force of all your wind spells.  
 **Effect:** Wind spells have +15% magnitude.
   
 **Aeromancy 2**  
 **Prerequisites:** 50 Alteration, Aeromancy 1  
-**Description:** You are now able to greatly intesify the force of all your wind spells.  
+**Description:** You are now able to greatly intensify the force of all your wind spells.  
 **Effect:** Wind spells have +30% magnitude. Replaces the bonus from Aeromancy 1.
   
 **Aeromantic Strength**  
@@ -201,12 +201,12 @@ Increasing your Alteration skill reduces the cost of your Alteration spells and 
   
 **Hemomancer 1**  
 **Prerequisites:** 25 Alteration, Novice Alteration  
-**Description:** You are now able to intesify the strength of your drain life spells.  
+**Description:** You are now able to intensify the strength of your drain life spells.  
 **Effect:** +15% magnitude to all drain life spells. 
   
 **Hemomancer 2**  
 **Prerequisites:** 50 Alteration, Hemomancer 1  
-**Description:** You are now able to greatly intesify the strength of your drain life spells.  
+**Description:** You are now able to greatly intensify the strength of your drain life spells.  
 **Effect:** +30% magnitude to all drain life spells. Replaces bonus from Hemomancer 1.
   
 **Drain Strength**  
@@ -325,17 +325,17 @@ Increasing your Block skill increases the amount of damage you can block and red
   
 **Shield Strike 1**  
 **Prerequisites:** 25 Block, Improved Blocking  
-**Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 1.5, fortify block increases shield bash damage, -3 shield bash stamina cost.  
+**Description:** You can use your shield more offensively, using it as a deadly weapon. Shield bash damage x 1.5, fortify block increases shield bash damage, -3 shield bash stamina cost.  
 **Effect:** As the description says.  
   
 **Shield Strike 2**  
 **Prerequisites:** 50 Block, Shield Strike 1  
-**Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 1.75, fortify block increases shield bash damage, -6 shield bash stamina cost.  
+**Description:** You can use your shield more offensively, using it as a deadly weapon. Shield bash damage x 1.75, fortify block increases shield bash damage, -6 shield bash stamina cost.  
 **Effect:** As the description says.  
   
 **Shield Strike 3**  
 **Prerequisites:** 75 Block, Shield Strike 2  
-**Description:** You can use your shield more offensively, using it as a dealy weapon. Shield bash damage x 2, fortify block increases shield bash damage, -10 shield bash stamina cost.  
+**Description:** You can use your shield more offensively, using it as a deadly weapon. Shield bash damage x 2, fortify block increases shield bash damage, -10 shield bash stamina cost.  
 **Effect:** As the description says.  
   
 **Torch Combat 1**  
@@ -495,7 +495,7 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 **Novice Destruction**  
 **Prerequisites:** None  
 **Description:** You've taught yourself a few Novice level spells and learned how to cast them with decreased effort while your newfound knowledge also allows you to augment all Destruction spells.  
-**Effect:** Novice level Destruction spells cost 55% less to cast. Learn 2 novice level Destruction level spells of your choice. All Destructioni spells have their magnitude and/or duration increased by (0.01 * Destruction Skill)%.   
+**Effect:** Novice level Destruction spells cost 55% less to cast. Learn 2 novice level Destruction level spells of your choice. All Destruction spells have their magnitude and/or duration increased by (0.01 * Destruction Skill)%.   
   
 **Apprentice Destruction**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
@@ -572,18 +572,18 @@ Increasing your Destruction skill reduces the cost of your Destruction spells an
 **Description:** Your fascination for fire now grants you a natural resistance to it, while also increasing all your fire spells' power even further.  
 **Effect:** Fire spells have +5% magnitude and cost 10% less to cast. You gain +25% fire resistance.  
   
-**Cyromancy 1**  
+**Cryomancy 1**  
 **Prerequisites:** 25 Destruction, Novice Destruction  
 **Description:** You now are able to improve your ice spells and thereby increase their effectiveness.  
 **Effect:** Frost spells have +15% magnitude.  
   
-**Cyromancy 2**  
-**Prerequisites:** 50 Destruction, Cyromancy 1  
+**Cryomancy 2**  
+**Prerequisites:** 50 Destruction, Cryomancy 1  
 **Description:** Your ice spells freeze even air in a trice and make the harsh winters of Skyrim look like a refreshing breeze.  
 **Effect:** Frost spells have +30% magnitude. Replaces the bonus from Cryomancy 1. 
   
 **Deep Freeze**  
-**Prerequisites:** 75 Destruction, Cyromancy 1  
+**Prerequisites:** 75 Destruction, Cryomancy 1  
 **Description:** Your higher level ice spells are colder than Skyrim's most ferocious blizzards, causing them to freeze foes with low resistance to frost.  
 **Effect:** Most adept or higher level frost spells paralyze the target. Immunity to paralysis or high frost resistance prevents the effect. 
   
@@ -645,7 +645,7 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Enchanter's Insight 1**  
 **Prerequisites:** None  
 **Description:** You've acquired fundamental insights into how matter and magic intertwine. Thus, you can now infuse items with arcane energy at an enchanter and use soul gems to recharge enchanted items of all kinds.  
-**Effect:** You can enchant items at an enchanter. You can recharge enchanted items if you do not have a racial profiency in Enchanting. Crafted enchanted items are 15% better. 
+**Effect:** You can enchant items at an enchanter. You can recharge enchanted items if you do not have a racial proficiency in Enchanting. Crafted enchanted items are 15% better. 
   
 **Enchanter's Insight 2**  
 **Prerequisites:** 20 Enchanting, Enchanter's Insight 1  
@@ -670,7 +670,7 @@ Increasing your Enchanting skill improves the effectives of your crafted enchant
 **Elemental Lore**  
 **Prerequisites:** 25 Enchanting, Enchanter's Insight 1  
 **Description:** You've learned how to tame the elements most efficiently.  Thus, all elemental enchantments are stronger.  
-**Effect:** Crafted elemental damange and resistance enchantments are 100% better. 
+**Effect:** Crafted elemental damage and resistance enchantments are 100% better. 
   
 **Corpus Lore**  
 **Prerequisites:** 50 Enchanting, Elemental Lore  
@@ -742,32 +742,32 @@ Increasing your Evasion skill has no inherent effect.
 **Athletics 1**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** You are more agile and can recover from exhaustion faster. +3% movement speed, +5% movement speed when sprinting or swimming, +15% stamina regeneration.  
-**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running.  
+**Effect:** Self-explanatory. The fortify stamina regeneration effect does not remove the stamina penalty from running.  
   
 **Athletics 2**  
 **Prerequisites:** 50 Evasion, Athletics 1  
 **Description:** You are more agile and can recover from exhaustion faster. +6% movement speed, +10% movement speed when sprinting or swimming, +30% stamina regeneration.  
-**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 1.  
+**Effect:** Self-explanatory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 1.  
   
 **Athletics 3**  
 **Prerequisites:** 75 Evasion, Athletics 2  
 **Description:** You are more agile and can recover from exhaustion faster. +10% movement speed, +15% movement speed when sprinting or swimming, +50% stamina regeneration.  
-**Effect:** Self-explantory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 2.  
+**Effect:** Self-explanatory. The fortify stamina regeneration effect does not remove the stamina penalty from running. Replaces the bonus from Athletics 2.  
   
 **Unarmored 1**  
 **Prerequisites:** 25 Evasion, Agility  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +50 armor rating, -2% incoming physical damage, +2% movement speed, damage x 1.05  
-**Effect:** Self-explantory. 
+**Effect:** Self-explanatory. 
   
 **Unarmored 2**  
 **Prerequisites:** 50 Evasion, Unarmored 1  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +100 armor rating, -4% incoming physical damage, +4% movement speed, damage x 1.1  
-**Effect:** Self-explantory. Replaces the bonus from Unarmored 1. 
+**Effect:** Self-explanatory. Replaces the bonus from Unarmored 1. 
   
 **Unarmored 3**  
 **Prerequisites:** 50 Evasion, Unarmored 2  
 **Description:** Having no weight on your body allows you to control your moves better in combat. While unarmored, +150 armor rating, -6% incoming physical damage, +6% movement speed, damage x 1.15  
-**Effect:** Self-explantory. Replaces the bonus from Unarmored 2.  
+**Effect:** Self-explanatory. Replaces the bonus from Unarmored 2.  
   
 **Agile Spellcasting**  
 **Prerequisites:** 25 Evasion, Agility  
@@ -968,12 +968,12 @@ Increasing your Illusion skill reduces the cost of your Illusion spells and impr
 
 ### Differences from Other Magic Schools
 
-Illusion has a few significant diffences from the other 4 schools of magic.
+Illusion has a few significant differences from the other 4 schools of magic.
 
 * The Novice, Apprentice, Adept, Expert, and Master Illusion perks have lower skill requirements.
 * There is no single perk that allows you to dual-cast all Illusion spells. Instead, each spell is associated with a perk and you must take that perk to dual-cast it.
 * Dual-casting an Illusion spell often unlocks new effects rather than improving the magnitude or duration of the spell.
-* For spells that affect a target, there is a unique Illusion resistance mechanic that determines how long the traget is affected, or if they are affected at all.
+* For spells that affect a target, there is a unique Illusion resistance mechanic that determines how long the target is affected, or if they are affected at all.
 
 ### Illusion Resistance
 
@@ -988,7 +988,7 @@ Replace the word "fundamental" with "novice", "advanced" with "apprentice", etc.
 
 This formula is evaluated when the spell first hits the target. If they resist the spell, it has no effect on them at all. If they do not resist, they are affected by the spell, but every 2 seconds they get another chance to resist and end the spell. This continues until the spell naturally expires.
 
-You can view some graphs of how this forumla applies to different enemies in the Requiem manual on page 119. The manual itself can be found in Serenity's install directory under the directory mods\Requiem - The Roleplaying Overhaul\documentation. (Be aware that much of the other informatin in the manual is outdated or changed by other mods in Serenity, but the Illusion resistance formula is generally accurate.)
+You can view some graphs of how this formula applies to different enemies in the Requiem manual on page 119. The manual itself can be found in Serenity's install directory under the directory mods\Requiem - The Roleplaying Overhaul\documentation. (Be aware that much of the other information in the manual is outdated or changed by other mods in Serenity, but the Illusion resistance formula is generally accurate.)
 
 The short version is that enemies with the following characteristics will be tougher to affect with Illusion spells:
 
@@ -1192,12 +1192,12 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
   
 **Boxing Focus 2**  
 **Prerequisites:** 50 One-handed, Boxing Focus 1  
-**Description:** You've aquired the advanced techniques of combat boxing, further increasing your attack rate with them. [+6% attack speed, +2% movement speed, +14 armor penetration]  
+**Description:** You've acquired the advanced techniques of combat boxing, further increasing your attack rate with them. [+6% attack speed, +2% movement speed, +14 armor penetration]  
 **Effect:** Self-explanatory.  
   
 **Boxing Focus 3**  
 **Prerequisites:** 75 One-handed, Boxing Focus 2  
-**Description:** You've become a master of combat boxing, allowing you to swing your fists so fast that it's almost undectecable to the mortal eye. [+10% attack speed, +3% movement speed, +21 armor penetration]  
+**Description:** You've become a master of combat boxing, allowing you to swing your fists so fast that it's almost undetectable to the mortal eye. [+10% attack speed, +3% movement speed, +21 armor penetration]  
 **Effect:** Self-explanatory.  
   
 **Grappling Focus 1**  
@@ -1207,12 +1207,12 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
   
 **Grappling Focus 2**  
 **Prerequisites:** 50 One-handed, Grappling Focus 1  
-**Description:** You've aquired the advanced techniques of grappling, further increasing your chance of disarming and knockdown. [+6% disarm chance, +6% knockdown chance with power attacks, +10 armor penetration]  
+**Description:** You've acquired the advanced techniques of grappling, further increasing your chance of disarming and knockdown. [+6% disarm chance, +6% knockdown chance with power attacks, +10 armor penetration]  
 **Effect:** Self-explanatory.  
   
 **Grappling Focus 3**  
 **Prerequisites:** 50 One-handed, Grappling Focus 2  
-**Description:** You've become a master of grappling, allowing you to deny enemies of thier ability to fight back. [+10% disarm chance, +10% knockdown chance with power attacks, +15 armor penetration]  
+**Description:** You've become a master of grappling, allowing you to deny enemies of their ability to fight back. [+10% disarm chance, +10% knockdown chance with power attacks, +15 armor penetration]  
 **Effect:** Self-explanatory.  
   
 **Weapon Mastery 1**  
@@ -1298,7 +1298,7 @@ Increasing your One-handed skill reduces the stamina cost of attacking with one-
 **Powerful Charge**  
 **Prerequisites:** 50 One-handed, Penetrating Strikes  
 **Description:** You have learned to perform a leaping power attack while sprinting, inflicting terrible wounds. [unlocks sprinting power attack, -25% weapon weight penalties]  
-**Effect:** Allows you to do a sprinting power attack with one-handed and fist weapons which does 50% more damage and small amount of armor-ignoring critial damage. One-handed and fist weapons contribute 25% less to your effective mass. 
+**Effect:** Allows you to do a sprinting power attack with one-handed and fist weapons which does 50% more damage and small amount of armor-ignoring critical damage. One-handed and fist weapons contribute 25% less to your effective mass. 
   
 **Stunning Charge**  
 **Prerequisites:** 100 One-handed, Powerful Strike, Powerful Charge  
@@ -1491,7 +1491,7 @@ Increasing your Restoration skill reduces the cost of your Restoration spells an
   
 **Improved Healing**  
 **Prerequisites:** 50 Restoration, Novice Restoration  
-**Description:** Your healing spells are now more effective, and, with the expection of healing aura's, also restore the affected subject's stamina if they are out of combat. 
+**Description:** Your healing spells are now more effective, and, with the exception of healing aura's, also restore the affected subject's stamina if they are out of combat. 
 **Effect:** Spells that restore health have +25% magnitude and also restore stamina when out of combat. 
   
 **Respite**  
@@ -1564,7 +1564,7 @@ Increasing your Smithing skill improves your ability to temper your weapons and 
 **Advanced Blacksmithing**  
 **Prerequisites:** 50 Smithing, Craftsmanship  
 **Description:** You've gained quite some finesse, allowing you to craft plate armor and fine jewelry. You have also found a way to melt and crush certain gems into alchemically usable dust.  
-**Effect:** You can craft steel plate armor, jewelry, and many other items that don't fall into any particular category. You can smelt gems into dust that can be used to make potions. Items of the following types can be tempered 50% more: steel plate, nordic, and other items mae of similar materials.  
+**Effect:** You can craft steel plate armor, jewelry, and many other items that don't fall into any particular category. You can smelt gems into dust that can be used to make potions. Items of the following types can be tempered 50% more: steel plate, nordic, and other items made of similar materials.  
   
 **Arcane Craftsmanship**  
 **Prerequisites:** 50 Smithing, Advanced Blacksmithing, The book "Arcane Craftsmanship"   
@@ -1583,7 +1583,7 @@ Increasing your Smithing skill improves your ability to temper your weapons and 
   
 **Morrowind Smithing 2**  
 **Prerequisites:** 50 Smithing, Morrowind Smithing 1, The book "Blacksmithing of Morrowind"    
-**Description:** You have honed your bone processins skills and are now able to work with such complex material as chitin. Having read the compendium to the holes, you have become a amster of this technology.  
+**Description:** You have honed your bone processins skills and are now able to work with such complex material as chitin. Having read the compendium to the holes, you have become a master of this technology.  
 **Effect:** You can craft chitin armor, and temper it and Morag Tong armor 70% more. 
   
 **Advanced Light Armors**  
@@ -1827,7 +1827,7 @@ Increasing your Speech skill improves your ability to barter and persuade others
 **Masquerade 1**  
 **Prerequisites:** 50 Speech, Silver Tongue  
 **Description:** You've become proficient at acting, and with the right equipment you can now disguise yourself, although sometimes people can still tell that you are not truly one of them.  
-**Effect:** By wearing the appropriate body armor, you can disguise yourself as an Imperial soldier, Stormcloak soldier, necromancer, or warlock. Altmer can also disguise as a Thalmor and Bretons can also disguise as a Forsworn. Diguising yourself makes you a member of that faction temporarily, so NPCs in that faction will not attack you. While around actual members of that faction, you must pass regular checks to avoid having your disguise blown. The chance depends on your Speech skill, your light level, and how close the NPC is to you. Sprinting or sneaking increases the chance that your disguise will be blown. Attacking a member of that faction will also blow your disguise.  
+**Effect:** By wearing the appropriate body armor, you can disguise yourself as an Imperial soldier, Stormcloak soldier, necromancer, or warlock. Altmer can also disguise as a Thalmor and Bretons can also disguise as a Forsworn. Disguising yourself makes you a member of that faction temporarily, so NPCs in that faction will not attack you. While around actual members of that faction, you must pass regular checks to avoid having your disguise blown. The chance depends on your Speech skill, your light level, and how close the NPC is to you. Sprinting or sneaking increases the chance that your disguise will be blown. Attacking a member of that faction will also blow your disguise.  
   
 **Masquerade 2**  
 **Prerequisites:** 100 Speech, Masquerade 1  
