@@ -1745,11 +1745,6 @@ If you do not have the first rank of Stealth and do not have a racial proficienc
 **Description:** Your vast knowledge of anatomy allows you to perform devastating sneak attacks on almost any target.<br>
 **Effect:** The increased multipliers from Anatomical Lore now also to apply to any enemy that is not immune to sneak attacks.
 
-**Advanced Anatomical Lore**<br>
-**Prerequisites:** Anatomical Lore, 75 Sneak<br>
-**Description:** Your vast knowledge of anatomy allows you to perform devastating sneak attacks on almost any target.<br>
-**Effect:** The increased multipliers from Anatomical Lore now also to apply to any enemy that is not immune to sneak attacks.
-
 **Muffled Movement**<br>
 **Prerequisites:** Stealth 1, 25 Sneak<br>
 **Description:** Your newfound finesse allows you to move more quietly while not wearing any heavy armor.<br>
