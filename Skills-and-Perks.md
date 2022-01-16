@@ -832,7 +832,7 @@ Increasing your Heavy Armor skill has no inherent effect.
 **Relentless Onslaught**  
 **Prerequisites:** 20 Heavy Armor, Conditioning  
 **Description:** After extensive training you now can sprint in heavy armor without problems. Your familiarity with your armor also allows you to deflect most melee attacks while bull rushing.  
-**Effect:** Sprinting in heavy armor no longer costs extra stamina. If you a full suit of heavy armor, are sprinting, and are not attacking, you take 80% less damage from melee attacks. Heavy armor contributes 10% less to your effective mass.  
+**Effect:** Sprinting in heavy armor no longer costs extra stamina. If you are wearing a full suit of heavy armor, are sprinting, and are not attacking, you take 80% less damage from melee attacks. Heavy armor contributes 10% less to your effective mass.  
   
 **Combat Casting**  
 **Prerequisites:** 25 Heavy Armor, Conditioning  
