@@ -1,5 +1,3 @@
-# Builds
-
 Builds from #serenity-builds
 
 ## The Paladin of Stendarr
