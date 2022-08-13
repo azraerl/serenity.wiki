@@ -3,7 +3,7 @@ Builds from #serenity-builds
 ## The Paladin of Stendarr
 
 Author: Mallycakes#3839
-Serenity Version: 1.6.x
+Serenity Version: 1.6
 
 <details>
 
@@ -129,7 +129,7 @@ Have fun - Mally 😘
 ## The Golem
 
 Author: veggiebenny#1875
-Serenity Version: 1.6.x / 1.7.x
+Serenity Version: 1.6 / 1.7
 
 <details>
 
@@ -192,6 +192,137 @@ The House of Horrors: Rumors of Daedra worship in Markarth lead you to pair up w
 College of Winterhold Questline: You join the College to hone your magical skills to their maximum as you find yourself dealing with greater and greater threats. You should join the College and clear Saarthal as soon as you can, as that opens up the opportunity for favor quests with your fellow students (which helps further power up your Julianos blessing). Fellglow may have to wait for a while though…
 
 Main Questline: In your travels, you will come across the destroyed fort of Helgen. The events that ensue will take you all across the province, from the highest snowy peaks to the deepest reaches underneath, and all the way to the Nordic afterlife to save Tamriel from a world-ending threat. The end goal, of course, is to complete the main quest and kill Alduin. Good luck!
+
+</details>
+
+## Hist’s Harbinger
+
+Author: Airgiraffe#8477
+Serenity Version: 1.7 / 1.6
+
+<details>
+
+
+> “The Hist are sentient trees, and we are connected to them. They are many and they are one, all attached at the root, and we, too, are joined to that root. Some say we were created by the Hist, to see for them the world where they cannot walk. They can call us or send us away. When we are named, we take of the sap of the Hist, and we are changed—sometimes a little, sometimes very much.”
+
+![1](https://user-images.githubusercontent.com/111024213/184482005-55c443c5-bbc0-4938-a63f-2ee8d104ec5d.png)
+
+**Race**: Saxheel (Argonian)
+
+**Standing stone**: The Mage
+
+**Skills**: One-Handed, Alteration, Heavy Armour, Block, Speech, Restoration
+
+**Stat Spread**: 2-1-1 
+This build needs a bit of everything. One-handed damage scales equally off of stamina and health, and infusions require a reasonable bank of magicka.
+
+![2](https://user-images.githubusercontent.com/111024213/184482520-a6ac2cf2-7ebb-4ea4-973c-4af436e579bb.png)
+
+### Playstyle
+
+Most Argonians prefer light armour and guerilla warfare, a tactic much suited to the marshes of their homeland. When more traditional warfare is required, the Saxheel have Shellbacks. Heavy armour and a thick shield makes these Argonians formidable, while their Hist magic drains the life from any foe who gets too close.
+
+The Shellback is a regenerative juggernaut. Attacks that make it past our shield are mitigated by our heavy armour and naturally protective scales, while wounds are quickly healed by sapping the life from our enemies. 
+
+Our versatile use of magic is channelled through our weapon with infusions, or surrounds us with cloak spells. For almost all enemies, we can drain their life force with Absorb Health, healing ourselves while harming them. Corrosion spells weaken armour and damage Automatons, sun spells burn the undead and poison spells cripple dragons. 
+
+The lack of range is the Shellback’s biggest weakness, as all our offense comes through melee attacks or proximity. Although the natural speed of an Argonian allows us to close the gap, and high Magic Resistance keeps us protected while we do. 
+
+![3](https://user-images.githubusercontent.com/111024213/184482612-c1607314-ad2a-4b1e-ad47-cba883aef3ee.png)
+
+### Skills
+
+**One Handed**
+* Weapon Mastery (2/2)
+* Penetrating Strikes
+* War Axe Focus (3/3)
+* Powerful Strike
+
+I’ve chosen War Axes as they are versatile, and don’t have a significant drawback against certain enemies like Maces or Swords, meaning we only need to perk one weapon focus, and don’t need to carry two weapons. Also, as we’re using infusions, we are not bothered by the lack of unique War Axes. Flurry (2/2), Powerful Charge, and Stunning Charge are a bonus.
+
+**Alteration**
+* Novice Alteration
+* Apprentice Alteration
+* Adept Alteration
+* Magic Resistance (3/3)
+* Stability
+* Hemomancer (2/2)
+
+We primarily will be using Infusion and Cloak spells. Infusions require Apprentice Alteration to reduce magicka cost, and are unaffected by any other perks. Their damage scales directly off of Alteration’s level. For this reason, we don’t need to invest in Hemomancer until we’ve unlocked Adept Alteration, providing us with Absorb Health Cloak. There are many more perks that we could make use of, such as Magical Absorption and the rest of the Hemomancer line, but the above perks are necessary, so prioritise these and other skills. Empowered Alterations is useful for dual casting Knock spells, although this is magicka-heavy while armoured. 
+
+**Heavy Armor**
+* Combat Casting
+* Combat Training
+* Relentless Onslaught
+* Combat Trance
+
+Levelling Heavy Armour up to 25 and grabbing the first four perks early means we remove a lot of its drawbacks quickly. After that, we want to keep it in line with our Alteration level up to 50, to unlock Combat Trance to allow us to cast our cloak spells without penalties. Going further along the right side of the perk tree provides more elemental resistance on top of other bonuses, but is not necessary. If you do wish to cast spells above Adept level, you’ll need to invest in Heavy Armor further.
+
+**Block**
+* Improved Blocking
+* Experienced Blocking
+* Strong Grip
+* Elemental Protection
+
+The first three perks make our blocking much more effective, while Elemental Protection gives us a passive 25% buff to all elemental resistances, going up to 50% while blocking. This, coupled with Magic Resistance perks, elemental Shell spells and perks from Heavy Armour gives us a lot of resistances against magic damage.
+
+**Speech**
+Speech gives us better buying and selling prices, meaning more gold to invest in gear and training. Haggling is really the only perk we need, though Silver Tongue is also useful if you fancy it. Raising Speech past 50 is too demanding on skill points to be worth it.
+
+**Restoration**
+* Novice Restoration
+* Apprentice Restoration
+* Focused Mind
+
+Restoration gets a minor mention. We really don’t need much of it, as our healing will be coming from our Absorb Health cloak and Infusion, but it does come in handy to heal up in the early game, and against Dwemer Automatons which are immune to Absorb Health. Early on, Sun Infusion is good against the undead before our Alteration outscales it (this is about 42 Alteration vs 25 Restoration).
+
+![4](https://user-images.githubusercontent.com/111024213/184483955-ba579043-e3f5-4a16-9c1a-b75ea55a71c6.png)
+
+### Saxheel
+
+Below you'll find a bit of lore-based information to help inform your choices during a playthrough.
+
+**Hist Soul**
+
+Saxheels worship the Hist, whom their souls are bound to. The relationship is symbiotic, the Hist help the Argonians, and the Argonians help the Hist. The sap of a Hist tree is the blood, essence and soul of a Saxheel, and when they die, they will return to the sap. Seek out Hist sap to strengthen yourself, and maintain your connection to the Hist.
+
+**Tribes**
+
+There are countless tribes throughout Black Marsh, each with their own identities and quirks. This Shellback hails from the Wasseek-haleel (bright-throat) tribe. 
+
+“By and large, the tribe is composed of cheerful artisans who have enjoyed a fruitful relationship with both outsiders and deep-swamp Argonians. The Bright-Throats are famous for their rich music and dance tradition, as well as their preternatural talent as merchants, diplomats, and woodcarvers.”
+
+**Culture Clash**
+
+Saxheels are easily the most unique race in Tamriel, owing to their relationship with the Hist. Those that leave their homeland prefer to assimilate into the culture of their new lands. Because of this, Argonians are the least understood, and often most misunderstood of the races. Even Argonians born outside of the Black Marsh struggle to understand native Saxheel, and are considered Lukiul - outsiders. 
+
+**Sithis**
+
+Sithis is revered by the Saxheel, and seen as a force of necessary change, and not evil. Those born under the Shadow are sent to serve the Dark Brotherhood.
+Divines
+“Like most of our people, I do not 'worship' entities of a so-called divine nature, and don't understand the feelings and behavior of those who do.”
+
+Saxheel do not recognise the Tamrielic divines, and only the most assimilated Argonians would worship them.
+
+**Daedra**
+
+Argonians do not "taint their language with words for abominations from Oblivion". While there are tribes that do worship Daedra, Saxheel society at large detests them. 
+
+Lycanthropy and Vampirism both pledge your soul to a being other than the Hist, and so should be avoided.
+
+![5](https://user-images.githubusercontent.com/111024213/184484166-101ca12f-48e7-4e87-90e9-4de7c0a39d0b.png)
+
+### Notes and tips
+
+Personally, I begin by levelling Heavy Armour, Block and One Handed to 25. This gives a solid base to fight early game content, before levelling the remaining skills to 25 to flesh the build out.
+
+As a Saxheel, you have 100% poison resistance, making Falmer much easier prey and a good source of easy exp.
+
+Argonian heads, covered in horns and feathers, are not suited for the helmets of Men and Mer. I find the Falkreath Crown, craftable by blacksmiths with Honed Metal, is a great alternative.
+
+Lighter weapons use less stamina. A glass war axe has around 10 points of damage less than an ebony one (untempered), but is half the weight, making more efficient use of our stamina.
+
+With the Aetherial Crown, the Atronach Stone can be used to temporarily boost magicka to cast more demanding spells, such as dual-casted Cloak or Knock spells.
 
 </details>
 
