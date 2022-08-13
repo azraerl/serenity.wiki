@@ -3,6 +3,7 @@ Builds from #serenity-builds
 ## The Paladin of Stendarr
 
 Author: Mallycakes#3839
+
 Serenity Version: 1.6
 
 <details>
@@ -129,6 +130,7 @@ Have fun - Mally 😘
 ## The Golem
 
 Author: veggiebenny#1875
+
 Serenity Version: 1.6 / 1.7
 
 <details>
@@ -198,6 +200,7 @@ Main Questline: In your travels, you will come across the destroyed fort of Helg
 ## Hist’s Harbinger
 
 Author: Airgiraffe#8477
+
 Serenity Version: 1.7 / 1.6
 
 <details>
@@ -323,6 +326,97 @@ Argonian heads, covered in horns and feathers, are not suited for the helmets of
 Lighter weapons use less stamina. A glass war axe has around 10 points of damage less than an ebony one (untempered), but is half the weight, making more efficient use of our stamina.
 
 With the Aetherial Crown, the Atronach Stone can be used to temporarily boost magicka to cast more demanding spells, such as dual-casted Cloak or Knock spells.
+
+</details>
+
+## Path of the Crusader
+
+Author: Mallycakes#3839
+
+Serenity Version: 1.6
+
+<details>
+
+As always, if you wish please enjoy the provided background music whilst reading the build. Since we have 2 paths to consider, we also have 2 separate musical pieces.
+
+**The Path of Conquest** https://www.youtube.com/watch?v=7y0w1LHZHVM
+
+**The Path of Purification** https://www.youtube.com/watch?v=XYKUeZQbMF0
+
+![unknown](https://user-images.githubusercontent.com/111024213/184489343-375b532f-716f-4825-ad7a-e8746cb886e6.png)
+
+**Suggested Race**: This can work with absolutely anything so you're free to follow your heart. For my own playthrough I chose a Nord swearing the Oath of Conquest. Redguards specializing in greatsword use are also worthy contenders for either path.
+
+**Standing Stone**: Mage
+
+**Major Skills**: Two Handed, Evasion, Restoration
+
+**Minor Skills**: Alteration, Block, Enchanting
+
+### Playstyle
+
+Fast paced, highly mobile and able to inflict heavy damage with your two handed weapon of choice. Defence is augmented through strong healing aura, self healing, use of flesh spells, blocking and dodging. I often find myself forcing fights into open spaces to fully take advantage of my mobility in a way that can be more difficult in tight corridors etc. Make those heavily armoured tanks chase you about and wear themselves out before engaging toe to toe. 
+
+![unknown (1)](https://user-images.githubusercontent.com/111024213/184489839-9bb9b96c-7e43-4680-a183-a0496e4744a3.png)
+
+**Oath of Conquest**
+
+The conquest crusader swears their oath to Talos, vowing to end the civil war and quiet the disharmony between the people of Skyrim. (See Immersive Divine Blessings linked below).
+Talos is neither vain nor jealous and doesn't mind which side you fight for, only that you bring resolution. In turn Talos will grant you increasing martial might and mastery of the Thu'um as he sees his will done and your oath fulfilled.
+This is the more aggressive option of the two paths, the conquest crusader packs an impressive punch, and relies on lightening reflexes to remain safe from harm.
+Conquest crusaders may start with an amulet of Talos ((player.additem 000CC846 1))
+
+Signature ability: Righteous Fury - Activate your combat reflexes ability to unleash your blows with lightening speed and perfect precision when needed to finish a foe before they have chance to retaliate.
+
+![unknown (2)](https://user-images.githubusercontent.com/111024213/184490257-50ad1af5-7e2d-4ca3-ac3e-a719c9b2619f.png)
+
+**Oath of Purification**
+
+Swear yourself to mighty Stendarr, set yourself against vampires, daedra and their heretical followers wherever you find them and subvert the will of the wicked Daedric Princes. Anything the Purification Crusader lacks in raw power compared to their conquest counterpart, is more than adequately countered by their defense. This is an evasion build, with no shield, but with Stendarr's favour (see IDB linked below) their durability can compete with even the most heavily armoured shield user. When coupled with their augmented restoration, few can withstand a barrage of powerful blows from an agent of divine purity who refuses to relent.
+Purification crusaders may start with an amulet of Stendarr ((player.additem 000CC844 1))
+
+Signature Combination: Divine Intervention - Call upon the Aedra with the become ethereal shout to remove yourself from harm long enough to allow your healing aura to save you, heal yourself or ready a powerful dual cast sunlight spell without concern for incoming damage. 
+
+![ScreenShot399](https://user-images.githubusercontent.com/111024213/184490368-8420b2e5-19c7-45ac-90f2-a355ed67d190.png)
+
+### Recommended Perks
+
+**Two-Handed** - Eventually you'll want everything in here that corresponds to your chosen weapon, if you're a conquest crusader this is your main priority. The question is really which weapon you wish to specialize in. I chose axes which served well as a middle ground for both slashing damage and armour penetration. You may wish to specialize in more than one weapon, simply be aware that it's demanding on your perks to do so, but perfectly possible. If you choose Redguard, sword focus is enough for all purposes. 75 as minimum to maximize weapon specialization.
+
+**Evasion** - Dodge, Windrunner which now gives 10% extra movment speed and 50 stamina, Combat Reflexes serves as an on command, 30 second time slow, at the cost of 100 stamina. Both paths can benefit, but I would say it's essential for the path of conquest since they rely more on avoidance and simply killing before they're killed whereas the path of purification leads to augmented armour and block skill, making purity crusaders more durable. 75 as minimum for windrunner and combat reflexes. Resist the temptation to take athletics unless you can't get by without it, as the stamina regeneration will be rendered obselete by 'respite'. Be aware that each perk in the evasion tree now now reduces elemental damage taken by just short of 2% (not displayed in secondary attributes).
+
+![unknown (3)](https://user-images.githubusercontent.com/111024213/184490603-9cafbdc7-905a-4cfe-bd94-b773cc128345.png)
+
+**Restoration** - Up to adept mastery for strong healing aura, benefactor's insight for dual casting of the healing aura and over to respite so the healing auras replenish your stamina. 75 as minimum for respite. Expert restoration is optional. You may wish to take Divine Light ranks later, if you plan on facing vampires.
+
+**Alteration** - Apprentice alteration, Magic Resistance rank 2. This can all  be reached at 50. I didn't touch alteration at all until around about level 15. Going further is absolutely an option in the later game.
+
+**Block** - Improved blocking, Experienced blocking. Useful to either path but purity crusaders get additional blocking ability from Stendarr.
+
+**Enchanting** - This can wait until later in the game when the build has taken shape, and is used to augment your damage, improve your stats and lower casting costs. Most of the truly appealing evasion armour is locked behind the thieves guild or requires daedric alliegence. As pillars of righteousness, we rely on the blessings of our path and enchanting instead. At level 22, I had yet to touch this tree, this build is a rather perk hungry and there are higher priorities, this is an option for the late game to further augment as needed.
+
+**Shout Focus** - This feat is located within the speech tree but isn't directly linked to it. I recommend this in the late game, particularly if you choose the path of conquest. Coupled with the favour of Talos and perhaps a Greybeard hood, the conquest crusader will have access to powerful shouting abilities, very regularly. These feats have no skill prerequisites, save that your character be at least 1,15 and 30 for each rank.
+
+![ScreenShot401](https://user-images.githubusercontent.com/111024213/184490798-92899718-b3af-4e33-9357-6c7d2aab77b5.png)
+
+### Recommended Spells
+
+Healing Aura and it's stronger, adept level variant. Fast healing. The various sun damage spells available. Knock is our lockpick when a weapon blow won't do. Flesh spells and the elemental shell spells.
+
+### Stat Spread
+
+The mage stone, a novice hood and novice robes of restoration were enough to allow a Nord to dual cast 'strong healing aura' without any additional magicka investment, so you shouldn't need to touch that at all.
+The conquest crusader obtains so much additional stamina and melee damage through dedication to Talos that at level 20, I'd only invested in health at level up. 0/1/0
+I would recommend doing the same for the purification crusader to obtain a reasonable health pool and split some into stamina after that point. 0/1/0 before 20. 0/2/1 after 20.
+Two handed damage scales far better with stamina than with health, but you don't do any damage at all when you're dead.
+
+Early game tip; In preaparation for Bleakfalls Barrow, since silver, two handed weapons are hard to come by without craftsmanship, I took a trip to Fort Dawnguard, Durak was happy to have my join, and allow me access to a dawnguard battle axe from the weapon rack.
+
+Choose your path and light guide you, crusader.
+
+![ScreenShot397](https://user-images.githubusercontent.com/111024213/184491013-e77f7d85-2f65-4c5b-801d-2672979cdad8.png)
+
+https://www.nexusmods.com/skyrim/mods/90691
 
 </details>
 
